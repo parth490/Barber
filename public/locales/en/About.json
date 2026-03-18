@@ -1,0 +1,137 @@
+{
+  "About": {
+    "banner": {
+      "title": "About Us",
+      "subtitle": "Discover Our Story & Passion"
+    },
+    "heroStory": {
+      "badge": "Our Story",
+      "heading": "Crafting Confidence,",
+      "headingHighlight": "One Cut at a Time",
+      "paragraph1": "Founded in 2009, LuxeCuts began as a small neighborhood barbershop with a simple mission: to provide exceptional grooming services that make every client feel confident and refreshed.",
+      "paragraph2": "Over the years, we've grown from a single chair to a full-service studio, but our commitment to quality craftsmanship and personalized service remains unchanged. Every cut tells a story, and we're honored to be part of yours.",
+      "quickStats": {
+        "years": "Years",
+        "clients": "Clients",
+        "experts": "Experts"
+      },
+      "button": "Learn More About Us"
+    },
+    "stats": {
+      "yearsExperience": "Years Experience",
+      "happyClients": "Happy Clients",
+      "expertBarbers": "Expert Barbers",
+      "awardsWon": "Awards Won"
+    },
+    "values": {
+      "badge": "Our Values",
+      "heading": "What We Stand For",
+      "subtitle": "These core values guide everything we do and define who we are as a team.",
+      "items": [
+        {
+          "title": "Precision",
+          "description": "Every cut is executed with meticulous attention to detail, ensuring perfect results every time."
+        },
+        {
+          "title": "Passion",
+          "description": "We love what we do. Our passion for barbering drives us to constantly improve and innovate."
+        },
+        {
+          "title": "Community",
+          "description": "More than a barbershop, we're a gathering place where connections are made and stories are shared."
+        },
+        {
+          "title": "Excellence",
+          "description": "We never settle for good enough. Excellence is our standard in every service we provide."
+        }
+      ]
+    },
+    "timeline": {
+      "badge": "Our Journey",
+      "heading": "The Road So Far",
+      "items": [
+        {
+          "year": "2009",
+          "title": "The Beginning",
+          "description": "Started as a small single-chair barbershop with a big dream."
+        },
+        {
+          "year": "2012",
+          "title": "First Expansion",
+          "description": "Moved to a larger location and hired our first team members."
+        },
+        {
+          "year": "2016",
+          "title": "Award Recognition",
+          "description": "Won \"Best Barbershop\" award for the first time."
+        },
+        {
+          "year": "2020",
+          "title": "Digital Evolution",
+          "description": "Launched online booking and expanded our digital presence."
+        },
+        {
+          "year": "2024",
+          "title": "Premium Experience",
+          "description": "Opened our flagship studio with luxury amenities."
+        }
+      ]
+    },
+    "team": {
+      "badge": "Our Team",
+      "heading": "Meet The Experts",
+      "subtitle": "Our talented team of barbers brings years of experience and passion to every cut.",
+      "members": [
+        {
+          "name": "Marcus Johnson",
+          "role": "Founder & Master Barber",
+          "experience": "15 years",
+          "specialty": "Classic Cuts & Fades"
+        },
+        {
+          "name": "David Chen",
+          "role": "Senior Stylist",
+          "experience": "10 years",
+          "specialty": "Modern Styles & Designs"
+        },
+        {
+          "name": "James Wilson",
+          "role": "Beard Specialist",
+          "experience": "8 years",
+          "specialty": "Beard Grooming & Shaves"
+        },
+        {
+          "name": "Michael Brown",
+          "role": "Color Expert",
+          "experience": "12 years",
+          "specialty": "Hair Coloring & Treatments"
+        }
+      ]
+    },
+    "testimonials": {
+      "badge": "Testimonials",
+      "heading": "What Our Clients Say",
+      "verifiedClient": "Verified Client",
+      "items": [
+        {
+          "name": "Robert Smith",
+          "text": "Best barbershop experience I've ever had. The attention to detail is incredible."
+        },
+        {
+          "name": "William Davis",
+          "text": "These guys really know their craft. I won't go anywhere else for my haircut."
+        },
+        {
+          "name": "Thomas Anderson",
+          "text": "The atmosphere is amazing and the barbers are true professionals."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Ready for a Fresh Look?",
+      "subtitle": "Book your appointment today and experience the LuxeCuts difference. Your perfect style awaits.",
+      "bookButton": "Book Appointment",
+      "locationButton": "Find Our Location"
+    }
+  }
+}

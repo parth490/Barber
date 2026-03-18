@@ -1,0 +1,104 @@
+{
+  "servicesContent": {
+  "pageTitle": "Услуги",
+  "pageSubtitle": "Откройте для себя наш ассортимент премиальных услуг барбера",
+  "heading": "Услуги",
+  "back": "Назад",
+  "premiumGrooming": "Премиум Уход",
+  "selectYourService": "Выберите Услугу",
+  "selectStyle": "Выберите Стиль",
+  "findYourSalon": "Найдите Свой Салон",
+  "nearbySalonsTitle": "Ближайшие Салоны",
+  "searchPlaceholder": "Поиск салонов...",
+  "salonsFound": "Найдено {{count}} салонов",
+  "noSalonsFound": "Салоны не найдены",
+  "tryAdjustingFilters": "Попробуйте изменить фильтры",
+  "clearAllFilters": "Сбросить все фильтры",
+  "open": "ОТКРЫТО",
+  "closed": "ЗАКРЫТО",
+  "bookNow": "Забронировать",
+  "bookService": "Забронировать Услугу",
+  "offeredBy": "Предоставляется",
+  "openStatus": "Открыто",
+  "serviceDescription": "Аккуратная, неприхотливая стрижка с короткими боками и слегка текстурированным верхом. Идеальна для чистого, современного образа, подходящего для всех форм лица и легкого в укладке каждый день.",
+  "categories": {
+    "haircut": "Стрижка",
+    "shaving": "Бритьё",
+    "skincare": "Уход за Кожей",
+    "nail": "Услуги для Ногтей",
+    "makeup": "Макияж",
+    "massage": "Массаж",
+    "waxing": "Эпиляция",
+    "hair-treatment": "Лечение Волос",
+    "waxing2": "Эпиляция",
+    "Hair Treatment": "Лечение Волос",
+    "Spa": "Спа",
+    "Other Services": "Другие Услуги"
+  },
+  "serviceTypes": {
+    "women": "Женщины",
+    "men": "Мужчины",
+    "kids": "Дети"
+  },
+  "styles": {
+    "straightCut": "Прямая Стрижка",
+    "layerCut": "Стрижка Слоями",
+    "featherCut": "Стрижка Перьями",
+    "wolfCut": "Стрижка Волк",
+    "stepCut": "Ступенчатая Стрижка",
+    "uCut": "Стрижка U",
+    "buzzCut": "Бокс",
+    "fadeCut": "Фейд",
+    "undercut": "Андеркат",
+    "crewCut": "Полубокс",
+    "pompadour": "Помпадур",
+    "quiff": "Квифф",
+    "classicCut": "Классическая Стрижка",
+    "bowlCut": "Стрижка Горшок",
+    "spikyCut": "Стрижка Ёжик",
+    "sidePart": "Боковой Пробор",
+    "mohawk": "Могавк"
+  },
+  "filter": {
+    "title": "Фильтры",
+    "priceRange": "Диапазон Цен",
+    "distance": "Расстояние",
+    "within1km": "В пределах 1 км",
+    "within2km": "В пределах 2 км",
+    "within5km": "В пределах 5 км",
+    "salonType": "Тип Салона",
+    "unisex": "Унисекс",
+    "men": "Мужчины",
+    "women": "Женщины",
+    "rating": "Рейтинг",
+    "clearAll": "Сбросить Все",
+    "apply": "Применить"
+  },
+  "imageQuality": {
+    "title": "Качество Изображения",
+    "lowDesc": "Низкое качество - Экономит данные",
+    "mediumDesc": "Среднее качество",
+    "highDesc": "Высокое качество",
+    "original": "Оригинал",
+    "originalDesc": "Лучшее качество"
+  },
+  "salons": {
+    "luxeCuts": {
+      "name": "Студия Люкс Катс",
+      "address": "Коллинз Стрит, Нью-Йорк"
+    },
+    "glowCraft": {
+      "name": "Салон Глоу Крафт",
+      "address": "Коллинз Стрит, Нью-Йорк"
+    },
+    "styleHive": {
+      "name": "Студия Стайл Хайв",
+      "address": "Коллинз Стрит, Нью-Йорк"
+    },
+    "novaCuts": {
+      "name": "Салон Нова Катс",
+      "address": "Коллинз Стрит, Нью-Йорк"
+    }
+  }
+  }
+}

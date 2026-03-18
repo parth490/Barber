@@ -1,0 +1,46 @@
+{
+  "title": "附近的沙龙",
+  "seeAll": "查看全部",
+  "status": {
+    "open": "营业中",
+    "close": "已关闭"
+  },
+  "salons": {
+    "maisonGlamour": {
+      "name": "魅力之屋",
+      "location": "柯林斯街，纽约",
+      "rating": 4.5,
+      "distance": "1.5 公里"
+    },
+    "glowCraftStudio": {
+      "name": "光彩工艺工作室",
+      "location": "麦迪逊大道，纽约",
+      "rating": 4.8,
+      "distance": "2.0 公里"
+    },
+    "styleHub": {
+      "name": "风格中心美容",
+      "location": "公园大道，纽约",
+      "rating": 4.7,
+      "distance": "0.8 公里"
+    },
+    "eleganceSpa": {
+      "name": "优雅水疗",
+      "location": "百老汇，纽约",
+      "rating": 4.9,
+      "distance": "3.2 公里"
+    },
+    "primeCuts": {
+      "name": "至尊剪发",
+      "location": "第五大道，纽约",
+      "rating": 4.6,
+      "distance": "1.8 公里"
+    },
+    "glamourHouse": {
+      "name": "魅力之家",
+      "location": "列克星敦大道，纽约",
+      "rating": 4.4,
+      "distance": "2.5 公里"
+    }
+  }
+}

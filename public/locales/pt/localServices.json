@@ -1,0 +1,27 @@
+{
+  "localServices": {
+    "title": "Melhores Serviços Locais",
+    "seeAll": "Ver Todos",
+    "tabs": {
+      "haircut": "Corte de Cabelo",
+      "makeup": "Maquiagem",
+      "pedicure": "Pedicure",
+      "massage": "Massagem",
+      "facial": "Facial"
+    },
+    "serviceNames": {
+      "classicCropCut": "Corte Clássico",
+      "modernFade": "Degradê Moderno",
+      "beardTrim": "Aparo de Barba",
+      "hairStyling": "Penteado",
+      "bridalMakeup": "Maquiagem de Noiva",
+      "partyMakeup": "Maquiagem de Festa",
+      "naturalLook": "Visual Natural",
+      "hdMakeup": "Maquiagem HD",
+      "swedishMassage": "Massagem Sueca",
+      "deepTissue": "Tecido Profundo",
+      "hotStone": "Pedras Quentes",
+      "aromatherapy": "Aromaterapia"
+    }
+  }
+}

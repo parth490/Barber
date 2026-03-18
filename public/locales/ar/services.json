@@ -1,0 +1,104 @@
+{
+  "servicesContent": {
+  "pageTitle": "الخدمات",
+  "pageSubtitle": "استكشف مجموعتنا من خدمات الحلاقة المتميزة",
+  "heading": "الخدمات",
+  "back": "رجوع",
+  "premiumGrooming": "العناية المتميزة",
+  "selectYourService": "اختر خدمتك",
+  "selectStyle": "اختر الستايل",
+  "findYourSalon": "ابحث عن صالونك",
+  "nearbySalonsTitle": "الصالونات القريبة",
+  "searchPlaceholder": "ابحث عن صالونات...",
+  "salonsFound": "تم العثور على {{count}} صالون",
+  "noSalonsFound": "لم يتم العثور على صالونات",
+  "tryAdjustingFilters": "حاول تعديل الفلاتر",
+  "clearAllFilters": "مسح جميع الفلاتر",
+  "open": "مفتوح",
+  "closed": "مغلق",
+  "bookNow": "احجز الآن",
+  "bookService": "احجز الخدمة",
+  "offeredBy": "مقدم من",
+  "openStatus": "مفتوح",
+  "serviceDescription": "قصة شعر أنيقة وسهلة العناية تتميز بجوانب قصيرة وأعلى محكم قليلاً. مثالية للحصول على مظهر نظيف وعصري يناسب جميع أشكال الوجه وسهلة التصفيف كل يوم.",
+  "categories": {
+    "haircut": "قص الشعر",
+    "shaving": "الحلاقة",
+    "skincare": "العناية بالبشرة",
+    "nail": "خدمات الأظافر",
+    "makeup": "المكياج",
+    "massage": "المساج",
+    "waxing": "إزالة الشعر بالشمع",
+    "hair-treatment": "علاجات الشعر",
+    "waxing2": "إزالة الشعر بالشمع",
+    "Hair Treatment": "علاج الشعر",
+    "Spa": "سبا",
+    "Other Services": "خدمات أخرى"
+  },
+  "serviceTypes": {
+    "women": "نساء",
+    "men": "رجال",
+    "kids": "أطفال"
+  },
+  "styles": {
+    "straightCut": "قصة مستقيمة",
+    "layerCut": "قصة طبقات",
+    "featherCut": "قصة الريشة",
+    "wolfCut": "قصة الذئب",
+    "stepCut": "قصة متدرجة",
+    "uCut": "قصة يو",
+    "buzzCut": "قصة قصيرة جداً",
+    "fadeCut": "قصة متلاشية",
+    "undercut": "أندركت",
+    "crewCut": "قصة عسكرية",
+    "pompadour": "بومبادور",
+    "quiff": "كويف",
+    "classicCut": "قصة كلاسيكية",
+    "bowlCut": "قصة الوعاء",
+    "spikyCut": "قصة شائكة",
+    "sidePart": "فرق جانبي",
+    "mohawk": "موهوك"
+  },
+  "filter": {
+    "title": "الفلاتر",
+    "priceRange": "نطاق السعر",
+    "distance": "المسافة",
+    "within1km": "في حدود 1 كم",
+    "within2km": "في حدود 2 كم",
+    "within5km": "في حدود 5 كم",
+    "salonType": "نوع الصالون",
+    "unisex": "للجنسين",
+    "men": "رجال",
+    "women": "نساء",
+    "rating": "التقييم",
+    "clearAll": "مسح الكل",
+    "apply": "تطبيق"
+  },
+  "imageQuality": {
+    "title": "جودة الصورة",
+    "lowDesc": "جودة منخفضة - يوفر البيانات",
+    "mediumDesc": "جودة متوسطة",
+    "highDesc": "جودة عالية",
+    "original": "الأصلي",
+    "originalDesc": "أفضل جودة"
+  },
+  "salons": {
+    "luxeCuts": {
+      "name": "استوديو لوكس كاتس",
+      "address": "شارع كولينز، نيويورك"
+    },
+    "glowCraft": {
+      "name": "صالون جلو كرافت",
+      "address": "شارع كولينز، نيويورك"
+    },
+    "styleHive": {
+      "name": "استوديو ستايل هايف",
+      "address": "شارع كولينز، نيويورك"
+    },
+    "novaCuts": {
+      "name": "صالون نوفا كاتس",
+      "address": "شارع كولينز، نيويورك"
+    }
+  }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "contact": {
+    "pageTitle": "Contact",
+    "pageSubtitle": "Get in touch with us",
+    "badge": "Get in Touch",
+    "heroSubtitle": "Have questions about our services? Want to book an appointment? We'd love to hear from you.",
+    "contactInfo": {
+      "callUs": "Call Us",
+      "callValue": "+1 (555) 123-4567",
+      "callSubtext": "Mon-Sat 9am-8pm",
+      "emailUs": "Email Us",
+      "emailValue": "hello@luxecuts.com",
+      "emailSubtext": "We reply within 24hrs",
+      "visitUs": "Visit Us",
+      "visitValue": "123 Collins Street",
+      "visitSubtext": "New York, NY 10001",
+      "workingHours": "Working Hours",
+      "hoursValue": "Mon - Sat: 9AM - 8PM",
+      "hoursSubtext": "Sunday: 10AM - 6PM"
+    },
+    "subjects": {
+      "booking": "Book an Appointment",
+      "inquiry": "General Inquiry",
+      "feedback": "Feedback",
+      "partnership": "Partnership",
+      "careers": "Careers"
+    },
+    "selectSubject": "Select Subject",
+    "select": "Select",
+    "form": {
+      "title": "Send us a Message",
+      "subtitle": "Fill out the form below and we'll get back to you shortly.",
+      "yourName": "Your Name",
+      "emailAddress": "Email Address",
+      "phoneNumber": "Phone Number",
+      "subject": "Subject",
+      "yourMessage": "Your Message",
+      "sendButton": "Send Message",
+      "sending": "Sending..."
+    },
+    "success": {
+      "title": "Message Sent!",
+      "message": "Thank you for reaching out. We'll get back to you within 24 hours."
+    },
+    "map": {
+      "locationMap": "Location Map",
+      "studioName": "LuxeCuts Studio",
+      "address": "123 Collins Street, New York",
+      "openMaps": "Open Maps"
+    },
+    "social": {
+      "followUs": "Follow Us",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "twitter": "Twitter",
+      "whatsapp": "WhatsApp",
+      "followers": "Followers",
+      "chat": "Chat"
+    },
+    "quickContact": {
+      "title": "Need Immediate Help?",
+      "subtitle": "Call us directly for quick assistance"
+    },
+    "faqs": {
+      "q1": "How do I book an appointment?",
+      "a1": "You can book through our website, mobile app, or by calling us directly. Walk-ins are also welcome based on availability.",
+      "q2": "What are your payment methods?",
+      "a2": "We accept cash, credit/debit cards, and mobile payments including Apple Pay and Google Pay.",
+      "q3": "Do you offer home services?",
+      "a3": "Yes! We offer premium home service for select treatments. Contact us to learn more about availability and pricing.",
+      "q4": "What is your cancellation policy?",
+      "a4": "Please cancel at least 24 hours in advance. Late cancellations may be subject to a fee."
+    }
+  }
+}

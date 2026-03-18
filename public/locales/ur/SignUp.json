@@ -1,0 +1,59 @@
+{
+  "SignUp": {
+    "slider": {
+      "slide1Title": "پریمیم خدمات دریافت کریں",
+      "slide1Subtitle": "صرف چند کلکس میں اپنی اپائنٹمنٹ بک کریں",
+      "slide2Title": "ماہر پیشہ ور",
+      "slide2Subtitle": "اعلی درجہ بند سروس فراہم کنندگان سے جڑیں",
+      "slide3Title": "بغیر رکاوٹ تجربہ",
+      "slide3Subtitle": "اپنی تمام بکنگز کو ایک جگہ منظم کریں"
+    },
+    "topBar": {
+      "signIn": "سائن ان"
+    },
+    "form": {
+      "title": "اپنا اکاؤنٹ بنائیں!",
+      "subtitle": "اپنا سفر شروع کرنے کے لیے سائن اپ کریں",
+      "firstName": "پہلا نام",
+      "firstNamePlaceholder": "پہلا نام درج کریں",
+      "lastName": "آخری نام",
+      "lastNamePlaceholder": "آخری نام درج کریں",
+      "email": "آپ کا ای میل",
+      "emailPlaceholder": "اپنا ای میل درج کریں",
+      "mobile": "موبائل نمبر",
+      "mobilePlaceholder": "موبائل نمبر درج کریں",
+      "agreeWith": "میں اس سے اتفاق کرتا ہوں",
+      "termsOfUse": "استعمال کی شرائط",
+      "and": "اور",
+      "privacyPolicy": "رازداری کی پالیسی",
+      "pleaseWait": "براہ کرم انتظار کریں...",
+      "signUp": "سائن اپ",
+      "instantSignUp": "فوری سائن اپ",
+      "continueWithGoogle": "Google کے ساتھ جاری رکھیں",
+      "continueWithFacebook": "Facebook کے ساتھ جاری رکھیں"
+    },
+    "otp": {
+      "title": "OTP کی تصدیق",
+      "subtitle": "ہم نے ایک کوڈ بھیجا ہے",
+      "enterCode": "تصدیقی کوڈ درج کریں",
+      "verifying": "تصدیق ہو رہی ہے...",
+      "verifyOtp": "OTP کی تصدیق کریں",
+      "back": "واپس",
+      "resendIn": "دوبارہ بھیجیں",
+      "sending": "بھیجا جا رہا ہے...",
+      "resendOtp": "OTP دوبارہ بھیجیں"
+    },
+    "footer": {
+      "alreadyHaveAccount": "پہلے سے اکاؤنٹ ہے؟",
+      "signIn": "سائن ان"
+    },
+    "errors": {
+      "firstNameRequired": "پہلا نام درکار ہے",
+      "lastNameRequired": "آخری نام درکار ہے",
+      "emailRequired": "ای میل درکار ہے",
+      "emailInvalid": "درست ای میل درج کریں",
+      "mobileRequired": "موبائل نمبر درکار ہے",
+      "termsRequired": "براہ کرم شرائط و ضوابط قبول کریں"
+    }
+  }
+}

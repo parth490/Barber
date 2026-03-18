@@ -1,0 +1,42 @@
+{
+  "Messages": {
+    "pageTitle": "Messages",
+    "pageSubtitle": "Vos conversations avec les salons et stylistes",
+    "searchPlaceholder": "Rechercher des conversations...",
+    "noConversationsFound": "Aucune conversation trouvée",
+    "online": "En ligne",
+    "offline": "Hors ligne",
+    "today": "Aujourd'hui",
+    "typePlaceholder": "Tapez un message...",
+    "selectConversation": "Sélectionner une conversation",
+    "selectConversationDesc": "Choisissez une conversation dans la liste pour commencer à discuter avec les salons et stylistes",
+    "conversations": {
+      "name1": "Lunagariya Saxi",
+      "name2": "Christina",
+      "name3": "Studio LuxeCuts",
+      "name4": "Support Salon Glam",
+      "name5": "Équipe Elite Cuts",
+      "name6": "Sarah Mitchell",
+      "name7": "Support Urban Style",
+      "name8": "Équipe Bliss Beauty",
+      "conv1": "Hé, tu es là?",
+      "conv2": "Hé, tu es là?",
+      "conv3": "Votre rendez-vous est confirmé pour demain à 15h",
+      "conv4": "Merci pour votre réservation!",
+      "conv5": "Nous avons une offre spéciale pour vous ce week-end!",
+      "conv6": "Merci pour cette coupe de cheveux incroyable!",
+      "conv7": "Vos commentaires ont été reçus. Merci!",
+      "conv8": "Rappel: Votre rendez-vous est dans 2 heures"
+    },
+    "chatMessages": {
+      "msg1": "Bonjour Saxi",
+      "msg2": "Salut, comment allez-vous?",
+      "msg3": "Je vais bien, merci! Je voulais confirmer votre rendez-vous pour demain.",
+      "msg4": "Oui, je serai là à 15h",
+      "msg5": "Parfait! Nous avons réservé le forfait de coiffure premium pour vous.",
+      "msg6": "Ça a l'air génial! Puis-je aussi ajouter une taille de barbe?",
+      "msg7": "Absolument! J'ai ajouté la taille de barbe à votre rendez-vous. Le total sera de 75$.",
+      "msg8": "Parfait, à demain alors! 👍"
+    }
+  }
+}

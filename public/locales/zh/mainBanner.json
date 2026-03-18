@@ -1,0 +1,30 @@
+{
+  "mainBanner": {
+    "slides": {
+      "slide1": {
+        "badge": "限时优惠",
+        "title": "享受高达50%的特别折扣",
+        "description": "以无与伦比的价格体验奢华美容护理。立即预约，改变您的形象。",
+        "buttonText": "立即预约"
+      },
+      "slide2": {
+        "badge": "新品上市",
+        "title": "高级护发护理",
+        "description": "通过我们专业发型师提供的独家角蛋白护理和深层护理，让您的头发焕发活力。",
+        "buttonText": "探索服务"
+      },
+      "slide3": {
+        "badge": "热销产品",
+        "title": "完整美容套餐",
+        "description": "通过我们的完整美容套餐获得终极美容体验。头发、化妆和护肤。",
+        "buttonText": "查看套餐"
+      }
+    },
+    "ourServices": "我们的服务",
+    "stats": {
+      "yearsExperience": "年经验",
+      "expertStylists": "专业造型师",
+      "happyClients": "满意客户"
+    }
+  }
+}

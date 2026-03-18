@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "होम",
+    "explore": "एक्सप्लोर",
+    "services": "सेवाएं",
+    "booking": "बुकिंग",
+    "contactUs": "संपर्क करें",
+    "aboutUs": "हमारे बारे में",
+    "faqs": "सामान्य प्रश्न",
+    "privacyPolicy": "गोपनीयता नीति",
+    "pages": "पेज",
+    "topRated": "टॉप रेटेड",
+    "profile": "प्रोफाइल",
+    "notification": "सूचनाएं",
+    "logout": "लॉग आउट",
+    "login": "लॉगिन",
+    "searchPlaceholder": "सेवाएं, सैलून खोजें..."
+  },
+  "notifications": {
+    "title": "सूचनाएं",
+    "new": "नया",
+    "noNotifications": "कोई सूचना नहीं",
+    "viewAll": "सभी सूचनाएं देखें",
+    "viewMore": "और देखें ({{count}})",
+    "items": {
+      "purchasePlan": "बधाई हो! आपने स्टैंडर्ड प्लान सफलतापूर्वक खरीदा है।",
+      "newMovie": "नई फिल्म: Beyond Borders",
+      "subscriptionExpire": "आपकी सदस्यता 3 दिनों में समाप्त हो जाएगी",
+      "newSeries": "नई सीरीज़: Stranger Things S5",
+      "weekendSpecial": "सप्ताहांत विशेष: प्रीमियम प्लान पर 50% छूट",
+      "watchlistUpdated": "आपकी वॉचलिस्ट अपडेट हो गई है"
+    },
+    "times": {
+      "minsAgo": "{{count}} मिनट पहले",
+      "hourAgo": "{{count}} घंटा पहले",
+      "hoursAgo": "{{count}} घंटे पहले",
+      "dayAgo": "{{count}} दिन पहले",
+      "daysAgo": "{{count}} दिन पहले"
+    }
+  },
+  "footer": {
+    "aboutTitle": "बार्बर शॉप के बारे में",
+    "aboutDescription": "प्रीमियम नाई सेवाएं, आधुनिक शैलियां और पेशेवर ग्रूमिंग।",
+    "pagesTitle": "पेज",
+    "legalTitle": "कानूनी",
+    "contactTitle": "संपर्क",
+    "copyright": "© {{year}} बार्बर शॉप। सर्वाधिकार सुरक्षित।"
+  }
+}

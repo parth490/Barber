@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "Inicio",
+    "explore": "Explorar",
+    "services": "Servicios",
+    "booking": "Reserva",
+    "contactUs": "Contáctanos",
+    "aboutUs": "Sobre nosotros",
+    "faqs": "Preguntas frecuentes",
+    "privacyPolicy": "Política de privacidad",
+    "pages": "Páginas",
+    "topRated": "Mejor valorado",
+    "profile": "Perfil",
+    "notification": "Notificaciones",
+    "logout": "Cerrar sesión",
+    "login": "Iniciar sesión",
+    "searchPlaceholder": "Buscar servicios, salones..."
+  },
+  "notifications": {
+    "title": "Notificaciones",
+    "new": "Nuevo",
+    "noNotifications": "Sin notificaciones",
+    "viewAll": "Ver todas las notificaciones",
+    "viewMore": "Ver más ({{count}})",
+    "items": {
+      "purchasePlan": "¡Felicidades! Has comprado el plan estándar con éxito.",
+      "newMovie": "Nueva película: Beyond Borders",
+      "subscriptionExpire": "Tu suscripción expirará en 3 días",
+      "newSeries": "Nueva serie: Stranger Things S5",
+      "weekendSpecial": "Especial de fin de semana: 50% de descuento en el plan Premium",
+      "watchlistUpdated": "Tu lista de reproducción se ha actualizado"
+    },
+    "times": {
+      "minsAgo": "hace {{count}} minutos",
+      "hourAgo": "hace {{count}} hora",
+      "hoursAgo": "hace {{count}} horas",
+      "dayAgo": "hace {{count}} día",
+      "daysAgo": "hace {{count}} días"
+    }
+  },
+  "footer": {
+    "aboutTitle": "Acerca de la barbería",
+    "aboutDescription": "Servicios de peluquería premium, estilos modernos y experiencia de cuidado profesional.",
+    "pagesTitle": "Páginas",
+    "legalTitle": "Legal",
+    "contactTitle": "Contacto",
+    "copyright": "© {{year}} Barbería. Todos los derechos reservados."
+  }
+}

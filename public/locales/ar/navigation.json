@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "الرئيسية",
+    "explore": "استكشف",
+    "services": "الخدمات",
+    "booking": "الحجز",
+    "contactUs": "اتصل بنا",
+    "aboutUs": "من نحن",
+    "faqs": "الأسئلة الشائعة",
+    "privacyPolicy": "سياسة الخصوصية",
+    "pages": "الصفحات",
+    "topRated": "الأعلى تقييماً",
+    "profile": "الملف الشخصي",
+    "notification": "الإشعارات",
+    "logout": "تسجيل الخروج",
+    "login": "تسجيل الدخول",
+    "searchPlaceholder": "ابحث عن الخدمات، الصالونات..."
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "new": "جديد",
+    "noNotifications": "لا توجد إشعارات",
+    "viewAll": "عرض جميع الإشعارات",
+    "viewMore": "عرض المزيد ({{count}})",
+    "items": {
+      "purchasePlan": "تهانينا! لقد اشتريت الخطة القياسية بنجاح.",
+      "newMovie": "فيلم جديد: Beyond Borders",
+      "subscriptionExpire": "ستنتهي صلاحية اشتراكك خلال 3 أيام",
+      "newSeries": "مسلسل جديد: Stranger Things S5",
+      "weekendSpecial": "عرض نهاية الأسبوع: خصم 50% على الخطة المميزة",
+      "watchlistUpdated": "تم تحديث قائمة المشاهدة الخاصة بك"
+    },
+    "times": {
+      "minsAgo": "منذ {{count}} دقائق",
+      "hourAgo": "منذ {{count}} ساعة",
+      "hoursAgo": "منذ {{count}} ساعات",
+      "dayAgo": "منذ {{count}} يوم",
+      "daysAgo": "منذ {{count}} أيام"
+    }
+  },
+  "footer": {
+    "aboutTitle": "حول صالون الحلاقة",
+    "aboutDescription": "خدمات حلاقة متميزة، أساليب عصرية، وتجربة عناية احترافية.",
+    "pagesTitle": "الصفحات",
+    "legalTitle": "قانوني",
+    "contactTitle": "اتصل",
+    "copyright": "© {{year}} صالون الحلاقة. جميع الحقوق محفوظة."
+  }
+}

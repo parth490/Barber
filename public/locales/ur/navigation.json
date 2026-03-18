@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "ہوم",
+    "explore": "دریافت کریں",
+    "services": "خدمات",
+    "booking": "بکنگ",
+    "contactUs": "ہم سے رابطہ کریں",
+    "aboutUs": "ہمارے بارے میں",
+    "faqs": "عمومی سوالات",
+    "privacyPolicy": "رازداری کی پالیسی",
+    "pages": "صفحات",
+    "topRated": "اعلیٰ درجہ",
+    "profile": "پروفائل",
+    "notification": "اطلاعات",
+    "logout": "لاگ آوٹ",
+    "login": "لاگ ان",
+    "searchPlaceholder": "خدمات، سیلون تلاش کریں..."
+  },
+  "notifications": {
+    "title": "اطلاعات",
+    "new": "نیا",
+    "noNotifications": "کوئی اطلاع نہیں",
+    "viewAll": "تمام اطلاعات دیکھیں",
+    "viewMore": "مزید دیکھیں ({{count}})",
+    "items": {
+      "purchasePlan": "مبارک ہو! آپ نے اسٹینڈرڈ پلان کامیابی سے خریدا ہے۔",
+      "newMovie": "نئی فلم: Beyond Borders",
+      "subscriptionExpire": "آپ کی سبسکرپشن 3 دنوں میں ختم ہو جائے گی",
+      "newSeries": "نئی سیریز: Stranger Things S5",
+      "weekendSpecial": "ہفتے کے آخر میں خاص: پریمیم پلان پر 50% چھوٹ",
+      "watchlistUpdated": "آپ کی واچ لسٹ اپ ڈیٹ ہو گئی ہے"
+    },
+    "times": {
+      "minsAgo": "{{count}} منٹ پہلے",
+      "hourAgo": "{{count}} گھنٹہ پہلے",
+      "hoursAgo": "{{count}} گھنٹے پہلے",
+      "dayAgo": "{{count}} دن پہلے",
+      "daysAgo": "{{count}} دن پہلے"
+    }
+  },
+  "footer": {
+    "aboutTitle": "حجام کی دکان کے بارے میں",
+    "aboutDescription": "پریمیم حجام کی خدمات، جدید انداز، اور پیشہ ورانہ گرومنگ۔",
+    "pagesTitle": "صفحات",
+    "legalTitle": "قانونی",
+    "contactTitle": "رابطہ",
+    "copyright": "© {{year}} حجام کی دکان۔ تمام حقوق محفوظ ہیں۔"
+  }
+}

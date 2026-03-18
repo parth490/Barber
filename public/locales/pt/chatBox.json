@@ -1,0 +1,33 @@
+{
+  "ChatBox": {
+    "title": "ChatBot",
+    "status": "Online",
+    "today": "Hoje",
+    "inputPlaceholder": "Digite uma mensagem",
+    "tooltip": "Converse conosco",
+    "initialMessage": "Olá 👋 Eu sou seu assistente! Como posso ajudá-lo hoje?",
+    "quickActions": {
+      "bookAppointment": "Agendar consulta",
+      "services": "Serviços",
+      "pricing": "Preços",
+      "location": "Localização"
+    },
+    "quickMessages": {
+      "bookAppointment": "Quero agendar uma consulta",
+      "services": "Quais serviços vocês oferecem?",
+      "pricing": "Quais são os seus preços?",
+      "location": "Onde vocês estão localizados?"
+    },
+    "responses": {
+      "booking": "Ficarei feliz em ajudá-lo a agendar uma consulta! 📅 Por favor, visite nossa página de agendamento ou me diga qual serviço lhe interessa.",
+      "pricing": "Nossos preços variam de acordo com o serviço. Cortes de cabelo começam em $25, Maquiagem a partir de $50 e serviços de Spa a partir de $40. Gostaria de mais detalhes sobre algum serviço específico?",
+      "hours": "Estamos abertos de segunda a sexta: 9h-20h, sábado: 9h-18h e domingo: 10h-16h. 🕐",
+      "location": "Estamos localizados na 123 Beauty Street, centro da cidade. Você pode nos encontrar na página Explorar com direções! 📍",
+      "services": "Oferecemos uma variedade de serviços incluindo: 💇 Cortes de cabelo, 💄 Maquiagem, 💅 Pedicure, 🧖 Tratamento facial e 💆 Massagem. Qual deles lhe interessa?",
+      "greeting": "Olá! 👋 Como posso ajudá-lo hoje? Sinta-se à vontade para perguntar sobre nossos serviços, preços ou para agendar uma consulta.",
+      "thanks": "De nada! 😊 Há mais alguma coisa em que eu possa ajudá-lo?",
+      "goodbye": "Adeus! Tenha um dia maravilhoso! ✨ Sinta-se à vontade para conversar sempre que precisar de ajuda.",
+      "default": "Obrigado pela sua mensagem! Para consultas específicas, entre em contato com nossa equipe de suporte ou visite nossa página de perguntas frequentes. Há algo específico em que eu possa ajudá-lo? 🤔"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "قریبی سیلون",
+  "seeAll": "سب دیکھیں",
+  "status": {
+    "open": "کھلا ہے",
+    "close": "بند ہے"
+  },
+  "salons": {
+    "maisonGlamour": {
+      "name": "میزون ڈی گلیمر",
+      "location": "کولنز سٹریٹ، نیویارک",
+      "rating": 4.5,
+      "distance": "1.5 کلومیٹر"
+    },
+    "glowCraftStudio": {
+      "name": "گلو کرافٹ اسٹوڈیو",
+      "location": "میڈیسن ایونیو، نیویارک",
+      "rating": 4.8,
+      "distance": "2.0 کلومیٹر"
+    },
+    "styleHub": {
+      "name": "اسٹائل ہب بیوٹی",
+      "location": "پارک ایونیو، نیویارک",
+      "rating": 4.7,
+      "distance": "0.8 کلومیٹر"
+    },
+    "eleganceSpa": {
+      "name": "ایلیگینس سپا",
+      "location": "بروڈوے، نیویارک",
+      "rating": 4.9,
+      "distance": "3.2 کلومیٹر"
+    },
+    "primeCuts": {
+      "name": "پرائم کٹس",
+      "location": "5th ایونیو، نیویارک",
+      "rating": 4.6,
+      "distance": "1.8 کلومیٹر"
+    },
+    "glamourHouse": {
+      "name": "گلیمر ہاؤس",
+      "location": "لیکسنگٹن ایونیو، نیویارک",
+      "rating": 4.4,
+      "distance": "2.5 کلومیٹر"
+    }
+  }
+}

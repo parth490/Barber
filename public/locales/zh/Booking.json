@@ -1,0 +1,126 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "预约服务",
+      "subtitle": "几个简单步骤即可完成预约"
+    },
+    "steps": {
+      "services": "服务",
+      "dateTime": "日期和时间",
+      "payment": "付款",
+      "confirm": "确认"
+    },
+    "serviceTabs": {
+      "men": "男士",
+      "women": "女士",
+      "kids": "儿童"
+    },
+    "services": {
+      "haircut": "理发",
+      "beardTrim": "修剪胡须",
+      "hairColor": "染发",
+      "headMassage": "头部按摩",
+      "facial": "面部护理",
+      "hairSpa": "头发水疗",
+      "spickHair": "精致发型",
+      "haircutStyling": "理发和造型",
+      "nailArt": "美甲艺术",
+      "manicure": "美甲",
+      "pedicure": "足疗",
+      "massage": "按摩",
+      "kidsHaircut": "儿童理发",
+      "kidsHairStyling": "儿童发型设计",
+      "kidsSpa": "儿童水疗",
+      "kidsHairColor": "儿童染发"
+    },
+    "categories": {
+      "hair": "头发",
+      "body": "身体",
+      "skin": "皮肤",
+      "nails": "指甲"
+    },
+    "selectServices": {
+      "title": "选择服务",
+      "subtitle": "选择您要预约的服务",
+      "selected": "已选择",
+      "noServices": "此类别中没有可用的服务",
+      "selectedServices": "已选服务："
+    },
+    "dateTime": {
+      "title": "选择日期和时间",
+      "subtitle": "选择您首选的预约时段",
+      "availableSlots": "可用时段",
+      "selectDateFirst": "请先选择日期",
+      "available": "可用",
+      "selectedLabel": "已选",
+      "booked": "已预约"
+    },
+    "calendar": {
+      "months": ["一月", "二月", "三月", "四月", "五月", "六月", "七月", "八月", "九月", "十月", "十一月", "十二月"],
+      "days": ["日", "一", "二", "三", "四", "五", "六"]
+    },
+    "payment": {
+      "title": "付款方式",
+      "subtitle": "选择您的付款方式",
+      "popular": "热门",
+      "methods": {
+        "card": "信用卡/借记卡",
+        "cardDesc": "Visa、Mastercard、Amex",
+        "paypal": "PayPal",
+        "paypalDesc": "快速安全支付",
+        "apple": "Apple Pay",
+        "appleDesc": "使用Touch ID支付",
+        "google": "Google Pay",
+        "googleDesc": "快速结账",
+        "bank": "银行转账",
+        "bankDesc": "直接银行付款"
+      },
+      "cardForm": {
+        "securePayment": "由Stripe提供的安全支付",
+        "cardNumber": "卡号",
+        "nameOnCard": "持卡人姓名",
+        "expiryDate": "有效期",
+        "cvv": "CVV",
+        "saveCard": "保存卡片以便将来付款"
+      }
+    },
+    "promo": {
+      "title": "优惠码",
+      "placeholder": "输入优惠码",
+      "apply": "应用",
+      "invalidCode": "无效的优惠码",
+      "firstBooking": "首次预约折扣",
+      "flatOff": "立减$10"
+    },
+    "orderSummary": {
+      "title": "订单摘要",
+      "noServices": "未选择任何服务",
+      "subtotal": "小计",
+      "discount": "折扣",
+      "tax": "税费 (10%)",
+      "total": "总计",
+      "clearAll": "清除所有服务"
+    },
+    "confirmation": {
+      "title": "预约已确认！",
+      "subtitle": "您的预约已成功提交",
+      "bookingId": "预约编号",
+      "appointmentDetails": "预约详情",
+      "date": "日期",
+      "time": "时间",
+      "location": "地点",
+      "salonName": "LuxeCuts Studio",
+      "salonAddress": "84 Green Square, Collins street, NYC",
+      "viewBookings": "查看我的预约",
+      "backToHome": "返回首页"
+    },
+    "navigation": {
+      "back": "返回",
+      "continue": "继续",
+      "step": "步骤",
+      "of": "/",
+      "processing": "处理中...",
+      "confirmPay": "确认并付款"
+    }
+  }
+}

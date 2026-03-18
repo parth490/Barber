@@ -1,0 +1,174 @@
+{
+  "SalonDetails": {
+    "tabs": {
+      "about": "Acerca de",
+      "service": "Servicios",
+      "package": "Paquetes",
+      "stylist": "Estilistas",
+      "gallery": "Galería",
+      "review": "Reseñas"
+    },
+    "stats": {
+      "rating": "Calificación",
+      "reviews": "Reseñas",
+      "bookings": "Reservas",
+      "experience": "Experiencia"
+    },
+    "quickActions": {
+      "callNow": "Llamar ahora",
+      "message": "Mensaje",
+      "getDirections": "Obtener direcciones",
+      "share": "Compartir"
+    },
+    "days": {
+      "monday": "Lunes",
+      "tuesday": "Martes",
+      "wednesday": "Miércoles",
+      "thursday": "Jueves",
+      "friday": "Viernes",
+      "saturday": "Sábado",
+      "sunday": "Domingo",
+      "closed": "Cerrado"
+    },
+    "sections": {
+      "aboutUs": "Acerca de nosotros",
+      "awardsRecognition": "Premios y reconocimiento",
+      "customerReviews": "Reseñas de clientes",
+      "workingHours": "Horario de trabajo",
+      "contactInfo": "Información de contacto",
+      "ourServices": "Nuestros servicios",
+      "specialPackages": "Paquetes especiales",
+      "meetOurStylists": "Conoce a nuestros estilistas",
+      "photoGallery": "Galería de fotos"
+    },
+    "ui": {
+      "viewAll": "Ver todo",
+      "servicesAvailable": "servicios disponibles",
+      "packages": "paquetes",
+      "upTo25Off": "Hasta 25% de descuento",
+      "cantFind": "¿No encuentras lo que buscas?",
+      "createCustomDesc": "Crea tu propio paquete personalizado con los servicios que necesitas",
+      "createCustomPackage": "Crear paquete personalizado",
+      "expertProfessionals": "Profesionales expertos a su servicio",
+      "photos": "Fotos",
+      "viewImage": "Ver imagen",
+      "add": "Agregar",
+      "mostPopular": "Más popular",
+      "topRated": "Mejor calificado",
+      "servicesIncluded": "Servicios incluidos",
+      "save": "Ahorrar",
+      "from": "Desde",
+      "bookNow": "Reservar ahora",
+      "startingFrom": "Desde",
+      "bookingsCount": "reservas",
+      "viewProfile": "Ver perfil",
+      "experienceSuffix": "experiencia",
+      "reviewsCount": "reseñas",
+      "popularTag": "⭐ Popular",
+      "awards": "Premios",
+      "professionalGrooming": "Servicios profesionales de belleza personalizados para ti",
+      "saveMore": "Ahorra más con nuestros paquetes seleccionados",
+      "takeLook": "Echa un vistazo a nuestro trabajo y ambiente",
+      "off": "DESC"
+    },
+    "highlights": {
+      "verifiedBusiness": "Negocio verificado",
+      "satisfaction": "98% de satisfacción",
+      "awardWinning": "Premiado",
+      "premiumServices": "Servicios premium"
+    },
+    "salon": {
+      "name": "LuxeCuts Studio",
+      "tagline": "Donde el estilo se encuentra con la perfección",
+      "description": "LuxeCuts Studio ofrece cortes de cabello elegantes, servicios de belleza y cuidado con atención experta y una sensación lujosa y moderna. Nuestro equipo de profesionales experimentados se dedica a hacer que te veas y te sientas mejor."
+    },
+    "awards": {
+      "award1": {
+        "title": "Premio de excelencia de salón de élite",
+        "organization": "Comité de premios de estilo urbano",
+        "description": "Reconoce a LuxeCuts Studio por su calidad de servicio excepcional, estilo premium y entrega constante de satisfacción al cliente de primer nivel."
+      },
+      "award2": {
+        "title": "Premio al mejor estudio de estilo moderno",
+        "organization": "Comité de premios de estilo urbano",
+        "description": "Reconoce a LuxeCuts Studio por su calidad de servicio excepcional, estilo premium y entrega constante de satisfacción al cliente de primer nivel."
+      }
+    },
+    "services": {
+      "haircut": "Corte de cabello",
+      "nailArt": "Arte de uñas",
+      "hairColor": "Color de cabello",
+      "facial": "Facial",
+      "hairSpa": "Spa capilar",
+      "massage": "Masaje"
+    },
+    "packages": {
+      "basicGrooming": "Cuidado básico",
+      "premiumPackage": "Paquete premium",
+      "deluxeExperience": "Experiencia de lujo",
+      "bridalPackage": "Paquete de novia",
+      "spaRetreat": "Retiro de spa",
+      "mensExecutive": "Ejecutivo masculino"
+    },
+    "packageServices": {
+      "haircut": "Corte de cabello",
+      "beardTrim": "Recorte de barba",
+      "facial": "Facial",
+      "hairWash": "Lavado de cabello",
+      "hairSpa": "Spa capilar",
+      "massage": "Masaje",
+      "makeup": "Maquillaje",
+      "hairStyling": "Peinado",
+      "manicure": "Manicura",
+      "pedicure": "Pedicura",
+      "fullBodyMassage": "Masaje de cuerpo completo",
+      "steamBath": "Baño de vapor",
+      "headMassage": "Masaje de cabeza"
+    },
+    "stylists": {
+      "stylist1": {
+        "name": "John Smith",
+        "role": "Estilista senior"
+      },
+      "stylist2": {
+        "name": "Sarah Johnson",
+        "role": "Colorista capilar"
+      },
+      "stylist3": {
+        "name": "Mike Wilson",
+        "role": "Barbero"
+      },
+      "stylist4": {
+        "name": "Emily Davis",
+        "role": "Especialista en spa"
+      }
+    },
+    "specialties": {
+      "haircut": "Corte de cabello",
+      "styling": "Peinado",
+      "coloring": "Coloración",
+      "highlights": "Reflejos",
+      "beard": "Barba",
+      "shaving": "Afeitado",
+      "facialSpecialty": "Facial",
+      "massageSpecialty": "Masaje"
+    },
+    "reviews": {
+      "review1": {
+        "name": "Michael Anderson",
+        "location": "Estados Unidos",
+        "comment": "¡Servicio excepcional! Los estilistas son altamente calificados y el ambiente es increíblemente acogedor. He estado viniendo aquí durante meses y siempre me voy satisfecho."
+      },
+      "review2": {
+        "name": "Sarah Martinez",
+        "location": "Canadá",
+        "comment": "¡La mejor experiencia de salón que he tenido! La atención al detalle y el profesionalismo son excepcionales. Recomiendo ampliamente sus paquetes premium."
+      },
+      "review3": {
+        "name": "David Chen",
+        "location": "Reino Unido",
+        "comment": "¡Calidad y servicio increíbles! El personal es amable, calificado y realmente se preocupa por sus clientes. ¡Vale cada centavo!"
+      }
+    }
+  }
+}

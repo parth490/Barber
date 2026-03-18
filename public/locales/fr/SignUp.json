@@ -1,0 +1,59 @@
+{
+  "SignUp": {
+    "slider": {
+      "slide1Title": "Découvrez les services premium",
+      "slide1Subtitle": "Réservez votre rendez-vous en quelques clics",
+      "slide2Title": "Professionnels experts",
+      "slide2Subtitle": "Connectez-vous avec des prestataires de services les mieux notés",
+      "slide3Title": "Expérience fluide",
+      "slide3Subtitle": "Gérez toutes vos réservations au même endroit"
+    },
+    "topBar": {
+      "signIn": "Se connecter"
+    },
+    "form": {
+      "title": "Créez votre compte !",
+      "subtitle": "Inscrivez-vous pour commencer votre voyage",
+      "firstName": "Prénom",
+      "firstNamePlaceholder": "Entrez le prénom",
+      "lastName": "Nom de famille",
+      "lastNamePlaceholder": "Entrez le nom de famille",
+      "email": "Votre e-mail",
+      "emailPlaceholder": "Entrez votre e-mail",
+      "mobile": "Numéro de téléphone",
+      "mobilePlaceholder": "Entrez le numéro de téléphone",
+      "agreeWith": "J'accepte les",
+      "termsOfUse": "Conditions d'utilisation",
+      "and": "et la",
+      "privacyPolicy": "Politique de confidentialité",
+      "pleaseWait": "Veuillez patienter...",
+      "signUp": "S'inscrire",
+      "instantSignUp": "Inscription instantanée",
+      "continueWithGoogle": "Continuer avec Google",
+      "continueWithFacebook": "Continuer avec Facebook"
+    },
+    "otp": {
+      "title": "Vérification OTP",
+      "subtitle": "Nous avons envoyé un code à",
+      "enterCode": "Entrez le code de vérification",
+      "verifying": "Vérification en cours...",
+      "verifyOtp": "Vérifier OTP",
+      "back": "Retour",
+      "resendIn": "Renvoyer dans",
+      "sending": "Envoi en cours...",
+      "resendOtp": "Renvoyer OTP"
+    },
+    "footer": {
+      "alreadyHaveAccount": "Vous avez déjà un compte ?",
+      "signIn": "Se connecter"
+    },
+    "errors": {
+      "firstNameRequired": "Le prénom est requis",
+      "lastNameRequired": "Le nom de famille est requis",
+      "emailRequired": "L'e-mail est requis",
+      "emailInvalid": "Entrez un e-mail valide",
+      "mobileRequired": "Le numéro de téléphone est requis",
+      "termsRequired": "Veuillez accepter les termes et conditions"
+    }
+  }
+}

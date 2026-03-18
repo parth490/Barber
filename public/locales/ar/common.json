@@ -1,0 +1,23 @@
+{
+  "buttons": {
+    "bookNow": "احجز الآن",
+    "learnMore": "اعرف المزيد",
+    "submit": "إرسال",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "viewAll": "عرض الكل",
+    "seeMore": "المزيد"
+  },
+  "form": {
+    "required": "هذا الحقل مطلوب",
+    "invalidEmail": "عنوان البريد الإلكتروني غير صحيح",
+    "passwordMismatch": "كلمات المرور غير متطابقة"
+  },
+  "messages": {
+    "success": "نجح!",
+    "error": "حدث خطأ ما",
+    "loading": "جاري التحميل..."
+  }
+}

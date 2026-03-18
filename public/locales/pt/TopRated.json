@@ -1,0 +1,112 @@
+{
+  "TopRated": {
+    "pageTitle": "Salões Mais Bem Avaliados",
+    "title": "Salões Mais Bem Avaliados",
+    "seeAll": "Ver Todos",
+    "salonsFound": "{{count}} salões encontrados",
+    "searchPlaceholder": "Buscar salões, serviços...",
+    "filters": "Filtros",
+    "sortBy": "Ordenar Por",
+    "priceRange": "Faixa de Preço",
+    "services": "Serviços",
+    "availability": "Disponibilidade",
+    "reset": "Redefinir",
+    "applyFilters": "Aplicar Filtros",
+    "sort": "Ordenar:",
+    "noSalonsFound": "Nenhum salão encontrado",
+    "noSalonsMessage": "Tente ajustar sua pesquisa ou filtros para encontrar o que você está procurando.",
+    "clearAllFilters": "Limpar Todos os Filtros",
+    "featured": "DESTAQUE",
+    "status": {
+      "open": "ABERTO",
+      "closed": "FECHADO"
+    },
+    "filterOptions": {
+      "sortBy": {
+        "rating": "Avaliação",
+        "distance": "Distância",
+        "priceLowToHigh": "Preço: Do Menor ao Maior",
+        "priceHighToLow": "Preço: Do Maior ao Menor",
+        "mostReviewed": "Mais Avaliado"
+      },
+      "availability": {
+        "all": "Todos",
+        "openNow": "Aberto Agora",
+        "closed": "Fechado"
+      }
+    },
+    "serviceTypes": {
+      "haircut": "Corte de Cabelo",
+      "styling": "Penteado",
+      "color": "Coloração",
+      "makeup": "Maquiagem",
+      "facial": "Facial",
+      "spa": "Spa",
+      "massage": "Massagem",
+      "nails": "Unhas",
+      "beard": "Barba",
+      "shave": "Barbear",
+      "hair": "Cabelo",
+      "treatment": "Tratamento",
+      "trim": "Aparo"
+    },
+    "salons": {
+      "salon1": {
+        "name": "Estúdio LuxeCuts",
+        "address": "Rua Collins, Nova York"
+      },
+      "salon2": {
+        "name": "Zona Glamour",
+        "address": "Avenida Madison, Nova York"
+      },
+      "salon3": {
+        "name": "Estilos Urbanos",
+        "address": "Brooklyn Heights, Nova York"
+      },
+      "salon4": {
+        "name": "Salão de Beleza Elite",
+        "address": "5ª Avenida, Nova York"
+      },
+      "salon5": {
+        "name": "A Barbearia",
+        "address": "West Village, Nova York"
+      },
+      "salon6": {
+        "name": "Spa e Salão Serenity",
+        "address": "Upper East Side, Nova York"
+      },
+      "salon7": {
+        "name": "Estúdio de Cabelo Chic",
+        "address": "SoHo, Nova York"
+      },
+      "salon8": {
+        "name": "Salão Royal Treatment",
+        "address": "Tribeca, Nova York"
+      },
+      "luxeCuts": {
+        "name": "LuxeCuts Signature",
+        "address": "Park Avenue, Nova York"
+      },
+      "glowCraft": {
+        "name": "GlowCraft Beauty",
+        "address": "Chelsea, Nova York"
+      },
+      "styleHub": {
+        "name": "StyleHub Lounge",
+        "address": "Midtown, Nova York"
+      },
+      "eleganceSpa": {
+        "name": "Elegance Spa & Salão",
+        "address": "Upper West Side, Nova York"
+      },
+      "primeCuts": {
+        "name": "PrimeCuts Barbearia",
+        "address": "East Village, Nova York"
+      },
+      "glamourHouse": {
+        "name": "Glamour House",
+        "address": "Greenwich Village, Nova York"
+      }
+    }
+  }
+}

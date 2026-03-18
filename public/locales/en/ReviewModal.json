@@ -1,0 +1,10 @@
+{
+  "ReviewModal": {
+    "title": "Rate Your Experience",
+    "feedbackLabel": "Feedback",
+    "feedbackPlaceholder": "Write your feedback here...",
+    "submitButton": "Submit",
+    "submitting": "Submitting...",
+    "selectRatingAlert": "Please select a rating"
+  }
+}

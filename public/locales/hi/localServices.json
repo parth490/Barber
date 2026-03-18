@@ -1,0 +1,27 @@
+{
+  "localServices": {
+    "title": "सर्वश्रेष्ठ स्थानीय सेवाएं",
+    "seeAll": "सभी देखें",
+    "tabs": {
+      "haircut": "हेयरकट",
+      "makeup": "मेकअप",
+      "pedicure": "पेडीक्योर",
+      "massage": "मालिश",
+      "facial": "फेशियल"
+    },
+    "serviceNames": {
+      "classicCropCut": "क्लासिक क्रॉप कट",
+      "modernFade": "मॉडर्न फेड",
+      "beardTrim": "दाढ़ी ट्रिम",
+      "hairStyling": "हेयर स्टाइलिंग",
+      "bridalMakeup": "दुल्हन का मेकअप",
+      "partyMakeup": "पार्टी मेकअप",
+      "naturalLook": "प्राकृतिक लुक",
+      "hdMakeup": "एचडी मेकअप",
+      "swedishMassage": "स्वीडिश मसाज",
+      "deepTissue": "डीप टिश्यू",
+      "hotStone": "हॉट स्टोन",
+      "aromatherapy": "अरोमाथेरेपी"
+    }
+  }
+}

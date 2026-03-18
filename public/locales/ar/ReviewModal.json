@@ -1,0 +1,10 @@
+{
+  "ReviewModal": {
+    "title": "قيم تجربتك",
+    "feedbackLabel": "التعليقات",
+    "feedbackPlaceholder": "اكتب ملاحظاتك هنا...",
+    "submitButton": "إرسال",
+    "submitting": "جاري الإرسال...",
+    "selectRatingAlert": "الرجاء اختيار تقييم"
+  }
+}

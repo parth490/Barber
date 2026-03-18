@@ -1,0 +1,104 @@
+{
+  "servicesContent": {
+  "pageTitle": "Services",
+  "pageSubtitle": "Explore our range of premium barber services",
+  "heading": "Services",
+  "back": "Back",
+  "premiumGrooming": "Premium Grooming",
+  "selectYourService": "Select Your Service",
+  "selectStyle": "Select Style",
+  "findYourSalon": "Find Your Salon",
+  "nearbySalonsTitle": "Nearby Salons",
+  "searchPlaceholder": "Search Salons...",
+  "salonsFound": "{{count}} salons found",
+  "noSalonsFound": "No salons found",
+  "tryAdjustingFilters": "Try adjusting your filters",
+  "clearAllFilters": "Clear all filters",
+  "open": "OPEN",
+  "closed": "CLOSED",
+  "bookNow": "Book Now",
+  "bookService": "Book Service",
+  "offeredBy": "Offered by",
+  "openStatus": "Open",
+  "serviceDescription": "A neat, low-maintenance haircut featuring short sides and a slightly textured top. Perfect for a clean, modern look that works for all face shapes and is easy to style every day.",
+  "categories": {
+    "haircut": "Haircut",
+    "shaving": "Shaving",
+    "skincare": "Skincare",
+    "nail": "Nail Services",
+    "makeup": "Makeup",
+    "massage": "Massage",
+    "waxing": "Waxing",
+    "hair-treatment": "Hair Treatments",
+    "waxing2": "Waxing",
+    "Hair Treatment": "Hair Treatment",
+    "Spa": "Spa",
+    "Other Services": "Other Services"
+  },
+  "serviceTypes": {
+    "women": "Women",
+    "men": "Men",
+    "kids": "Kids"
+  },
+  "styles": {
+    "straightCut": "Straight Cut",
+    "layerCut": "Layer Cut",
+    "featherCut": "Feather Cut",
+    "wolfCut": "Wolf Cut",
+    "stepCut": "Step Cut",
+    "uCut": "U - Cut",
+    "buzzCut": "Buzz Cut",
+    "fadeCut": "Fade Cut",
+    "undercut": "Undercut",
+    "crewCut": "Crew Cut",
+    "pompadour": "Pompadour",
+    "quiff": "Quiff",
+    "classicCut": "Classic Cut",
+    "bowlCut": "Bowl Cut",
+    "spikyCut": "Spiky Cut",
+    "sidePart": "Side Part",
+    "mohawk": "Mohawk"
+  },
+  "filter": {
+    "title": "Filters",
+    "priceRange": "Price Range",
+    "distance": "Distance",
+    "within1km": "Within 1 Km",
+    "within2km": "Within 2 Km",
+    "within5km": "Within 5 Km",
+    "salonType": "Salon Type",
+    "unisex": "Unisex",
+    "men": "Men",
+    "women": "Women",
+    "rating": "Rating",
+    "clearAll": "Clear All",
+    "apply": "Apply"
+  },
+  "imageQuality": {
+    "title": "Image Quality",
+    "lowDesc": "Low quality - Saves data",
+    "mediumDesc": "Medium quality",
+    "highDesc": "High quality",
+    "original": "Original",
+    "originalDesc": "Best quality"
+  },
+  "salons": {
+    "luxeCuts": {
+      "name": "LuxeCuts Studio",
+      "address": "Collins street, NYC"
+    },
+    "glowCraft": {
+      "name": "GlowCraft Salon",
+      "address": "Collins street, NYC"
+    },
+    "styleHive": {
+      "name": "StyleHive Studio",
+      "address": "Collins street, NYC"
+    },
+    "novaCuts": {
+      "name": "NovaCuts Salon",
+      "address": "Collins street, NYC"
+    }
+  }
+  }
+}

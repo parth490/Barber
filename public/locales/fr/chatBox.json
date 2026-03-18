@@ -1,0 +1,33 @@
+{
+  "ChatBox": {
+    "title": "ChatBot",
+    "status": "En ligne",
+    "today": "Aujourd'hui",
+    "inputPlaceholder": "Tapez un message",
+    "tooltip": "Discutez avec nous",
+    "initialMessage": "Bonjour 👋 Je suis votre assistant ! Comment puis-je vous aider aujourd'hui ?",
+    "quickActions": {
+      "bookAppointment": "Prendre rendez-vous",
+      "services": "Services",
+      "pricing": "Tarifs",
+      "location": "Emplacement"
+    },
+    "quickMessages": {
+      "bookAppointment": "Je veux prendre un rendez-vous",
+      "services": "Quels services offrez-vous ?",
+      "pricing": "Quels sont vos tarifs ?",
+      "location": "Où êtes-vous situé ?"
+    },
+    "responses": {
+      "booking": "Je serais ravi de vous aider à prendre un rendez-vous ! 📅 Veuillez visiter notre page de réservation ou dites-moi quel service vous intéresse.",
+      "pricing": "Nos tarifs varient selon le service. Les coupes de cheveux commencent à 25 $, le maquillage à partir de 50 $ et les services de spa à partir de 40 $. Souhaitez-vous plus de détails sur un service spécifique ?",
+      "hours": "Nous sommes ouverts du lundi au vendredi : 9h-20h, samedi : 9h-18h et dimanche : 10h-16h. 🕐",
+      "location": "Nous sommes situés au 123 Beauty Street, centre-ville. Vous pouvez nous trouver sur la page Explorer avec les directions ! 📍",
+      "services": "Nous offrons une variété de services comprenant : 💇 Coupes de cheveux, 💄 Maquillage, 💅 Pédicure, 🧖 Soins du visage, et 💆 Massage. Lequel vous intéresse ?",
+      "greeting": "Bonjour ! 👋 Comment puis-je vous aider aujourd'hui ? N'hésitez pas à poser des questions sur nos services, nos tarifs ou pour prendre un rendez-vous.",
+      "thanks": "Je vous en prie ! 😊 Y a-t-il autre chose avec quoi je peux vous aider ?",
+      "goodbye": "Au revoir ! Passez une merveilleuse journée ! ✨ N'hésitez pas à discuter quand vous avez besoin d'aide.",
+      "default": "Merci pour votre message ! Pour des demandes spécifiques, veuillez contacter notre équipe de support ou visiter notre page FAQ. Y a-t-il quelque chose de spécifique avec quoi je peux vous aider ? 🤔"
+    }
+  }
+}

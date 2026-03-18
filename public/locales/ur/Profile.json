@@ -1,0 +1,110 @@
+{
+  "Profile": {
+    "editProfile": "پروفائل میں ترمیم کریں",
+    "accountOverview": "اکاؤنٹ کا جائزہ",
+    "accountOverviewDesc": "آپ کی ذاتی تفصیلات اور سرگرمی کا خلاصہ",
+    "memberSince": "رکن ہیں",
+    "membership": "رکنیت",
+    "totalVisits": "کل دورے",
+    "rewardPoints": "انعامی پوائنٹس",
+    "preferredStylist": "پسندیدہ اسٹائلسٹ",
+    "points": "پوائنٹس",
+    "menuItems": {
+      "bookings": "میری بکنگز",
+      "favorites": "پسندیدہ",
+      "history": "سابقہ ریکارڈ",
+      "rewards": "انعامات",
+      "notifications": "اطلاعات",
+      "settings": "ترتیبات"
+    },
+    "bookings": {
+      "title": "میری بکنگز",
+      "subtitle": "آپ کی آنے والی اپائنٹمنٹس"
+    },
+    "favorites": {
+      "title": "پسندیدہ",
+      "subtitle": "آپ کی محفوظ شدہ خدمات"
+    },
+    "history": {
+      "title": "سابقہ ریکارڈ",
+      "subtitle": "آپ کی سابقہ اپائنٹمنٹس"
+    },
+    "rewards": {
+      "title": "انعامات",
+      "subtitle": "اپنے پوائنٹس کو انعامات کے لیے استعمال کریں"
+    },
+    "notifications": {
+      "title": "اطلاعات",
+      "subtitle": "اپنی تازہ ترین سرگرمیوں سے باخبر رہیں",
+      "markAllRead": "سب کو پڑھا ہوا نشان زد کریں",
+      "hoursAgo": "گھنٹے پہلے",
+      "dayAgo": "دن پہلے",
+      "daysAgo": "دن پہلے",
+      "types": {
+        "bookingConfirmed": "بکنگ کی تصدیق ہو گئی",
+        "bookingConfirmedDesc": "28 جنوری کو صبح 10:00 بجے آپ کی بال کٹوانے اور داڑھی کی اپائنٹمنٹ کی تصدیق ہو گئی ہے",
+        "specialOffer": "خصوصی پیشکش!",
+        "specialOfferDesc": "اس ہفتے کے آخر میں تمام بالوں کی خدمات پر 20% چھوٹ حاصل کریں۔ کوڈ استعمال کریں: WEEKEND20",
+        "rateVisit": "اپنے دورے کی درجہ بندی کریں",
+        "rateVisitDesc": "لکس کٹس اسٹوڈیو میں آپ کا تجربہ کیسا رہا؟ جائزہ چھوڑیں!",
+        "reminder": "یاد دہانی",
+        "reminderDesc": "آپ کی اپائنٹمنٹ کل دوپہر 2:30 بجے ہے۔ مت بھولیے!",
+        "newService": "نئی خدمت دستیاب ہے",
+        "newServiceDesc": "پریمیم مصنوعات کے ساتھ ہمارے نئے ہیئر سپا ٹریٹمنٹ کو دیکھیں!",
+        "pointsEarned": "پوائنٹس حاصل کیے!",
+        "pointsEarnedDesc": "آپ نے اپنے آخری دورے سے 50 انعامی پوائنٹس حاصل کیے۔ کل: 1420 پوائنٹس"
+      }
+    },
+    "settings": {
+      "title": "ترتیبات",
+      "subtitle": "اپنے اکاؤنٹ کی ترتیبات کا نظم کریں",
+      "language": "زبان",
+      "languageValue": "اردو",
+      "currency": "کرنسی",
+      "currencyValue": "USD ($)",
+      "version": "ورژن",
+      "privacyPolicy": "رازداری کی پالیسی",
+      "privacyPolicyDesc": "ہماری رازداری کی شرائط پڑھیں",
+      "termsOfService": "سروس کی شرائط",
+      "termsOfServiceDesc": "شرائط و ضوابط دیکھیں"
+    },
+    "editProfileModal": {
+      "title": "پروفائل میں ترمیم کریں",
+      "subtitle": "اپنی ذاتی معلومات کو اپ ڈیٹ کریں",
+      "fullName": "پورا نام",
+      "emailAddress": "ای میل ایڈریس",
+      "phoneNumber": "فون نمبر",
+      "uploadHint": "تصویر اپ لوڈ کرنے کے لیے کیمرہ آئیکن پر کلک کریں",
+      "cancel": "منسوخ کریں",
+      "saveChanges": "تبدیلیاں محفوظ کریں",
+      "imageTypeError": "براہ کرم ایک تصویر کی فائل منتخب کریں",
+      "imageSizeError": "تصویر کا سائز 5MB سے کم ہونا چاہیے"
+    },
+    "bookingsData": {
+      "service1": "بال کٹوانا اور داڑھی",
+      "service2": "بالوں کا رنگ",
+      "service3": "پریمیم پیکج",
+      "service4": "داڑھی کی اسٹائلنگ",
+      "stylist1": "جان سمتھ",
+      "stylist2": "سارہ جانسن",
+      "stylist3": "مائیک ولسن"
+    },
+    "favoritesData": {
+      "name1": "پریمیم بال کٹوانا",
+      "name2": "داڑھی کی تراش",
+      "name3": "ہیئر سپا",
+      "name4": "بالوں کا رنگ"
+    },
+    "historyData": {
+      "service1": "کلاسک بال کٹوانا",
+      "service2": "داڑھی کی تراش",
+      "service3": "پریمیم پیکج",
+      "service4": "ہیئر سپا"
+    },
+    "rewardsData": {
+      "title1": "مفت داڑھی کی تراش",
+      "title2": "بال کٹوانے پر 20% چھوٹ",
+      "title3": "مفت ہیئر سپا"
+    }
+  }
+}

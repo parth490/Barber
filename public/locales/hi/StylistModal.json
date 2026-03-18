@@ -1,0 +1,19 @@
+{
+  "StylistModal": {
+    "rating": "रेटिंग",
+    "reviews": "समीक्षाएं",
+    "yearsExp": "वर्ष अनुभव",
+    "about": "के बारे में",
+    "aboutDescription": "सौंदर्य उद्योग में {experience} के अनुभव के साथ एक अत्यधिक कुशल {role} है। विवरण पर असाधारण ध्यान और व्यक्तिगत लुक बनाने के लिए जाना जाता है जो प्रत्येक ग्राहक की अनूठी विशेषताओं को बढ़ाता है।",
+    "specialties": "विशेषताएं",
+    "availability": "उपलब्धता",
+    "workingDays": "कार्य दिवस",
+    "workingDaysValue": "सोम - शनि",
+    "workingHours": "कार्य समय",
+    "workingHoursValue": "सुबह 9:00 - रात 8:00",
+    "recentReviews": "हाल की समीक्षाएं",
+    "happyCustomer": "खुश ग्राहक",
+    "reviewComment": "अद्भुत सेवा! {name} अविश्वसनीय रूप से प्रतिभाशाली और पेशेवर हैं।",
+    "bookNow": "अभी बुक करें"
+  }
+}

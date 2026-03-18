@@ -1,0 +1,43 @@
+{
+  "login": {
+    "slider": {
+      "slide1Title": "Bem-vindo de volta",
+      "slide1Subtitle": "Continue sua jornada conosco",
+      "slide2Title": "Serviços premium",
+      "slide2Subtitle": "Acesse recursos e benefícios exclusivos",
+      "slide3Title": "Experiência perfeita",
+      "slide3Subtitle": "Gerencie todas as suas reservas em um só lugar"
+    },
+    "topBar": {
+      "signUp": "Cadastrar"
+    },
+    "form": {
+      "title": "Bem-vindo de volta!",
+      "subtitle": "Faça login para continuar sua jornada",
+      "mobile": "Número de celular",
+      "mobilePlaceholder": "Digite o número de celular",
+      "pleaseWait": "Por favor, aguarde...",
+      "login": "Entrar"
+    },
+    "otp": {
+      "title": "Verificação OTP",
+      "subtitle": "Enviamos um código para",
+      "enterCode": "Digite o código de verificação",
+      "verifying": "Verificando...",
+      "verifyOtp": "Verificar OTP",
+      "back": "Voltar",
+      "resendIn": "Reenviar em",
+      "sending": "Enviando...",
+      "resendOtp": "Reenviar OTP"
+    },
+    "footer": {
+      "noAccount": "Não tem uma conta?",
+      "signUp": "Cadastrar"
+    },
+    "errors": {
+      "mobileRequired": "O número de celular é obrigatório",
+      "onlyNumbers": "Somente números são permitidos",
+      "validNumber": "Digite um número válido de 10 dígitos"
+    }
+  }
+}

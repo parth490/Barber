@@ -1,0 +1,59 @@
+{
+  "SignUp": {
+    "slider": {
+      "slide1Title": "Откройте для себя премиум-услуги",
+      "slide1Subtitle": "Забронируйте встречу всего за несколько кликов",
+      "slide2Title": "Опытные профессионалы",
+      "slide2Subtitle": "Свяжитесь с лучшими поставщиками услуг",
+      "slide3Title": "Бесшовный опыт",
+      "slide3Subtitle": "Управляйте всеми своими бронированиями в одном месте"
+    },
+    "topBar": {
+      "signIn": "Войти"
+    },
+    "form": {
+      "title": "Создайте свою учетную запись!",
+      "subtitle": "Зарегистрируйтесь, чтобы начать свое путешествие",
+      "firstName": "Имя",
+      "firstNamePlaceholder": "Введите имя",
+      "lastName": "Фамилия",
+      "lastNamePlaceholder": "Введите фамилию",
+      "email": "Ваш email",
+      "emailPlaceholder": "Введите ваш email",
+      "mobile": "Номер телефона",
+      "mobilePlaceholder": "Введите номер телефона",
+      "agreeWith": "Я согласен с",
+      "termsOfUse": "Условиями использования",
+      "and": "и",
+      "privacyPolicy": "Политикой конфиденциальности",
+      "pleaseWait": "Пожалуйста, подождите...",
+      "signUp": "Зарегистрироваться",
+      "instantSignUp": "Мгновенная регистрация",
+      "continueWithGoogle": "Продолжить с Google",
+      "continueWithFacebook": "Продолжить с Facebook"
+    },
+    "otp": {
+      "title": "Проверка OTP",
+      "subtitle": "Мы отправили код на",
+      "enterCode": "Введите код подтверждения",
+      "verifying": "Проверка...",
+      "verifyOtp": "Подтвердить OTP",
+      "back": "Назад",
+      "resendIn": "Отправить повторно через",
+      "sending": "Отправка...",
+      "resendOtp": "Отправить OTP повторно"
+    },
+    "footer": {
+      "alreadyHaveAccount": "Уже есть аккаунт?",
+      "signIn": "Войти"
+    },
+    "errors": {
+      "firstNameRequired": "Имя обязательно",
+      "lastNameRequired": "Фамилия обязательна",
+      "emailRequired": "Email обязателен",
+      "emailInvalid": "Введите действительный email",
+      "mobileRequired": "Номер телефона обязателен",
+      "termsRequired": "Пожалуйста, примите условия и положения"
+    }
+  }
+}

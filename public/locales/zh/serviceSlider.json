@@ -1,0 +1,16 @@
+{
+  "services": {
+    "title": "服务",
+    "seeAll": "查看全部",
+    "items": {
+      "haircut": "理发",
+      "shaving": "剃须",
+      "skincare": "护肤",
+      "manicure": "美甲",
+      "massage": "按摩",
+      "hairColor": "染发",
+      "facial": "面部护理",
+      "pedicure": "足部护理"
+    }
+  }
+}

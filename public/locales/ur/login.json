@@ -1,0 +1,43 @@
+{
+  "login": {
+    "slider": {
+      "slide1Title": "خوش آمدید",
+      "slide1Subtitle": "ہمارے ساتھ اپنا سفر جاری رکھیں",
+      "slide2Title": "پریمیم خدمات",
+      "slide2Subtitle": "خصوصی خصوصیات اور فوائد تک رسائی حاصل کریں",
+      "slide3Title": "بغیر رکاوٹ تجربہ",
+      "slide3Subtitle": "اپنی تمام بکنگز کو ایک جگہ منظم کریں"
+    },
+    "topBar": {
+      "signUp": "سائن اپ"
+    },
+    "form": {
+      "title": "خوش آمدید!",
+      "subtitle": "اپنا سفر جاری رکھنے کے لیے سائن ان کریں",
+      "mobile": "موبائل نمبر",
+      "mobilePlaceholder": "موبائل نمبر درج کریں",
+      "pleaseWait": "براہ کرم انتظار کریں...",
+      "login": "لاگ ان"
+    },
+    "otp": {
+      "title": "OTP کی تصدیق",
+      "subtitle": "ہم نے ایک کوڈ بھیجا ہے",
+      "enterCode": "تصدیقی کوڈ درج کریں",
+      "verifying": "تصدیق ہو رہی ہے...",
+      "verifyOtp": "OTP کی تصدیق کریں",
+      "back": "واپس",
+      "resendIn": "دوبارہ بھیجیں",
+      "sending": "بھیجا جا رہا ہے...",
+      "resendOtp": "OTP دوبارہ بھیجیں"
+    },
+    "footer": {
+      "noAccount": "اکاؤنٹ نہیں ہے؟",
+      "signUp": "سائن اپ"
+    },
+    "errors": {
+      "mobileRequired": "موبائل نمبر درکار ہے",
+      "onlyNumbers": "صرف نمبر کی اجازت ہے",
+      "validNumber": "10 ہندسوں کا درست نمبر درج کریں"
+    }
+  }
+}

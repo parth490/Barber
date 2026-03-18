@@ -1,0 +1,110 @@
+{
+  "Profile": {
+    "editProfile": "Modifier le profil",
+    "accountOverview": "Aperçu du compte",
+    "accountOverviewDesc": "Vos détails personnels et résumé d'activité",
+    "memberSince": "Membre depuis",
+    "membership": "Adhésion",
+    "totalVisits": "Visites totales",
+    "rewardPoints": "Points de récompense",
+    "preferredStylist": "Styliste préféré",
+    "points": "Points",
+    "menuItems": {
+      "bookings": "Mes réservations",
+      "favorites": "Favoris",
+      "history": "Historique",
+      "rewards": "Récompenses",
+      "notifications": "Notifications",
+      "settings": "Paramètres"
+    },
+    "bookings": {
+      "title": "Mes réservations",
+      "subtitle": "Vos rendez-vous à venir"
+    },
+    "favorites": {
+      "title": "Favoris",
+      "subtitle": "Vos services enregistrés"
+    },
+    "history": {
+      "title": "Historique",
+      "subtitle": "Vos rendez-vous passés"
+    },
+    "rewards": {
+      "title": "Récompenses",
+      "subtitle": "Échangez vos points contre des récompenses"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "subtitle": "Restez informé de vos dernières activités",
+      "markAllRead": "Tout marquer comme lu",
+      "hoursAgo": "il y a des heures",
+      "dayAgo": "il y a un jour",
+      "daysAgo": "il y a des jours",
+      "types": {
+        "bookingConfirmed": "Réservation confirmée",
+        "bookingConfirmedDesc": "Votre rendez-vous pour Coupe & Barbe est confirmé pour le 28 janv. à 10h00",
+        "specialOffer": "Offre spéciale!",
+        "specialOfferDesc": "Obtenez 20% de réduction sur tous les services de cheveux ce week-end. Code: WEEKEND20",
+        "rateVisit": "Évaluez votre visite",
+        "rateVisitDesc": "Comment s'est passée votre expérience au Studio LuxeCuts? Laissez un avis!",
+        "reminder": "Rappel",
+        "reminderDesc": "Votre rendez-vous est demain à 14h30. N'oubliez pas!",
+        "newService": "Nouveau service disponible",
+        "newServiceDesc": "Découvrez notre nouveau traitement Spa Cheveux avec des produits premium!",
+        "pointsEarned": "Points gagnés!",
+        "pointsEarnedDesc": "Vous avez gagné 50 points de récompense lors de votre dernière visite. Total: 1420 points"
+      }
+    },
+    "settings": {
+      "title": "Paramètres",
+      "subtitle": "Gérez les paramètres de votre compte",
+      "language": "Langue",
+      "languageValue": "Français",
+      "currency": "Devise",
+      "currencyValue": "USD ($)",
+      "version": "Version",
+      "privacyPolicy": "Politique de confidentialité",
+      "privacyPolicyDesc": "Lire nos conditions de confidentialité",
+      "termsOfService": "Conditions d'utilisation",
+      "termsOfServiceDesc": "Voir les termes et conditions"
+    },
+    "editProfileModal": {
+      "title": "Modifier le profil",
+      "subtitle": "Mettez à jour vos informations personnelles",
+      "fullName": "Nom complet",
+      "emailAddress": "Adresse e-mail",
+      "phoneNumber": "Numéro de téléphone",
+      "uploadHint": "Cliquez sur l'icône de la caméra pour télécharger une photo",
+      "cancel": "Annuler",
+      "saveChanges": "Enregistrer les modifications",
+      "imageTypeError": "Veuillez sélectionner un fichier image",
+      "imageSizeError": "La taille de l'image doit être inférieure à 5 Mo"
+    },
+    "bookingsData": {
+      "service1": "Coupe et barbe",
+      "service2": "Coloration",
+      "service3": "Forfait premium",
+      "service4": "Styling barbe",
+      "stylist1": "John Smith",
+      "stylist2": "Sarah Johnson",
+      "stylist3": "Mike Wilson"
+    },
+    "favoritesData": {
+      "name1": "Coupe premium",
+      "name2": "Taille de barbe",
+      "name3": "Spa cheveux",
+      "name4": "Coloration"
+    },
+    "historyData": {
+      "service1": "Coupe classique",
+      "service2": "Taille de barbe",
+      "service3": "Forfait premium",
+      "service4": "Spa cheveux"
+    },
+    "rewardsData": {
+      "title1": "Taille de barbe gratuite",
+      "title2": "20% de réduction sur la coupe",
+      "title3": "Spa cheveux gratuit"
+    }
+  }
+}

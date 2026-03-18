@@ -1,0 +1,126 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "حجز موعد",
+      "subtitle": "أكمل حجزك في خطوات بسيطة"
+    },
+    "steps": {
+      "services": "الخدمات",
+      "dateTime": "التاريخ والوقت",
+      "payment": "الدفع",
+      "confirm": "تأكيد"
+    },
+    "serviceTabs": {
+      "men": "رجال",
+      "women": "نساء",
+      "kids": "أطفال"
+    },
+    "services": {
+      "haircut": "قص شعر",
+      "beardTrim": "تهذيب اللحية",
+      "hairColor": "صبغة شعر",
+      "headMassage": "تدليك الرأس",
+      "facial": "العناية بالبشرة",
+      "hairSpa": "سبا الشعر",
+      "spickHair": "تصفيف الشعر",
+      "haircutStyling": "قص وتصفيف الشعر",
+      "nailArt": "فن الأظافر",
+      "manicure": "مانيكير",
+      "pedicure": "باديكير",
+      "massage": "تدليك",
+      "kidsHaircut": "قص شعر الأطفال",
+      "kidsHairStyling": "تصفيف شعر الأطفال",
+      "kidsSpa": "سبا الأطفال",
+      "kidsHairColor": "صبغة شعر الأطفال"
+    },
+    "categories": {
+      "hair": "شعر",
+      "body": "جسم",
+      "skin": "بشرة",
+      "nails": "أظافر"
+    },
+    "selectServices": {
+      "title": "اختر الخدمات",
+      "subtitle": "اختر الخدمات التي تريد حجزها",
+      "selected": "مختارة",
+      "noServices": "لا توجد خدمات متاحة في هذه الفئة",
+      "selectedServices": "الخدمات المختارة:"
+    },
+    "dateTime": {
+      "title": "اختر التاريخ والوقت",
+      "subtitle": "اختر موعدك المفضل",
+      "availableSlots": "الأوقات المتاحة",
+      "selectDateFirst": "يرجى اختيار التاريخ أولاً",
+      "available": "متاح",
+      "selectedLabel": "مختار",
+      "booked": "محجوز"
+    },
+    "calendar": {
+      "months": ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],
+      "days": ["أحد", "إثنين", "ثلاثاء", "أربعاء", "خميس", "جمعة", "سبت"]
+    },
+    "payment": {
+      "title": "طريقة الدفع",
+      "subtitle": "اختر طريقة الدفع المفضلة",
+      "popular": "شائع",
+      "methods": {
+        "card": "بطاقة ائتمان/خصم",
+        "cardDesc": "Visa, Mastercard, Amex",
+        "paypal": "PayPal",
+        "paypalDesc": "دفع سريع وآمن",
+        "apple": "Apple Pay",
+        "appleDesc": "ادفع بـ Touch ID",
+        "google": "Google Pay",
+        "googleDesc": "دفع سريع",
+        "bank": "تحويل بنكي",
+        "bankDesc": "دفع بنكي مباشر"
+      },
+      "cardForm": {
+        "securePayment": "دفع آمن بواسطة Stripe",
+        "cardNumber": "رقم البطاقة",
+        "nameOnCard": "الاسم على البطاقة",
+        "expiryDate": "تاريخ الانتهاء",
+        "cvv": "CVV",
+        "saveCard": "حفظ البطاقة للمدفوعات المستقبلية"
+      }
+    },
+    "promo": {
+      "title": "رمز الخصم",
+      "placeholder": "أدخل رمز الخصم",
+      "apply": "تطبيق",
+      "invalidCode": "رمز خصم غير صالح",
+      "firstBooking": "خصم الحجز الأول",
+      "flatOff": "خصم $10 ثابت"
+    },
+    "orderSummary": {
+      "title": "ملخص الطلب",
+      "noServices": "لم يتم اختيار خدمات",
+      "subtotal": "المجموع الفرعي",
+      "discount": "الخصم",
+      "tax": "الضريبة (10%)",
+      "total": "الإجمالي",
+      "clearAll": "مسح جميع الخدمات"
+    },
+    "confirmation": {
+      "title": "تم تأكيد الحجز!",
+      "subtitle": "تم حجز موعدك بنجاح",
+      "bookingId": "رقم الحجز",
+      "appointmentDetails": "تفاصيل الموعد",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "location": "الموقع",
+      "salonName": "LuxeCuts Studio",
+      "salonAddress": "84 Green Square, Collins street, NYC",
+      "viewBookings": "عرض حجوزاتي",
+      "backToHome": "العودة للرئيسية"
+    },
+    "navigation": {
+      "back": "رجوع",
+      "continue": "متابعة",
+      "step": "خطوة",
+      "of": "من",
+      "processing": "جاري المعالجة...",
+      "confirmPay": "تأكيد والدفع"
+    }
+  }
+}

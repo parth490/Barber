@@ -1,0 +1,46 @@
+{
+  "title": "आस-पास के सैलून",
+  "seeAll": "सभी देखें",
+  "status": {
+    "open": "खुला",
+    "close": "बंद"
+  },
+  "salons": {
+    "maisonGlamour": {
+      "name": "मेजॉन डी ग्लैमर",
+      "location": "कॉलिन्स स्ट्रीट, न्यूयॉर्क",
+      "rating": 4.5,
+      "distance": "1.5 किमी"
+    },
+    "glowCraftStudio": {
+      "name": "ग्लो क्राफ्ट स्टूडियो",
+      "location": "मैडिसन एवेन्यू, न्यूयॉर्क",
+      "rating": 4.8,
+      "distance": "2.0 किमी"
+    },
+    "styleHub": {
+      "name": "स्टाइल हब ब्यूटी",
+      "location": "पार्क एवेन्यू, न्यूयॉर्क",
+      "rating": 4.7,
+      "distance": "0.8 किमी"
+    },
+    "eleganceSpa": {
+      "name": "एलिगेंस स्पा",
+      "location": "ब्रॉडवे, न्यूयॉर्क",
+      "rating": 4.9,
+      "distance": "3.2 किमी"
+    },
+    "primeCuts": {
+      "name": "प्राइम कट्स",
+      "location": "5वां एवेन्यू, न्यूयॉर्क",
+      "rating": 4.6,
+      "distance": "1.8 किमी"
+    },
+    "glamourHouse": {
+      "name": "ग्लैमर हाउस",
+      "location": "लेक्सिंगटन एवेन्यू, न्यूयॉर्क",
+      "rating": 4.4,
+      "distance": "2.5 किमी"
+    }
+  }
+}

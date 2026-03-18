@@ -1,0 +1,16 @@
+{ 
+  "services": {
+    "title": "الخدمات",
+    "seeAll": "عرض الكل",
+    "items": {
+      "haircut": "قص الشعر",
+      "shaving": "الحلاقة",
+      "skincare": "العناية بالبشرة",
+      "manicure": "عناية الأظافر",
+      "massage": "التدليك",
+      "hairColor": "صبغ الشعر",
+      "facial": "تنظيف البشرة",
+      "pedicure": "عناية القدمين"
+    }
+  } 
+}

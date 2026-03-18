@@ -1,0 +1,16 @@
+{
+  "services": {
+    "title": "Servicios",
+    "seeAll": "Ver Todo",
+    "items": {
+      "haircut": "Corte de Pelo",
+      "shaving": "Afeitado",
+      "skincare": "Cuidado de la Piel",
+      "manicure": "Manicura",
+      "massage": "Masaje",
+      "hairColor": "Coloración",
+      "facial": "Facial",
+      "pedicure": "Pedicura"
+    }
+  }
+}

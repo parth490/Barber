@@ -1,0 +1,10 @@
+{
+  "ReviewModal": {
+    "title": "अपने अनुभव को रेट करें",
+    "feedbackLabel": "प्रतिक्रिया",
+    "feedbackPlaceholder": "यहां अपनी प्रतिक्रिया लिखें...",
+    "submitButton": "जमा करें",
+    "submitting": "जमा हो रहा है...",
+    "selectRatingAlert": "कृपया एक रेटिंग चुनें"
+  }
+}

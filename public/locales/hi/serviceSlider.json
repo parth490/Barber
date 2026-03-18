@@ -1,0 +1,16 @@
+{
+  "services": {
+    "title": "सेवाएं",
+    "seeAll": "सभी देखें",
+    "items": {
+      "haircut": "हेयरकट",
+      "shaving": "शेविंग",
+      "skincare": "त्वचा की देखभाल",
+      "manicure": "मैनीक्योर",
+      "massage": "मालिश",
+      "hairColor": "बालों का रंग",
+      "facial": "फेशियल",
+      "pedicure": "पेडीक्योर"
+    }
+  }
+}

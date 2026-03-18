@@ -1,0 +1,59 @@
+{
+  "SignUp": {
+    "slider": {
+      "slide1Title": "اكتشف الخدمات المميزة",
+      "slide1Subtitle": "احجز موعدك بنقرات قليلة",
+      "slide2Title": "محترفون خبراء",
+      "slide2Subtitle": "تواصل مع مقدمي الخدمات الأعلى تقييماً",
+      "slide3Title": "تجربة سلسة",
+      "slide3Subtitle": "أدر جميع حجوزاتك في مكان واحد"
+    },
+    "topBar": {
+      "signIn": "تسجيل الدخول"
+    },
+    "form": {
+      "title": "أنشئ حسابك!",
+      "subtitle": "سجل لبدء رحلتك",
+      "firstName": "الاسم الأول",
+      "firstNamePlaceholder": "أدخل الاسم الأول",
+      "lastName": "اسم العائلة",
+      "lastNamePlaceholder": "أدخل اسم العائلة",
+      "email": "بريدك الإلكتروني",
+      "emailPlaceholder": "أدخل بريدك الإلكتروني",
+      "mobile": "رقم الهاتف",
+      "mobilePlaceholder": "أدخل رقم الهاتف",
+      "agreeWith": "أوافق على",
+      "termsOfUse": "شروط الاستخدام",
+      "and": "و",
+      "privacyPolicy": "سياسة الخصوصية",
+      "pleaseWait": "يرجى الانتظار...",
+      "signUp": "تسجيل",
+      "instantSignUp": "تسجيل فوري",
+      "continueWithGoogle": "المتابعة باستخدام Google",
+      "continueWithFacebook": "المتابعة باستخدام Facebook"
+    },
+    "otp": {
+      "title": "التحقق من OTP",
+      "subtitle": "لقد أرسلنا رمزاً إلى",
+      "enterCode": "أدخل رمز التحقق",
+      "verifying": "جارٍ التحقق...",
+      "verifyOtp": "تحقق من OTP",
+      "back": "رجوع",
+      "resendIn": "إعادة الإرسال في",
+      "sending": "جارٍ الإرسال...",
+      "resendOtp": "إعادة إرسال OTP"
+    },
+    "footer": {
+      "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+      "signIn": "تسجيل الدخول"
+    },
+    "errors": {
+      "firstNameRequired": "الاسم الأول مطلوب",
+      "lastNameRequired": "اسم العائلة مطلوب",
+      "emailRequired": "البريد الإلكتروني مطلوب",
+      "emailInvalid": "أدخل بريداً إلكترونياً صالحاً",
+      "mobileRequired": "رقم الهاتف مطلوب",
+      "termsRequired": "يرجى قبول الشروط والأحكام"
+    }
+  }
+}

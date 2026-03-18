@@ -1,0 +1,104 @@
+{
+  "servicesContent": {
+  "pageTitle": "Services",
+  "pageSubtitle": "Explorez notre gamme de services de coiffure premium",
+  "heading": "Services",
+  "back": "Retour",
+  "premiumGrooming": "Soins Premium",
+  "selectYourService": "Sélectionnez Votre Service",
+  "selectStyle": "Sélectionner le Style",
+  "findYourSalon": "Trouvez Votre Salon",
+  "nearbySalonsTitle": "Salons à Proximité",
+  "searchPlaceholder": "Rechercher des Salons...",
+  "salonsFound": "{{count}} salons trouvés",
+  "noSalonsFound": "Aucun salon trouvé",
+  "tryAdjustingFilters": "Essayez d'ajuster vos filtres",
+  "clearAllFilters": "Effacer tous les filtres",
+  "open": "OUVERT",
+  "closed": "FERMÉ",
+  "bookNow": "Réserver",
+  "bookService": "Réserver le Service",
+  "offeredBy": "Proposé par",
+  "openStatus": "Ouvert",
+  "serviceDescription": "Une coupe de cheveux soignée et facile d'entretien avec des côtés courts et un dessus légèrement texturé. Parfaite pour un look propre et moderne qui convient à toutes les formes de visage et facile à coiffer au quotidien.",
+  "categories": {
+    "haircut": "Coupe de Cheveux",
+    "shaving": "Rasage",
+    "skincare": "Soins de la Peau",
+    "nail": "Services d'Ongles",
+    "makeup": "Maquillage",
+    "massage": "Massage",
+    "waxing": "Épilation",
+    "hair-treatment": "Traitements Capillaires",
+    "waxing2": "Épilation",
+    "Hair Treatment": "Traitement Capillaire",
+    "Spa": "Spa",
+    "Other Services": "Autres Services"
+  },
+  "serviceTypes": {
+    "women": "Femmes",
+    "men": "Hommes",
+    "kids": "Enfants"
+  },
+  "styles": {
+    "straightCut": "Coupe Droite",
+    "layerCut": "Coupe en Couches",
+    "featherCut": "Coupe Plume",
+    "wolfCut": "Coupe Loup",
+    "stepCut": "Coupe Dégradée",
+    "uCut": "Coupe en U",
+    "buzzCut": "Coupe Rasée",
+    "fadeCut": "Coupe Fondue",
+    "undercut": "Undercut",
+    "crewCut": "Coupe Militaire",
+    "pompadour": "Pompadour",
+    "quiff": "Quiff",
+    "classicCut": "Coupe Classique",
+    "bowlCut": "Coupe au Bol",
+    "spikyCut": "Coupe en Pointes",
+    "sidePart": "Raie sur le Côté",
+    "mohawk": "Mohawk"
+  },
+  "filter": {
+    "title": "Filtres",
+    "priceRange": "Gamme de Prix",
+    "distance": "Distance",
+    "within1km": "Dans 1 Km",
+    "within2km": "Dans 2 Km",
+    "within5km": "Dans 5 Km",
+    "salonType": "Type de Salon",
+    "unisex": "Unisexe",
+    "men": "Hommes",
+    "women": "Femmes",
+    "rating": "Évaluation",
+    "clearAll": "Tout Effacer",
+    "apply": "Appliquer"
+  },
+  "imageQuality": {
+    "title": "Qualité d'Image",
+    "lowDesc": "Basse qualité - Économise les données",
+    "mediumDesc": "Qualité moyenne",
+    "highDesc": "Haute qualité",
+    "original": "Original",
+    "originalDesc": "Meilleure qualité"
+  },
+  "salons": {
+    "luxeCuts": {
+      "name": "Studio LuxeCuts",
+      "address": "Rue Collins, New York"
+    },
+    "glowCraft": {
+      "name": "Salon GlowCraft",
+      "address": "Rue Collins, New York"
+    },
+    "styleHive": {
+      "name": "Studio StyleHive",
+      "address": "Rue Collins, New York"
+    },
+    "novaCuts": {
+      "name": "Salon NovaCuts",
+      "address": "Rue Collins, New York"
+    }
+  }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "buttons": {
+    "bookNow": "अभी बुक करें",
+    "learnMore": "और जानें",
+    "submit": "जमा करें",
+    "cancel": "रद्द करें",
+    "save": "सेव करें",
+    "edit": "एडिट करें",
+    "delete": "डिलीट करें",
+    "viewAll": "सभी देखें",
+    "seeMore": "और देखें"
+  },
+  "form": {
+    "required": "यह फील्ड आवश्यक है",
+    "invalidEmail": "अमान्य ईमेल पता",
+    "passwordMismatch": "पासवर्ड मेल नहीं खाते"
+  },
+  "messages": {
+    "success": "सफल!",
+    "error": "कुछ गलत हो गया",
+    "loading": "लोड हो रहा है..."
+  }
+}

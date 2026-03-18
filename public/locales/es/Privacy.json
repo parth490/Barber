@@ -1,0 +1,176 @@
+{
+  "Booking": {
+    "hero": {
+      "badge": "Tu confianza, nuestra prioridad",
+      "subtitle": "En nuestra barbería, tu privacidad es tan importante como tu degradado perfecto. Nos comprometemos a proteger tu información personal y a ser transparentes sobre cómo la usamos.",
+      "lastUpdated": "15 de enero de 2026",
+      "readTime": "5 min de lectura"
+    },
+    "trustIndicators": [
+      {
+        "title": "Seguridad bancaria",
+        "description": "Cifrado SSL de 256 bits"
+      },
+      {
+        "title": "Transparencia total",
+        "description": "Prácticas claras y honestas"
+      },
+      {
+        "title": "Tú tienes el control",
+        "description": "Gestiona tus datos en cualquier momento"
+      },
+      {
+        "title": "Nunca vendida",
+        "description": "Tus datos permanecen privados"
+      }
+    ],
+    "barberNote": {
+      "title": "Una nota desde nuestra silla",
+      "content": "\"Lo que pasa en la silla del barbero, se queda en la silla del barbero.\" Esto no es solo sobre conversaciones, sino también sobre tus datos. Hemos construido nuestro sistema de reservas con el mismo cuidado que ponemos en cada corte: precisión, confianza y respeto por ti."
+    },
+    "privacySections": [
+      {
+        "id": "information-collection",
+        "title": "Información que recopilamos",
+        "pointsCovered": "{{count}} puntos cubiertos",
+        "content": [
+          {
+            "subtitle": "Detalles personales",
+            "text": "Cuando reservas una cita o creas una cuenta, recopilamos tu nombre, número de teléfono, dirección de correo electrónico y foto de perfil (opcional). Esto ayuda a nuestros barberos a reconocerte y proporcionar un servicio personalizado."
+          },
+          {
+            "subtitle": "Preferencias de aseo",
+            "text": "Almacenamos tus estilos de corte preferidos, preferencias de barba, barbero favorito, alergias a productos y cualquier instrucción especial. Esto garantiza que obtengas el corte perfecto cada vez sin repetirte."
+          },
+          {
+            "subtitle": "Historial de citas",
+            "text": "Mantenemos registros de tus citas pasadas, servicios recibidos e historial de pagos. Esto nos ayuda a rastrear tu trayectoria de aseo y ofrecer recompensas de lealtad."
+          },
+          {
+            "subtitle": "Fotos y referencias de estilo",
+            "text": "Con tu permiso, podemos tomar fotos antes/después de tus cortes para tu historial de estilo personal. Las imágenes de referencia que compartes para estilos deseados se almacenan de forma segura en tu perfil."
+          }
+        ]
+      },
+      {
+        "id": "information-use",
+        "title": "Cómo usamos tu información",
+        "pointsCovered": "{{count}} puntos cubiertos",
+        "content": [
+          {
+            "subtitle": "Gestión de citas",
+            "text": "Usamos tus datos de contacto para enviar confirmaciones de reserva, recordatorios de citas por SMS/correo electrónico y notificaciones si tu barbero se retrasa o hay cambios en el horario."
+          },
+          {
+            "subtitle": "Aseo personalizado",
+            "text": "Tus preferencias de estilo e historial ayudan a nuestros barberos a prepararse para tu visita, recomendar nuevos estilos y asegurar consistencia entre citas, incluso si ves a un barbero diferente."
+          },
+          {
+            "subtitle": "Lealtad y recompensas",
+            "text": "Rastreamos tus visitas para calcular puntos de lealtad, descuentos de cumpleaños y ofertas exclusivas para miembros. ¡Cuanto más visites, más ahorras!"
+          },
+          {
+            "subtitle": "Mejora del servicio",
+            "text": "Los comentarios y calificaciones que proporcionas nos ayudan a capacitar a nuestros barberos, mejorar nuestros servicios y mantener los altos estándares que esperas de nosotros."
+          }
+        ]
+      },
+      {
+        "id": "data-protection",
+        "title": "Protección de datos y seguridad",
+        "pointsCovered": "{{count}} puntos cubiertos",
+        "content": [
+          {
+            "subtitle": "Pagos seguros",
+            "text": "Todas las transacciones de pago se procesan a través de pasarelas de pago cifradas y compatibles con PCI. Nunca almacenamos tu número de tarjeta de crédito completo en nuestros servidores, solo un token seguro para tarjetas guardadas."
+          },
+          {
+            "subtitle": "Privacidad de fotos",
+            "text": "Cualquier foto tomada en nuestra barbería se almacena de forma segura y nunca se comparte públicamente sin tu consentimiento escrito explícito. Puedes solicitar la eliminación de tus fotos en cualquier momento."
+          },
+          {
+            "subtitle": "Capacitación del personal",
+            "text": "Todos nuestros barberos y personal están capacitados en protección de datos y confidencialidad. Lo que pasa en la silla del barbero se queda en la silla del barbero, incluidas tus conversaciones."
+          },
+          {
+            "subtitle": "Sistemas seguros",
+            "text": "Nuestro sistema de reservas utiliza cifrado SSL de 256 bits de nivel bancario. Las auditorías de seguridad regulares aseguran que tu información personal permanezca protegida contra accesos no autorizados."
+          }
+        ]
+      },
+      {
+        "id": "data-sharing",
+        "title": "Compartir información",
+        "pointsCovered": "{{count}} puntos cubiertos",
+        "content": [
+          {
+            "subtitle": "Nunca vendemos tus datos",
+            "text": "Tu información personal nunca se vende a terceros. Punto. Tu confianza significa más para nosotros que cualquier cantidad de dinero."
+          },
+          {
+            "subtitle": "Proveedores de servicios",
+            "text": "Compartimos datos limitados con socios de confianza que nos ayudan a operar: procesadores de pago (Stripe/Square), proveedores de SMS para recordatorios y servicios de correo electrónico. Están obligados por estrictos acuerdos de confidencialidad."
+          },
+          {
+            "subtitle": "Funciones de redes sociales",
+            "text": "Si eliges compartir tu nuevo corte en redes sociales a través de nuestra aplicación, solo se compartirá la información que selecciones explícitamente. Esto siempre es opcional y está bajo tu control."
+          },
+          {
+            "subtitle": "Requisitos legales",
+            "text": "Solo podemos divulgar información cuando lo requiera la ley o para proteger la seguridad de nuestros clientes, personal y negocio."
+          }
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies y seguimiento",
+        "pointsCovered": "{{count}} puntos cubiertos",
+        "content": [
+          {
+            "subtitle": "Cookies esenciales",
+            "text": "Necesarias para que el sistema de reservas funcione: manteniéndote conectado, recordando tu franja horaria seleccionada y procesando citas de forma segura."
+          },
+          {
+            "subtitle": "Cookies de preferencia",
+            "text": "Recuerdan tu barbero favorito, ubicación preferida y configuración de visualización para que no tengas que seleccionarlos cada vez que reserves."
+          },
+          {
+            "subtitle": "Análisis",
+            "text": "Nos ayudan a entender qué servicios son más populares, horarios pico de reserva y cómo mejorar tu experiencia. Estos datos son anónimos y agregados."
+          },
+          {
+            "subtitle": "Tu control",
+            "text": "Puedes gestionar las preferencias de cookies en la configuración de tu navegador. Deshabilitar las cookies no esenciales no afectará tu capacidad de reservar citas."
+          }
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "Tus derechos y opciones",
+        "pointsCovered": "{{count}} puntos cubiertos",
+        "content": [
+          {
+            "subtitle": "Accede a tus datos",
+            "text": "Solicita una copia completa de todos los datos personales que tenemos sobre ti, incluido el historial de citas, preferencias y cualquier foto, entregada en 30 días."
+          },
+          {
+            "subtitle": "Actualizar información",
+            "text": "Mantén tu perfil actualizado a través de la aplicación o pide a cualquier miembro del personal que actualice tus detalles. La información precisa significa mejor servicio."
+          },
+          {
+            "subtitle": "Eliminar tu cuenta",
+            "text": "Solicita la eliminación completa de tu cuenta y todos los datos asociados. Te extrañaremos, pero respetamos tu elección. Algunos registros pueden conservarse por motivos legales/fiscales."
+          },
+          {
+            "subtitle": "Exclusión de marketing",
+            "text": "Cancela la suscripción a mensajes promocionales en cualquier momento mientras sigues recibiendo recordatorios de citas esenciales. Simplemente haz clic en \"cancelar suscripción\" o envía STOP por mensaje de texto."
+          }
+        ]
+      }
+    ],
+    "policyUpdates": {
+      "title": "Actualizaciones de política",
+      "content": "Podemos actualizar esta Política de Privacidad a medida que nuestros servicios evolucionen o cambien las regulaciones. Cuando hagamos cambios significativos, te notificaremos por correo electrónico o a través de nuestra aplicación. La fecha \"Última actualización\" en la parte superior siempre refleja la versión actual."
+    }
+  }
+}

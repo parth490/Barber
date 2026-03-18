@@ -1,0 +1,30 @@
+{
+  "mainBanner": {
+    "slides": {
+      "slide1": {
+        "badge": "Limited Time",
+        "title": "Get Special Discount Up to 50%",
+        "description": "Experience luxury beauty treatments at unbeatable prices. Book your appointment today and transform your look.",
+        "buttonText": "Book Now"
+      },
+      "slide2": {
+        "badge": "New Arrival",
+        "title": "Premium Hair Care Treatment",
+        "description": "Revitalize your hair with our exclusive keratin treatments and deep conditioning by expert hair stylists.",
+        "buttonText": "Explore Services"
+      },
+      "slide3": {
+        "badge": "Best Seller",
+        "title": "Complete Beauty Package",
+        "description": "Get the ultimate beauty experience with our complete beauty package. Hair, makeup, and skincare.",
+        "buttonText": "View Packages"
+      }
+    },
+    "ourServices": "Our Services",
+    "stats": {
+      "yearsExperience": "Years Experience",
+      "expertStylists": "Expert Stylists",
+      "happyClients": "Happy Clients"
+    }
+  }
+}

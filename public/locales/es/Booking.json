@@ -1,0 +1,126 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "Reservar cita",
+      "subtitle": "Complete su reserva en unos sencillos pasos"
+    },
+    "steps": {
+      "services": "Servicios",
+      "dateTime": "Fecha y hora",
+      "payment": "Pago",
+      "confirm": "Confirmar"
+    },
+    "serviceTabs": {
+      "men": "Hombres",
+      "women": "Mujeres",
+      "kids": "Niños"
+    },
+    "services": {
+      "haircut": "Corte de pelo",
+      "beardTrim": "Recorte de barba",
+      "hairColor": "Coloración",
+      "headMassage": "Masaje de cabeza",
+      "facial": "Tratamiento facial",
+      "hairSpa": "Spa capilar",
+      "spickHair": "Peinado elegante",
+      "haircutStyling": "Corte y peinado",
+      "nailArt": "Arte de uñas",
+      "manicure": "Manicura",
+      "pedicure": "Pedicura",
+      "massage": "Masaje",
+      "kidsHaircut": "Corte infantil",
+      "kidsHairStyling": "Peinado infantil",
+      "kidsSpa": "Spa infantil",
+      "kidsHairColor": "Coloración infantil"
+    },
+    "categories": {
+      "hair": "Cabello",
+      "body": "Cuerpo",
+      "skin": "Piel",
+      "nails": "Uñas"
+    },
+    "selectServices": {
+      "title": "Seleccionar servicios",
+      "subtitle": "Elija los servicios que desea reservar",
+      "selected": "seleccionado(s)",
+      "noServices": "No hay servicios disponibles en esta categoría",
+      "selectedServices": "Servicios seleccionados:"
+    },
+    "dateTime": {
+      "title": "Seleccionar fecha y hora",
+      "subtitle": "Elija su horario de cita preferido",
+      "availableSlots": "Horarios disponibles",
+      "selectDateFirst": "Por favor, seleccione primero una fecha",
+      "available": "Disponible",
+      "selectedLabel": "Seleccionado",
+      "booked": "Reservado"
+    },
+    "calendar": {
+      "months": ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"],
+      "days": ["Dom", "Lun", "Mar", "Mié", "Jue", "Vie", "Sáb"]
+    },
+    "payment": {
+      "title": "Método de pago",
+      "subtitle": "Elija cómo desea pagar",
+      "popular": "Popular",
+      "methods": {
+        "card": "Tarjeta de crédito/débito",
+        "cardDesc": "Visa, Mastercard, Amex",
+        "paypal": "PayPal",
+        "paypalDesc": "Pago rápido y seguro",
+        "apple": "Apple Pay",
+        "appleDesc": "Pague con Touch ID",
+        "google": "Google Pay",
+        "googleDesc": "Pago rápido",
+        "bank": "Transferencia bancaria",
+        "bankDesc": "Pago bancario directo"
+      },
+      "cardForm": {
+        "securePayment": "Pago seguro con Stripe",
+        "cardNumber": "Número de tarjeta",
+        "nameOnCard": "Nombre en la tarjeta",
+        "expiryDate": "Fecha de vencimiento",
+        "cvv": "CVV",
+        "saveCard": "Guardar tarjeta para pagos futuros"
+      }
+    },
+    "promo": {
+      "title": "Código promocional",
+      "placeholder": "Ingrese el código promocional",
+      "apply": "Aplicar",
+      "invalidCode": "Código promocional inválido",
+      "firstBooking": "Descuento en primera reserva",
+      "flatOff": "$10 de descuento"
+    },
+    "orderSummary": {
+      "title": "Resumen del pedido",
+      "noServices": "No hay servicios seleccionados",
+      "subtotal": "Subtotal",
+      "discount": "Descuento",
+      "tax": "Impuesto (10%)",
+      "total": "Total",
+      "clearAll": "Eliminar todos los servicios"
+    },
+    "confirmation": {
+      "title": "¡Reserva confirmada!",
+      "subtitle": "Su cita ha sido reservada con éxito",
+      "bookingId": "ID de reserva",
+      "appointmentDetails": "Detalles de la cita",
+      "date": "Fecha",
+      "time": "Hora",
+      "location": "Ubicación",
+      "salonName": "LuxeCuts Studio",
+      "salonAddress": "84 Green Square, Collins street, NYC",
+      "viewBookings": "Ver mis reservas",
+      "backToHome": "Volver al inicio"
+    },
+    "navigation": {
+      "back": "Atrás",
+      "continue": "Continuar",
+      "step": "Paso",
+      "of": "de",
+      "processing": "Procesando...",
+      "confirmPay": "Confirmar y pagar"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "Explore": {
+    "pageTitle": "Найти ближайшие салоны",
+    "pageSubtitle": "Найдите лучшие салоны рядом с вами",
+    "locationActive": "Местоположение активно",
+    "searchPlaceholder": "Поиск услуг, салонов...",
+    "noSalonsFound": "Салоны не найдены",
+    "bookNow": "Забронировать",
+    "status": {
+      "open": "Открыто",
+      "closed": "Закрыто"
+    },
+    "locationBanner": {
+      "denied": {
+        "title": "Доступ к местоположению запрещен",
+        "description": "Пожалуйста, включите доступ к местоположению в настройках браузера, чтобы найти ближайшие салоны.",
+        "button": "Попробовать снова"
+      },
+      "loading": {
+        "title": "Получение вашего местоположения...",
+        "description": "Пожалуйста, подождите, пока мы получаем ваше текущее местоположение."
+      },
+      "prompt": {
+        "title": "Включить службы определения местоположения",
+        "description": "Разрешите доступ к местоположению, чтобы найти лучшие салоны рядом с вами.",
+        "button": "Разрешить местоположение"
+      }
+    },
+    "serviceFilters": {
+      "all": "Все",
+      "haircut": "Стрижка",
+      "makeup": "Макияж",
+      "pedicure": "Педикюр",
+      "massage": "Массаж",
+      "hairColor": "Окрашивание волос"
+    },
+    "salons": {
+      "luxeCuts": {
+        "name": "LuxeCuts Studio",
+        "address": "Коллинз Стрит, Мота варачха, Сурат"
+      },
+      "glamUnisex": {
+        "name": "Glam Unisex Salon",
+        "address": "123 Fashion Ave, Центр"
+      },
+      "richRoyal": {
+        "name": "Rich & Royal Makeup & Hair",
+        "address": "456 Beauty Blvd, Мидтаун"
+      },
+      "uniqueBeauty": {
+        "name": "The Unique Beauty Hub",
+        "address": "789 Glamour St, Аптаун"
+      },
+      "eliteCuts": {
+        "name": "Elite Cuts & Styles",
+        "address": "567 Premium Lane, Центр города"
+      },
+      "serenitySpa": {
+        "name": "Serenity Spa & Salon",
+        "address": "890 Wellness Road, Гринпарк"
+      },
+      "urbanStyle": {
+        "name": "Urban Style Barbershop",
+        "address": "234 Trendy Street, Вестсайд"
+      }
+    }
+  }
+}

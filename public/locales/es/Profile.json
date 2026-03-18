@@ -1,0 +1,110 @@
+{
+  "Profile": {
+    "editProfile": "Editar perfil",
+    "accountOverview": "Resumen de cuenta",
+    "accountOverviewDesc": "Sus detalles personales y resumen de actividad",
+    "memberSince": "Miembro desde",
+    "membership": "Membresía",
+    "totalVisits": "Visitas totales",
+    "rewardPoints": "Puntos de recompensa",
+    "preferredStylist": "Estilista preferido",
+    "points": "Puntos",
+    "menuItems": {
+      "bookings": "Mis reservas",
+      "favorites": "Favoritos",
+      "history": "Historial",
+      "rewards": "Recompensas",
+      "notifications": "Notificaciones",
+      "settings": "Configuración"
+    },
+    "bookings": {
+      "title": "Mis reservas",
+      "subtitle": "Tus próximas citas"
+    },
+    "favorites": {
+      "title": "Favoritos",
+      "subtitle": "Tus servicios guardados"
+    },
+    "history": {
+      "title": "Historial",
+      "subtitle": "Tus citas pasadas"
+    },
+    "rewards": {
+      "title": "Recompensas",
+      "subtitle": "Canjea tus puntos por recompensas"
+    },
+    "notifications": {
+      "title": "Notificaciones",
+      "subtitle": "Mantente actualizado con tus últimas actividades",
+      "markAllRead": "Marcar todo como leído",
+      "hoursAgo": "hace horas",
+      "dayAgo": "hace un día",
+      "daysAgo": "hace días",
+      "types": {
+        "bookingConfirmed": "Reserva confirmada",
+        "bookingConfirmedDesc": "Tu cita para Corte y Barba está confirmada para el 28 de enero a las 10:00 AM",
+        "specialOffer": "¡Oferta especial!",
+        "specialOfferDesc": "Obtén 20% de descuento en todos los servicios de cabello este fin de semana. Usa el código: WEEKEND20",
+        "rateVisit": "Califica tu visita",
+        "rateVisitDesc": "¿Cómo fue tu experiencia en LuxeCuts Studio? ¡Deja una reseña!",
+        "reminder": "Recordatorio",
+        "reminderDesc": "Tu cita es mañana a las 2:30 PM. ¡No lo olvides!",
+        "newService": "Nuevo servicio disponible",
+        "newServiceDesc": "¡Descubre nuestro nuevo tratamiento de Spa Capilar con productos premium!",
+        "pointsEarned": "¡Puntos ganados!",
+        "pointsEarnedDesc": "Ganaste 50 puntos de recompensa en tu última visita. Total: 1420 puntos"
+      }
+    },
+    "settings": {
+      "title": "Configuración",
+      "subtitle": "Administra la configuración de tu cuenta",
+      "language": "Idioma",
+      "languageValue": "Español",
+      "currency": "Moneda",
+      "currencyValue": "USD ($)",
+      "version": "Versión",
+      "privacyPolicy": "Política de privacidad",
+      "privacyPolicyDesc": "Lee nuestros términos de privacidad",
+      "termsOfService": "Términos de servicio",
+      "termsOfServiceDesc": "Ver términos y condiciones"
+    },
+    "editProfileModal": {
+      "title": "Editar perfil",
+      "subtitle": "Actualiza tu información personal",
+      "fullName": "Nombre completo",
+      "emailAddress": "Dirección de correo",
+      "phoneNumber": "Número de teléfono",
+      "uploadHint": "Haz clic en el ícono de la cámara para subir foto",
+      "cancel": "Cancelar",
+      "saveChanges": "Guardar cambios",
+      "imageTypeError": "Por favor selecciona un archivo de imagen",
+      "imageSizeError": "El tamaño de la imagen debe ser menor a 5MB"
+    },
+    "bookingsData": {
+      "service1": "Corte y barba",
+      "service2": "Coloración",
+      "service3": "Paquete premium",
+      "service4": "Estilo de barba",
+      "stylist1": "John Smith",
+      "stylist2": "Sarah Johnson",
+      "stylist3": "Mike Wilson"
+    },
+    "favoritesData": {
+      "name1": "Corte premium",
+      "name2": "Recorte de barba",
+      "name3": "Spa capilar",
+      "name4": "Coloración"
+    },
+    "historyData": {
+      "service1": "Corte clásico",
+      "service2": "Recorte de barba",
+      "service3": "Paquete premium",
+      "service4": "Spa capilar"
+    },
+    "rewardsData": {
+      "title1": "Recorte de barba gratis",
+      "title2": "20% de descuento en corte",
+      "title3": "Spa capilar gratis"
+    }
+  }
+}

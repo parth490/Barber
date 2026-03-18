@@ -1,0 +1,59 @@
+{
+  "SignUp": {
+    "slider": {
+      "slide1Title": "发现优质服务",
+      "slide1Subtitle": "只需点击几下即可预约",
+      "slide2Title": "专业人士",
+      "slide2Subtitle": "与顶级服务提供商联系",
+      "slide3Title": "无缝体验",
+      "slide3Subtitle": "在一个地方管理所有预订"
+    },
+    "topBar": {
+      "signIn": "登录"
+    },
+    "form": {
+      "title": "创建您的账户！",
+      "subtitle": "注册开始您的旅程",
+      "firstName": "名字",
+      "firstNamePlaceholder": "输入名字",
+      "lastName": "姓氏",
+      "lastNamePlaceholder": "输入姓氏",
+      "email": "您的邮箱",
+      "emailPlaceholder": "输入您的邮箱",
+      "mobile": "手机号码",
+      "mobilePlaceholder": "输入手机号码",
+      "agreeWith": "我同意",
+      "termsOfUse": "使用条款",
+      "and": "和",
+      "privacyPolicy": "隐私政策",
+      "pleaseWait": "请稍候...",
+      "signUp": "注册",
+      "instantSignUp": "即时注册",
+      "continueWithGoogle": "使用Google继续",
+      "continueWithFacebook": "使用Facebook继续"
+    },
+    "otp": {
+      "title": "OTP验证",
+      "subtitle": "我们已向您发送验证码",
+      "enterCode": "输入验证码",
+      "verifying": "验证中...",
+      "verifyOtp": "验证OTP",
+      "back": "返回",
+      "resendIn": "重新发送倒计时",
+      "sending": "发送中...",
+      "resendOtp": "重新发送OTP"
+    },
+    "footer": {
+      "alreadyHaveAccount": "已有账户？",
+      "signIn": "登录"
+    },
+    "errors": {
+      "firstNameRequired": "名字是必需的",
+      "lastNameRequired": "姓氏是必需的",
+      "emailRequired": "邮箱是必需的",
+      "emailInvalid": "输入有效的邮箱",
+      "mobileRequired": "手机号码是必需的",
+      "termsRequired": "请接受条款和条件"
+    }
+  }
+}

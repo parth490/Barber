@@ -1,0 +1,46 @@
+{
+  "title": "Ближайшие Салоны",
+  "seeAll": "Посмотреть Все",
+  "status": {
+    "open": "Открыто",
+    "close": "Закрыто"
+  },
+  "salons": {
+    "maisonGlamour": {
+      "name": "Мезон де Гламур",
+      "location": "Коллинз Стрит, Нью-Йорк",
+      "rating": 4.5,
+      "distance": "1.5 км"
+    },
+    "glowCraftStudio": {
+      "name": "Студия Глоу Крафт",
+      "location": "Мэдисон Авеню, Нью-Йорк",
+      "rating": 4.8,
+      "distance": "2.0 км"
+    },
+    "styleHub": {
+      "name": "Стайл Хаб Бьюти",
+      "location": "Парк Авеню, Нью-Йорк",
+      "rating": 4.7,
+      "distance": "0.8 км"
+    },
+    "eleganceSpa": {
+      "name": "Спа Элеганс",
+      "location": "Бродвей, Нью-Йорк",
+      "rating": 4.9,
+      "distance": "3.2 км"
+    },
+    "primeCuts": {
+      "name": "Прайм Катс",
+      "location": "5-я Авеню, Нью-Йорк",
+      "rating": 4.6,
+      "distance": "1.8 км"
+    },
+    "glamourHouse": {
+      "name": "Гламур Хаус",
+      "location": "Лексингтон Авеню, Нью-Йорк",
+      "rating": 4.4,
+      "distance": "2.5 км"
+    }
+  }
+}

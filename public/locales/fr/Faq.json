@@ -1,0 +1,139 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "FAQ",
+      "subtitle": "Trouvez les réponses aux questions les plus courantes"
+    },
+    "badge": "Centre d'aide",
+    "heroSubtitle": "Trouvez les réponses aux questions courantes sur nos services, réservations, politiques et plus encore. Vous ne trouvez pas ce que vous cherchez ? Nous sommes là pour vous aider !",
+    "searchPlaceholder": "Rechercher des réponses...",
+    "searchResults": "{{count}} résultat pour \"{{query}}\"",
+    "searchResults_plural": "{{count}} résultats pour \"{{query}}\"",
+    "noResults": {
+      "title": "Aucun résultat trouvé",
+      "subtitle": "Essayez de rechercher avec des mots-clés différents ou parcourez les catégories ci-dessus"
+    },
+    "categories": {
+      "general": "Général",
+      "services": "Services",
+      "booking": "Réservation",
+      "pricing": "Tarifs et paiement",
+      "policies": "Politiques"
+    },
+    "faqData": {
+      "general": [
+        {
+          "question": "Qu'est-ce qui distingue votre salon des autres ?",
+          "answer": "Nous combinons les techniques traditionnelles de barbier avec les tendances modernes de coiffure. Notre équipe de professionnels expérimentés se consacre à fournir des consultations personnalisées, des produits haut de gamme et une atmosphère luxueuse qui rend chaque visite inoubliable."
+        },
+        {
+          "question": "Dois-je créer un compte pour réserver ?",
+          "answer": "Vous pouvez réserver en tant qu'invité, mais créer un compte vous permet de sauvegarder vos préférences, consulter l'historique de vos réservations, gagner des points de fidélité et recevoir des offres exclusives. L'inscription ne prend qu'une minute !"
+        },
+        {
+          "question": "Quelles mesures de sécurité et d'hygiène suivez-vous ?",
+          "answer": "Nous maintenons les normes d'hygiène les plus élevées avec des équipements stérilisés, des capes et protège-cou jetables, des postes désinfectés entre chaque client et un nettoyage en profondeur régulier de nos installations. Votre sécurité est notre priorité absolue."
+        },
+        {
+          "question": "Proposez-vous des services pour tous les types de cheveux ?",
+          "answer": "Absolument ! Nos barbiers qualifiés sont formés pour travailler avec tous les types et textures de cheveux. Lors de votre consultation, nous discuterons des meilleures techniques et produits spécifiquement adaptés à vos cheveux."
+        }
+      ],
+      "services": [
+        {
+          "question": "Quels services proposez-vous ?",
+          "answer": "Nous proposons une gamme complète de services comprenant des coupes de cheveux de précision, la taille et le modelage de la barbe, le rasage à la serviette chaude, la coloration capillaire, les traitements du cuir chevelu, les massages faciaux et des forfaits de soins premium. Consultez notre page Services pour le menu complet."
+        },
+        {
+          "question": "Combien de temps dure une coupe de cheveux typique ?",
+          "answer": "Une coupe de cheveux standard prend environ 30 à 45 minutes. Les styles plus complexes, le travail de barbe ou les services combinés peuvent prendre plus de temps. Nous ne nous pressons jamais — la qualité prend du temps, et nous voulons que vous partiez avec votre meilleur look."
+        },
+        {
+          "question": "Proposez-vous la coloration pour hommes ?",
+          "answer": "Oui ! Nous proposons une gamme de services de coloration comprenant la couleur complète, les mèches, le fondu de gris et la coloration de barbe. Nos coloristes vous aideront à choisir la teinte parfaite qui complète votre teint et votre style."
+        },
+        {
+          "question": "Quels produits utilisez-vous et recommandez-vous ?",
+          "answer": "Nous utilisons uniquement des produits premium de qualité professionnelle de marques de confiance. Après votre service, votre barbier peut recommander les meilleurs produits pour votre type de cheveux et votre style, tous disponibles à l'achat dans notre salon."
+        },
+        {
+          "question": "Proposez-vous des forfaits de soins ?",
+          "answer": "Oui ! Nos forfaits signature combinent plusieurs services à un tarif réduit. Les options populaires incluent \"L'Exécutif\" (coupe + rasage serviette chaude + massage facial) et \"Le Soin Complet\" (coupe + taille de barbe + traitement cuir chevelu + coiffage)."
+        }
+      ],
+      "booking": [
+        {
+          "question": "Comment puis-je prendre rendez-vous ?",
+          "answer": "Vous pouvez réserver via notre site web, notre application mobile ou en nous appelant directement au +1 (234) 567-890. Nous recommandons la réservation en ligne pour la meilleure expérience et pour voir la disponibilité en temps réel."
+        },
+        {
+          "question": "Puis-je demander un barbier spécifique ?",
+          "answer": "Bien sûr ! Lors de la réservation en ligne, vous pouvez sélectionner votre barbier préféré. S'il n'est pas disponible, vous pouvez choisir un autre créneau horaire ou opter pour tout barbier disponible correspondant à vos besoins."
+        },
+        {
+          "question": "Acceptez-vous les clients sans rendez-vous ?",
+          "answer": "Oui, les clients sans rendez-vous sont les bienvenus selon la disponibilité ! Cependant, nous recommandons de réserver à l'avance, surtout pendant les heures de pointe (soirées et week-ends) pour garantir votre créneau préféré."
+        },
+        {
+          "question": "Combien de temps à l'avance puis-je réserver ?",
+          "answer": "Vous pouvez réserver jusqu'à 30 jours à l'avance. Pour les événements spéciaux comme les mariages, nous pouvons accommoder des réservations plus éloignées — contactez-nous directement pour organiser."
+        },
+        {
+          "question": "Puis-je réserver pour un groupe ?",
+          "answer": "Absolument ! Nous adorons les réservations de groupe pour les enterrements de vie de garçon, événements d'entreprise ou simplement entre amis. Contactez-nous pour les tarifs de groupe et pour coordonner plusieurs rendez-vous."
+        }
+      ],
+      "pricing": [
+        {
+          "question": "Quels sont vos modes de paiement ?",
+          "answer": "Nous acceptons les espèces, toutes les principales cartes de crédit/débit et les paiements mobiles incluant Apple Pay, Google Pay et Samsung Pay. Le paiement est effectué après la fin de votre service."
+        },
+        {
+          "question": "Offrez-vous des réductions ?",
+          "answer": "Nous proposons un programme de fidélité où vous gagnez des points à chaque visite. Nous offrons également des réductions étudiantes (avec carte valide), des réductions seniors et des promotions périodiques. Les nouveaux clients bénéficient de 15% de réduction sur leur première visite !"
+        },
+        {
+          "question": "Les pourboires sont-ils inclus dans le prix ?",
+          "answer": "Les pourboires ne sont pas inclus et sont toujours appréciés ! Vous pouvez donner un pourboire en espèces ou l'ajouter à votre paiement par carte. La norme du secteur est généralement de 15 à 20% pour un excellent service."
+        },
+        {
+          "question": "Proposez-vous des cartes cadeaux ?",
+          "answer": "Oui ! Les cartes cadeaux sont disponibles pour tout montant et peuvent être achetées en magasin ou en ligne. Elles constituent des cadeaux parfaits pour les anniversaires, les fêtes ou pour faire plaisir à quelqu'un de spécial."
+        },
+        {
+          "question": "Proposez-vous des abonnements ?",
+          "answer": "Notre abonnement VIP comprend des coupes illimitées, la réservation prioritaire, des réductions exclusives sur les produits et services supplémentaires, ainsi que des soins à la serviette chaude offerts. Renseignez-vous sur nos options d'abonnement mensuel !"
+        }
+      ],
+      "policies": [
+        {
+          "question": "Quelle est votre politique d'annulation ?",
+          "answer": "Veuillez annuler ou reporter au moins 24 heures à l'avance. Les annulations tardives ou absences peuvent entraîner des frais équivalents à 50% du service prévu. Nous comprenons que des urgences surviennent — communiquez simplement avec nous !"
+        },
+        {
+          "question": "Et si je suis en retard ?",
+          "answer": "Veuillez nous prévenir dès que possible. Nous ferons de notre mieux pour vous accueillir, mais un retard de plus de 15 minutes peut nécessiter un report pour ne pas impacter les rendez-vous des autres clients."
+        },
+        {
+          "question": "Et si je ne suis pas satisfait de ma coupe ?",
+          "answer": "Votre satisfaction est garantie ! Si vous n'êtes pas entièrement satisfait, revenez dans les 7 jours et nous rectifierons sans frais supplémentaires. Apportez simplement votre reçu ou confirmation de réservation."
+        },
+        {
+          "question": "Proposez-vous des services à domicile ?",
+          "answer": "Oui ! Nous proposons des services premium à domicile pour certains soins moyennant des frais supplémentaires. C'est parfait pour les événements spéciaux, les besoins d'accessibilité ou ceux qui préfèrent le confort des soins à domicile. Contactez-nous pour la disponibilité et les tarifs."
+        },
+        {
+          "question": "Y a-t-il une condition d'âge pour les services ?",
+          "answer": "Nous accueillons les clients de tous âges ! Les enfants de moins de 12 ans doivent être accompagnés d'un parent ou tuteur. Nous proposons des coupes adaptées aux enfants et avons l'expérience pour mettre les plus jeunes à l'aise."
+        }
+      ]
+    },
+    "cta": {
+      "badge": "Nous sommes là pour vous aider",
+      "title": "Encore des questions ?",
+      "subtitle": "Vous ne trouvez pas la réponse que vous cherchez ? Notre équipe sympathique n'est qu'à un message.",
+      "contactUs": "Contactez-nous",
+      "callUs": "Appelez-nous"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "contact": {
+    "pageTitle": "Contato",
+    "pageSubtitle": "Entre em contato conosco",
+    "badge": "Fale Conosco",
+    "heroSubtitle": "Tem perguntas sobre nossos serviços? Quer agendar um horário? Adoraríamos ouvir de você.",
+    "contactInfo": {
+      "callUs": "Ligue para nós",
+      "callValue": "+1 (555) 123-4567",
+      "callSubtext": "Seg-Sáb 9h-20h",
+      "emailUs": "Envie um Email",
+      "emailValue": "hello@luxecuts.com",
+      "emailSubtext": "Respondemos em 24 horas",
+      "visitUs": "Visite-nos",
+      "visitValue": "123 Rua Collins",
+      "visitSubtext": "Nova York, NY 10001",
+      "workingHours": "Horário de Funcionamento",
+      "hoursValue": "Seg - Sáb: 9h - 20h",
+      "hoursSubtext": "Domingo: 10h - 18h"
+    },
+    "subjects": {
+      "booking": "Agendar Horário",
+      "inquiry": "Consulta Geral",
+      "feedback": "Feedback",
+      "partnership": "Parceria",
+      "careers": "Carreiras"
+    },
+    "selectSubject": "Selecionar Assunto",
+    "select": "Selecionar",
+    "form": {
+      "title": "Envie-nos uma Mensagem",
+      "subtitle": "Preencha o formulário abaixo e entraremos em contato em breve.",
+      "yourName": "Seu Nome",
+      "emailAddress": "Endereço de Email",
+      "phoneNumber": "Número de Telefone",
+      "subject": "Assunto",
+      "yourMessage": "Sua Mensagem",
+      "sendButton": "Enviar Mensagem",
+      "sending": "Enviando..."
+    },
+    "success": {
+      "title": "Mensagem Enviada!",
+      "message": "Obrigado por entrar em contato. Retornaremos em até 24 horas."
+    },
+    "map": {
+      "locationMap": "Mapa de Localização",
+      "studioName": "Estúdio LuxeCuts",
+      "address": "123 Rua Collins, Nova York",
+      "openMaps": "Abrir Mapa"
+    },
+    "social": {
+      "followUs": "Siga-nos",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "twitter": "Twitter",
+      "whatsapp": "WhatsApp",
+      "followers": "Seguidores",
+      "chat": "Chat"
+    },
+    "quickContact": {
+      "title": "Precisa de Ajuda Imediata?",
+      "subtitle": "Ligue diretamente para assistência rápida"
+    },
+    "faqs": {
+      "q1": "Como agendo um horário?",
+      "a1": "Você pode agendar pelo nosso site, aplicativo móvel ou ligando diretamente. Visitas sem agendamento também são bem-vindas conforme disponibilidade.",
+      "q2": "Quais são as formas de pagamento?",
+      "a2": "Aceitamos dinheiro, cartões de crédito/débito e pagamentos móveis incluindo Apple Pay e Google Pay.",
+      "q3": "Vocês oferecem serviços em domicílio?",
+      "a3": "Sim! Oferecemos serviço premium em domicílio para tratamentos selecionados. Entre em contato para saber mais sobre disponibilidade e preços.",
+      "q4": "Qual é a política de cancelamento?",
+      "a4": "Por favor, cancele com pelo menos 24 horas de antecedência. Cancelamentos tardios podem estar sujeitos a uma taxa."
+    }
+  }
+}

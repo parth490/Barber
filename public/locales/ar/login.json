@@ -1,0 +1,43 @@
+{
+  "login": {
+    "slider": {
+      "slide1Title": "مرحبًا بعودتك",
+      "slide1Subtitle": "تابع رحلتك معنا",
+      "slide2Title": "خدمات مميزة",
+      "slide2Subtitle": "احصل على ميزات وفوائد حصرية",
+      "slide3Title": "تجربة سلسة",
+      "slide3Subtitle": "أدر جميع حجوزاتك في مكان واحد"
+    },
+    "topBar": {
+      "signUp": "تسجيل"
+    },
+    "form": {
+      "title": "مرحبًا بعودتك!",
+      "subtitle": "سجل الدخول لمتابعة رحلتك",
+      "mobile": "رقم الهاتف",
+      "mobilePlaceholder": "أدخل رقم الهاتف",
+      "pleaseWait": "يرجى الانتظار...",
+      "login": "تسجيل الدخول"
+    },
+    "otp": {
+      "title": "التحقق من OTP",
+      "subtitle": "لقد أرسلنا رمزاً إلى",
+      "enterCode": "أدخل رمز التحقق",
+      "verifying": "جارٍ التحقق...",
+      "verifyOtp": "تحقق من OTP",
+      "back": "رجوع",
+      "resendIn": "إعادة الإرسال في",
+      "sending": "جارٍ الإرسال...",
+      "resendOtp": "إعادة إرسال OTP"
+    },
+    "footer": {
+      "noAccount": "ليس لديك حساب؟",
+      "signUp": "تسجيل"
+    },
+    "errors": {
+      "mobileRequired": "رقم الهاتف مطلوب",
+      "onlyNumbers": "الأرقام فقط مسموح بها",
+      "validNumber": "أدخل رقماً صالحاً مكوناً من 10 أرقام"
+    }
+  }
+}

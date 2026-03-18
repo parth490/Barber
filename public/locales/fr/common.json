@@ -1,0 +1,23 @@
+{
+  "buttons": {
+    "bookNow": "Réserver maintenant",
+    "learnMore": "En savoir plus",
+    "submit": "Soumettre",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "viewAll": "Voir tout",
+    "seeMore": "Voir plus"
+  },
+  "form": {
+    "required": "Ce champ est requis",
+    "invalidEmail": "Adresse e-mail invalide",
+    "passwordMismatch": "Les mots de passe ne correspondent pas"
+  },
+  "messages": {
+    "success": "Succès!",
+    "error": "Quelque chose s'est mal passé",
+    "loading": "Chargement..."
+  }
+}

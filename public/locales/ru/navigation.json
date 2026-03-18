@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "Главная",
+    "explore": "Обзор",
+    "services": "Услуги",
+    "booking": "Бронирование",
+    "contactUs": "Свяжитесь с нами",
+    "aboutUs": "О нас",
+    "faqs": "Часто задаваемые вопросы",
+    "privacyPolicy": "Политика конфиденциальности",
+    "pages": "Страницы",
+    "topRated": "Лучшие",
+    "profile": "Профиль",
+    "notification": "Уведомления",
+    "logout": "Выйти",
+    "login": "Войти",
+    "searchPlaceholder": "Поиск услуг, салонов..."
+  },
+  "notifications": {
+    "title": "Уведомления",
+    "new": "Новое",
+    "noNotifications": "Нет уведомлений",
+    "viewAll": "Просмотреть все уведомления",
+    "viewMore": "Показать еще ({{count}})",
+    "items": {
+      "purchasePlan": "Поздравляем! Вы успешно приобрели стандартный план.",
+      "newMovie": "Новый фильм: Beyond Borders",
+      "subscriptionExpire": "Ваша подписка истечет через 3 дня",
+      "newSeries": "Новый сериал: Stranger Things S5",
+      "weekendSpecial": "Спецпредложение выходного дня: скидка 50% на премиум-план",
+      "watchlistUpdated": "Ваш список просмотра обновлен"
+    },
+    "times": {
+      "minsAgo": "{{count}} минут назад",
+      "hourAgo": "{{count}} час назад",
+      "hoursAgo": "{{count}} часов назад",
+      "dayAgo": "{{count}} день назад",
+      "daysAgo": "{{count}} дней назад"
+    }
+  },
+  "footer": {
+    "aboutTitle": "О барбершопе",
+    "aboutDescription": "Премиум-услуги барбершопа, современные стили и профессиональный уход.",
+    "pagesTitle": "Страницы",
+    "legalTitle": "Юридическая информация",
+    "contactTitle": "Контакты",
+    "copyright": "© {{year}} Барбершоп. Все права защищены."
+  }
+}

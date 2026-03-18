@@ -1,0 +1,59 @@
+{
+  "SignUp": {
+    "slider": {
+      "slide1Title": "Descubra serviços premium",
+      "slide1Subtitle": "Reserve seu compromisso em apenas alguns cliques",
+      "slide2Title": "Profissionais especializados",
+      "slide2Subtitle": "Conecte-se com os melhores prestadores de serviços",
+      "slide3Title": "Experiência perfeita",
+      "slide3Subtitle": "Gerencie todas as suas reservas em um só lugar"
+    },
+    "topBar": {
+      "signIn": "Entrar"
+    },
+    "form": {
+      "title": "Crie sua conta!",
+      "subtitle": "Cadastre-se para começar sua jornada",
+      "firstName": "Primeiro nome",
+      "firstNamePlaceholder": "Digite o primeiro nome",
+      "lastName": "Sobrenome",
+      "lastNamePlaceholder": "Digite o sobrenome",
+      "email": "Seu e-mail",
+      "emailPlaceholder": "Digite seu e-mail",
+      "mobile": "Número de celular",
+      "mobilePlaceholder": "Digite o número de celular",
+      "agreeWith": "Concordo com os",
+      "termsOfUse": "Termos de uso",
+      "and": "e a",
+      "privacyPolicy": "Política de privacidade",
+      "pleaseWait": "Por favor, aguarde...",
+      "signUp": "Cadastrar",
+      "instantSignUp": "Cadastro instantâneo",
+      "continueWithGoogle": "Continuar com Google",
+      "continueWithFacebook": "Continuar com Facebook"
+    },
+    "otp": {
+      "title": "Verificação OTP",
+      "subtitle": "Enviamos um código para",
+      "enterCode": "Digite o código de verificação",
+      "verifying": "Verificando...",
+      "verifyOtp": "Verificar OTP",
+      "back": "Voltar",
+      "resendIn": "Reenviar em",
+      "sending": "Enviando...",
+      "resendOtp": "Reenviar OTP"
+    },
+    "footer": {
+      "alreadyHaveAccount": "Já tem uma conta?",
+      "signIn": "Entrar"
+    },
+    "errors": {
+      "firstNameRequired": "O primeiro nome é obrigatório",
+      "lastNameRequired": "O sobrenome é obrigatório",
+      "emailRequired": "O e-mail é obrigatório",
+      "emailInvalid": "Digite um e-mail válido",
+      "mobileRequired": "O número de celular é obrigatório",
+      "termsRequired": "Por favor, aceite os termos e condições"
+    }
+  }
+}

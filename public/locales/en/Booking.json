@@ -1,0 +1,126 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "Book Appointment",
+      "subtitle": "Complete your booking in a few simple steps"
+    },
+    "steps": {
+      "services": "Services",
+      "dateTime": "Date & Time",
+      "payment": "Payment",
+      "confirm": "Confirm"
+    },
+    "serviceTabs": {
+      "men": "Men",
+      "women": "Women",
+      "kids": "Kids"
+    },
+    "services": {
+      "haircut": "Haircut",
+      "beardTrim": "Beard Trim",
+      "hairColor": "Hair Color",
+      "headMassage": "Head Massage",
+      "facial": "Facial",
+      "hairSpa": "Hair Spa",
+      "spickHair": "Spick Hair",
+      "haircutStyling": "Haircut & Styling",
+      "nailArt": "Nail Art",
+      "manicure": "Manicure",
+      "pedicure": "Pedicure",
+      "massage": "Massage",
+      "kidsHaircut": "Kids Haircut",
+      "kidsHairStyling": "Kids Hair Styling",
+      "kidsSpa": "Kids Spa",
+      "kidsHairColor": "Kids Hair Color"
+    },
+    "categories": {
+      "hair": "Hair",
+      "body": "Body",
+      "skin": "Skin",
+      "nails": "Nails"
+    },
+    "selectServices": {
+      "title": "Select Services",
+      "subtitle": "Choose the services you want to book",
+      "selected": "selected",
+      "noServices": "No services available in this category",
+      "selectedServices": "Selected Services:"
+    },
+    "dateTime": {
+      "title": "Select Date & Time",
+      "subtitle": "Pick your preferred appointment slot",
+      "availableSlots": "Available Time Slots",
+      "selectDateFirst": "Please select a date first",
+      "available": "Available",
+      "selectedLabel": "Selected",
+      "booked": "Booked"
+    },
+    "calendar": {
+      "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+      "days": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    },
+    "payment": {
+      "title": "Payment Method",
+      "subtitle": "Choose how you'd like to pay",
+      "popular": "Popular",
+      "methods": {
+        "card": "Credit/Debit Card",
+        "cardDesc": "Visa, Mastercard, Amex",
+        "paypal": "PayPal",
+        "paypalDesc": "Fast & secure payment",
+        "apple": "Apple Pay",
+        "appleDesc": "Pay with Touch ID",
+        "google": "Google Pay",
+        "googleDesc": "Quick checkout",
+        "bank": "Bank Transfer",
+        "bankDesc": "Direct bank payment"
+      },
+      "cardForm": {
+        "securePayment": "Secure payment powered by Stripe",
+        "cardNumber": "Card Number",
+        "nameOnCard": "Name on Card",
+        "expiryDate": "Expiry Date",
+        "cvv": "CVV",
+        "saveCard": "Save card for future payments"
+      }
+    },
+    "promo": {
+      "title": "Promo Code",
+      "placeholder": "Enter promo code",
+      "apply": "Apply",
+      "invalidCode": "Invalid promo code",
+      "firstBooking": "First booking discount",
+      "flatOff": "Flat $10 off"
+    },
+    "orderSummary": {
+      "title": "Order Summary",
+      "noServices": "No services selected",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "tax": "Tax (10%)",
+      "total": "Total",
+      "clearAll": "Clear All Services"
+    },
+    "confirmation": {
+      "title": "Booking Confirmed!",
+      "subtitle": "Your appointment has been successfully booked",
+      "bookingId": "Booking ID",
+      "appointmentDetails": "Appointment Details",
+      "date": "Date",
+      "time": "Time",
+      "location": "Location",
+      "salonName": "LuxeCuts Studio",
+      "salonAddress": "84 Green Square, Collins street, NYC",
+      "viewBookings": "View My Bookings",
+      "backToHome": "Back to Home"
+    },
+    "navigation": {
+      "back": "Back",
+      "continue": "Continue",
+      "step": "Step",
+      "of": "of",
+      "processing": "Processing...",
+      "confirmPay": "Confirm & Pay"
+    }
+  }
+}

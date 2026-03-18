@@ -1,0 +1,19 @@
+{
+  "StylistModal": {
+    "rating": "评分",
+    "reviews": "评论",
+    "yearsExp": "年经验",
+    "about": "关于",
+    "aboutDescription": "是一位技术精湛的{role}，在美容行业拥有{experience}的经验。以对细节的卓越关注和创造个性化造型而闻名，能够突出每位客户的独特特征。",
+    "specialties": "专长",
+    "availability": "可用性",
+    "workingDays": "工作日",
+    "workingDaysValue": "周一 - 周六",
+    "workingHours": "工作时间",
+    "workingHoursValue": "上午9:00 - 晚上8:00",
+    "recentReviews": "最近评论",
+    "happyCustomer": "满意的客户",
+    "reviewComment": "惊人的服务！{name}非常有才华和专业。",
+    "bookNow": "立即预订"
+  }
+}

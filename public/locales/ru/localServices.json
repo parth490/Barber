@@ -1,0 +1,27 @@
+{
+  "localServices": {
+    "title": "Лучшие Местные Услуги",
+    "seeAll": "Посмотреть Все",
+    "tabs": {
+      "haircut": "Стрижка",
+      "makeup": "Макияж",
+      "pedicure": "Педикюр",
+      "massage": "Массаж",
+      "facial": "Уход За Лицом"
+    },
+    "serviceNames": {
+      "classicCropCut": "Классическая Стрижка",
+      "modernFade": "Современный Фейд",
+      "beardTrim": "Стрижка Бороды",
+      "hairStyling": "Укладка Волос",
+      "bridalMakeup": "Свадебный Макияж",
+      "partyMakeup": "Вечерний Макияж",
+      "naturalLook": "Естественный Образ",
+      "hdMakeup": "HD Макияж",
+      "swedishMassage": "Шведский Массаж",
+      "deepTissue": "Глубокий Массаж",
+      "hotStone": "Горячие Камни",
+      "aromatherapy": "Ароматерапия"
+    }
+  }
+}

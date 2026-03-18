@@ -1,0 +1,23 @@
+{
+  "buttons": {
+    "bookNow": "立即预订",
+    "learnMore": "了解更多",
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "保存",
+    "edit": "编辑",
+    "delete": "删除",
+    "viewAll": "查看全部",
+    "seeMore": "查看更多"
+  },
+  "form": {
+    "required": "此字段为必填项",
+    "invalidEmail": "无效的电子邮件地址",
+    "passwordMismatch": "密码不匹配"
+  },
+  "messages": {
+    "success": "成功！",
+    "error": "出了点问题",
+    "loading": "加载中..."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "Home",
+    "explore": "Explore",
+    "services": "Services",
+    "booking": "Booking",
+    "contactUs": "Contact Us",
+    "aboutUs": "About Us",
+    "faqs": "FAQ's",
+    "privacyPolicy": "Privacy Policy",
+    "pages": "Pages",
+    "topRated": "Top rated",
+    "profile": "Profile",
+    "notification": "Notification",
+    "logout": "Logout",
+    "login": "Login",
+    "searchPlaceholder": "Search services, salons..."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "new": "New",
+    "noNotifications": "No notifications",
+    "viewAll": "View All Notifications",
+    "viewMore": "View More ({{count}})",
+    "items": {
+      "purchasePlan": "Congratulations! You have successfully purchased the Standard Plan.",
+      "newMovie": "New movie released: Beyond Borders",
+      "subscriptionExpire": "Your subscription will expire in 3 days",
+      "newSeries": "New series added: Stranger Things S5",
+      "weekendSpecial": "Weekend special: 50% off on Premium Plan",
+      "watchlistUpdated": "Your watchlist has been updated"
+    },
+    "times": {
+      "minsAgo": "{{count}} mins ago",
+      "hourAgo": "{{count}} hour ago",
+      "hoursAgo": "{{count}} hours ago",
+      "dayAgo": "{{count}} day ago",
+      "daysAgo": "{{count}} days ago"
+    }
+  },
+  "footer": {
+    "aboutTitle": "About Barber Shop",
+    "aboutDescription": "Premium barber services, modern styles, and professional grooming.",
+    "pagesTitle": "Pages",
+    "legalTitle": "Legal",
+    "contactTitle": "Contact",
+    "copyright": "© {{year}} Barber Shop. All rights reserved."
+  }
+}

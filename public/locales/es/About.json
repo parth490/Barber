@@ -1,0 +1,137 @@
+{
+  "About": {
+    "banner": {
+      "title": "Sobre nosotros",
+      "subtitle": "Descubre nuestra historia y pasión"
+    },
+    "heroStory": {
+      "badge": "Nuestra historia",
+      "heading": "Creando confianza,",
+      "headingHighlight": "Un corte a la vez",
+      "paragraph1": "Fundada en 2009, LuxeCuts comenzó como una pequeña barbería de barrio con una misión simple: brindar servicios de grooming excepcionales que hagan sentir a cada cliente seguro y renovado.",
+      "paragraph2": "A lo largo de los años, hemos crecido de una silla individual a un estudio de servicio completo, pero nuestro compromiso con la artesanía de calidad y el servicio personalizado permanece sin cambios. Cada corte cuenta una historia, y nos sentimos honrados de ser parte de la tuya.",
+      "quickStats": {
+        "years": "Años",
+        "clients": "Clientes",
+        "experts": "Expertos"
+      },
+      "button": "Conoce más sobre nosotros"
+    },
+    "stats": {
+      "yearsExperience": "Años de experiencia",
+      "happyClients": "Clientes felices",
+      "expertBarbers": "Barberos expertos",
+      "awardsWon": "Premios ganados"
+    },
+    "values": {
+      "badge": "Nuestros valores",
+      "heading": "Lo que defendemos",
+      "subtitle": "Estos valores fundamentales guían todo lo que hacemos y definen quiénes somos como equipo.",
+      "items": [
+        {
+          "title": "Precisión",
+          "description": "Cada corte se ejecuta con meticulosa atención al detalle, garantizando resultados perfectos cada vez."
+        },
+        {
+          "title": "Pasión",
+          "description": "Amamos lo que hacemos. Nuestra pasión por la barbería nos impulsa a mejorar e innovar constantemente."
+        },
+        {
+          "title": "Comunidad",
+          "description": "Más que una barbería, somos un lugar de encuentro donde se hacen conexiones y se comparten historias."
+        },
+        {
+          "title": "Excelencia",
+          "description": "Nunca nos conformamos con lo suficientemente bueno. La excelencia es nuestro estándar en cada servicio que brindamos."
+        }
+      ]
+    },
+    "timeline": {
+      "badge": "Nuestro viaje",
+      "heading": "El camino hasta ahora",
+      "items": [
+        {
+          "year": "2009",
+          "title": "El comienzo",
+          "description": "Comenzamos como una pequeña barbería de una silla con un gran sueño."
+        },
+        {
+          "year": "2012",
+          "title": "Primera expansión",
+          "description": "Nos mudamos a una ubicación más grande y contratamos a nuestros primeros miembros del equipo."
+        },
+        {
+          "year": "2016",
+          "title": "Reconocimiento con premios",
+          "description": "Ganamos el premio \"Mejor barbería\" por primera vez."
+        },
+        {
+          "year": "2020",
+          "title": "Evolución digital",
+          "description": "Lanzamos reservas en línea y expandimos nuestra presencia digital."
+        },
+        {
+          "year": "2024",
+          "title": "Experiencia premium",
+          "description": "Abrimos nuestro estudio insignia con comodidades de lujo."
+        }
+      ]
+    },
+    "team": {
+      "badge": "Nuestro equipo",
+      "heading": "Conoce a los expertos",
+      "subtitle": "Nuestro talentoso equipo de barberos aporta años de experiencia y pasión a cada corte.",
+      "members": [
+        {
+          "name": "Marcus Johnson",
+          "role": "Fundador y barbero maestro",
+          "experience": "15 años",
+          "specialty": "Cortes clásicos y degradados"
+        },
+        {
+          "name": "David Chen",
+          "role": "Estilista senior",
+          "experience": "10 años",
+          "specialty": "Estilos modernos y diseños"
+        },
+        {
+          "name": "James Wilson",
+          "role": "Especialista en barbas",
+          "experience": "8 años",
+          "specialty": "Cuidado de barba y afeitados"
+        },
+        {
+          "name": "Michael Brown",
+          "role": "Experto en color",
+          "experience": "12 años",
+          "specialty": "Coloración y tratamientos capilares"
+        }
+      ]
+    },
+    "testimonials": {
+      "badge": "Testimonios",
+      "heading": "Lo que dicen nuestros clientes",
+      "verifiedClient": "Cliente verificado",
+      "items": [
+        {
+          "name": "Robert Smith",
+          "text": "La mejor experiencia de barbería que he tenido. La atención al detalle es increíble."
+        },
+        {
+          "name": "William Davis",
+          "text": "Estos chicos realmente conocen su oficio. No iré a ningún otro lugar para mi corte de pelo."
+        },
+        {
+          "name": "Thomas Anderson",
+          "text": "El ambiente es increíble y los barberos son verdaderos profesionales."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "¿Listo para un nuevo look?",
+      "subtitle": "Reserva tu cita hoy y experimenta la diferencia LuxeCuts. Tu estilo perfecto te espera.",
+      "bookButton": "Reservar cita",
+      "locationButton": "Encuentra nuestra ubicación"
+    }
+  }
+}

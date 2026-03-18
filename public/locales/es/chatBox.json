@@ -1,0 +1,33 @@
+{
+  "ChatBox": {
+    "title": "ChatBot",
+    "status": "En línea",
+    "today": "Hoy",
+    "inputPlaceholder": "Escribe un mensaje",
+    "tooltip": "Chatea con nosotros",
+    "initialMessage": "¡Hola! 👋 ¡Soy tu asistente! ¿Cómo puedo ayudarte hoy?",
+    "quickActions": {
+      "bookAppointment": "Reservar cita",
+      "services": "Servicios",
+      "pricing": "Precios",
+      "location": "Ubicación"
+    },
+    "quickMessages": {
+      "bookAppointment": "Quiero reservar una cita",
+      "services": "¿Qué servicios ofrecen?",
+      "pricing": "¿Cuáles son sus precios?",
+      "location": "¿Dónde están ubicados?"
+    },
+    "responses": {
+      "booking": "¡Estaré encantado de ayudarte a reservar una cita! 📅 Por favor, visita nuestra página de reservas o dime qué servicio te interesa.",
+      "pricing": "Nuestros precios varían según el servicio. Los cortes de pelo comienzan en $25, el maquillaje desde $50 y los servicios de spa desde $40. ¿Te gustaría más detalles sobre algún servicio específico?",
+      "hours": "Estamos abiertos de lunes a viernes: 9AM-8PM, sábado: 9AM-6PM y domingo: 10AM-4PM. 🕐",
+      "location": "Estamos ubicados en 123 Beauty Street, centro de la ciudad. ¡Puedes encontrarnos en la página de Explorar con direcciones! 📍",
+      "services": "Ofrecemos una variedad de servicios que incluyen: 💇 Cortes de pelo, 💄 Maquillaje, 💅 Pedicura, 🧖 Facial y 💆 Masaje. ¿Cuál te interesa?",
+      "greeting": "¡Hola! 👋 ¿Cómo puedo ayudarte hoy? No dudes en preguntar sobre nuestros servicios, precios o para reservar una cita.",
+      "thanks": "¡De nada! 😊 ¿Hay algo más en lo que pueda ayudarte?",
+      "goodbye": "¡Adiós! ¡Que tengas un día maravilloso! ✨ No dudes en chatear cuando necesites ayuda.",
+      "default": "¡Gracias por tu mensaje! Para consultas específicas, por favor contacta a nuestro equipo de soporte o visita nuestra página de preguntas frecuentes. ¿Hay algo específico en lo que pueda ayudarte? 🤔"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "localServices": {
+    "title": "أفضل الخدمات المحلية",
+    "seeAll": "عرض الكل",
+    "tabs": {
+      "haircut": "قص الشعر",
+      "makeup": "المكياج",
+      "pedicure": "عناية القدمين",
+      "massage": "التدليك",
+      "facial": "تنظيف البشرة"
+    },
+    "serviceNames": {
+      "classicCropCut": "قصة كلاسيكية",
+      "modernFade": "تدرج عصري",
+      "beardTrim": "تشذيب اللحية",
+      "hairStyling": "تسريح الشعر",
+      "bridalMakeup": "مكياج العروس",
+      "partyMakeup": "مكياج الحفلات",
+      "naturalLook": "المظهر الطبيعي",
+      "hdMakeup": "مكياج عالي الدقة",
+      "swedishMassage": "تدليك سويدي",
+      "deepTissue": "تدليك عميق",
+      "hotStone": "حجر ساخن",
+      "aromatherapy": "العلاج بالروائح"
+    }
+  }
+}

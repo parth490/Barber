@@ -1,0 +1,42 @@
+{
+  "Messages": {
+    "pageTitle": "Messages",
+    "pageSubtitle": "Your conversations with salons and stylists",
+    "searchPlaceholder": "Search conversations...",
+    "noConversationsFound": "No conversations found",
+    "online": "Online",
+    "offline": "Offline",
+    "today": "Today",
+    "typePlaceholder": "Type a message...",
+    "selectConversation": "Select a conversation",
+    "selectConversationDesc": "Choose a conversation from the list to start chatting with salons and stylists",
+    "conversations": {
+      "name1": "Lunagariya Saxi",
+      "name2": "Christina",
+      "name3": "LuxeCuts Studio",
+      "name4": "Glam Salon Support",
+      "name5": "Elite Cuts Team",
+      "name6": "Sarah Mitchell",
+      "name7": "Urban Style Support",
+      "name8": "Bliss Beauty Team",
+      "conv1": "Hey, you there?",
+      "conv2": "Hey, you there?",
+      "conv3": "Your appointment is confirmed for tomorrow at 3 PM",
+      "conv4": "Thank you for your booking!",
+      "conv5": "We have a special offer for you this weekend!",
+      "conv6": "Thanks for the amazing haircut!",
+      "conv7": "Your feedback has been received. Thank you!",
+      "conv8": "Reminder: Your appointment is in 2 hours"
+    },
+    "chatMessages": {
+      "msg1": "Hello Saxi",
+      "msg2": "Hi, How are you?",
+      "msg3": "I am good, thanks! I wanted to confirm your appointment for tomorrow.",
+      "msg4": "Yes, I will be there at 3 PM",
+      "msg5": "Perfect! We have reserved the premium styling package for you.",
+      "msg6": "That sounds great! Can I also add a beard trim?",
+      "msg7": "Absolutely! I have added the beard trim to your appointment. The total will be $75.",
+      "msg8": "Perfect, see you tomorrow then! 👍"
+    }
+  }
+}

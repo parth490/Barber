@@ -1,0 +1,112 @@
+{
+  "TopRated": {
+    "pageTitle": "Салоны с Высоким Рейтингом",
+    "title": "Салоны с Высоким Рейтингом",
+    "seeAll": "Смотреть Все",
+    "salonsFound": "Найдено {{count}} салонов",
+    "searchPlaceholder": "Поиск салонов, услуг...",
+    "filters": "Фильтры",
+    "sortBy": "Сортировать По",
+    "priceRange": "Диапазон Цен",
+    "services": "Услуги",
+    "availability": "Доступность",
+    "reset": "Сбросить",
+    "applyFilters": "Применить Фильтры",
+    "sort": "Сортировка:",
+    "noSalonsFound": "Салоны не найдены",
+    "noSalonsMessage": "Попробуйте изменить поиск или фильтры, чтобы найти то, что вы ищете.",
+    "clearAllFilters": "Очистить Все Фильтры",
+    "featured": "РЕКОМЕНДУЕМЫЕ",
+    "status": {
+      "open": "ОТКРЫТО",
+      "closed": "ЗАКРЫТО"
+    },
+    "filterOptions": {
+      "sortBy": {
+        "rating": "Рейтинг",
+        "distance": "Расстояние",
+        "priceLowToHigh": "Цена: От Низкой к Высокой",
+        "priceHighToLow": "Цена: От Высокой к Низкой",
+        "mostReviewed": "Самые Обсуждаемые"
+      },
+      "availability": {
+        "all": "Все",
+        "openNow": "Открыто Сейчас",
+        "closed": "Закрыто"
+      }
+    },
+    "serviceTypes": {
+      "haircut": "Стрижка",
+      "styling": "Укладка",
+      "color": "Окрашивание",
+      "makeup": "Макияж",
+      "facial": "Уход за Лицом",
+      "spa": "Спа",
+      "massage": "Массаж",
+      "nails": "Маникюр",
+      "beard": "Борода",
+      "shave": "Бритьё",
+      "hair": "Волосы",
+      "treatment": "Уход",
+      "trim": "Подравнивание"
+    },
+    "salons": {
+      "salon1": {
+        "name": "Студия Люкс Катс",
+        "address": "Коллинз Стрит, Нью-Йорк"
+      },
+      "salon2": {
+        "name": "Зона Гламура",
+        "address": "Мэдисон Авеню, Нью-Йорк"
+      },
+      "salon3": {
+        "name": "Городские Стили",
+        "address": "Бруклин Хайтс, Нью-Йорк"
+      },
+      "salon4": {
+        "name": "Элитный Салон Красоты",
+        "address": "5-я Авеню, Нью-Йорк"
+      },
+      "salon5": {
+        "name": "Барбершоп",
+        "address": "Вест Виллидж, Нью-Йорк"
+      },
+      "salon6": {
+        "name": "Спа и Салон Серенити",
+        "address": "Аппер Ист Сайд, Нью-Йорк"
+      },
+      "salon7": {
+        "name": "Студия Волос Шик",
+        "address": "Сохо, Нью-Йорк"
+      },
+      "salon8": {
+        "name": "Салон Роял Тритмент",
+        "address": "Трибека, Нью-Йорк"
+      },
+      "luxeCuts": {
+        "name": "LuxeCuts Сигнатюр",
+        "address": "Парк Авеню, Нью-Йорк"
+      },
+      "glowCraft": {
+        "name": "GlowCraft Бьюти",
+        "address": "Челси, Нью-Йорк"
+      },
+      "styleHub": {
+        "name": "StyleHub Лаундж",
+        "address": "Мидтаун, Нью-Йорк"
+      },
+      "eleganceSpa": {
+        "name": "Элеганс Спа & Салон",
+        "address": "Аппер Вест Сайд, Нью-Йорк"
+      },
+      "primeCuts": {
+        "name": "PrimeCuts Барбершоп",
+        "address": "Ист Виллидж, Нью-Йорк"
+      },
+      "glamourHouse": {
+        "name": "Glamour House",
+        "address": "Гринвич Виллидж, Нью-Йорк"
+      }
+    }
+  }
+}

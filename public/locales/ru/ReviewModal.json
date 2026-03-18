@@ -1,0 +1,10 @@
+{
+  "ReviewModal": {
+    "title": "Оцените свой опыт",
+    "feedbackLabel": "Отзыв",
+    "feedbackPlaceholder": "Напишите свой отзыв здесь...",
+    "submitButton": "Отправить",
+    "submitting": "Отправка...",
+    "selectRatingAlert": "Пожалуйста, выберите оценку"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ReviewModal": {
+    "title": "评价您的体验",
+    "feedbackLabel": "反馈",
+    "feedbackPlaceholder": "在此写下您的反馈...",
+    "submitButton": "提交",
+    "submitting": "提交中...",
+    "selectRatingAlert": "请选择评分"
+  }
+}

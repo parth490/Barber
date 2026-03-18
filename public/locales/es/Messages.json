@@ -1,0 +1,42 @@
+{
+  "Messages": {
+    "pageTitle": "Mensajes",
+    "pageSubtitle": "Tus conversaciones con salones y estilistas",
+    "searchPlaceholder": "Buscar conversaciones...",
+    "noConversationsFound": "No se encontraron conversaciones",
+    "online": "En línea",
+    "offline": "Fuera de línea",
+    "today": "Hoy",
+    "typePlaceholder": "Escribe un mensaje...",
+    "selectConversation": "Seleccionar una conversación",
+    "selectConversationDesc": "Elige una conversación de la lista para comenzar a chatear con salones y estilistas",
+    "conversations": {
+      "name1": "Lunagariya Saxi",
+      "name2": "Christina",
+      "name3": "Estudio LuxeCuts",
+      "name4": "Soporte Salón Glam",
+      "name5": "Equipo Elite Cuts",
+      "name6": "Sarah Mitchell",
+      "name7": "Soporte Urban Style",
+      "name8": "Equipo Bliss Beauty",
+      "conv1": "Hola, ¿estás ahí?",
+      "conv2": "Hola, ¿estás ahí?",
+      "conv3": "Su cita está confirmada para mañana a las 3 PM",
+      "conv4": "¡Gracias por tu reserva!",
+      "conv5": "¡Tenemos una oferta especial para ti este fin de semana!",
+      "conv6": "¡Gracias por el increíble corte de pelo!",
+      "conv7": "Su comentario ha sido recibido. ¡Gracias!",
+      "conv8": "Recordatorio: Tu cita es en 2 horas"
+    },
+    "chatMessages": {
+      "msg1": "Hola Saxi",
+      "msg2": "Hola, ¿cómo estás?",
+      "msg3": "Estoy bien, ¡gracias! Quería confirmar tu cita para mañana.",
+      "msg4": "Sí, estaré allí a las 3 PM",
+      "msg5": "¡Perfecto! Hemos reservado el paquete de peinado premium para ti.",
+      "msg6": "¡Eso suena genial! ¿Puedo añadir también un recorte de barba?",
+      "msg7": "¡Por supuesto! He añadido el recorte de barba a tu cita. El total será de $75.",
+      "msg8": "Perfecto, ¡entonces nos vemos mañana! 👍"
+    }
+  }
+}

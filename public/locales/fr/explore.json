@@ -1,0 +1,68 @@
+{
+  "Explore": {
+    "pageTitle": "Explorer les salons à proximité",
+    "pageSubtitle": "Trouvez les meilleurs salons près de chez vous",
+    "locationActive": "Localisation active",
+    "searchPlaceholder": "Rechercher services, salons...",
+    "noSalonsFound": "Aucun salon trouvé",
+    "bookNow": "Réserver maintenant",
+    "status": {
+      "open": "Ouvert",
+      "closed": "Fermé"
+    },
+    "locationBanner": {
+      "denied": {
+        "title": "Accès à la localisation refusé",
+        "description": "Veuillez activer l'accès à la localisation dans les paramètres de votre navigateur pour trouver les salons à proximité.",
+        "button": "Réessayer"
+      },
+      "loading": {
+        "title": "Obtention de votre localisation...",
+        "description": "Veuillez patienter pendant que nous récupérons votre position actuelle."
+      },
+      "prompt": {
+        "title": "Activer les services de localisation",
+        "description": "Autorisez l'accès à la localisation pour découvrir les meilleurs salons près de chez vous.",
+        "button": "Autoriser la localisation"
+      }
+    },
+    "serviceFilters": {
+      "all": "Tous",
+      "haircut": "Coupe de cheveux",
+      "makeup": "Maquillage",
+      "pedicure": "Pédicure",
+      "massage": "Massage",
+      "hairColor": "Coloration"
+    },
+    "salons": {
+      "luxeCuts": {
+        "name": "LuxeCuts Studio",
+        "address": "Rue Collins, Mota varachha, Surat"
+      },
+      "glamUnisex": {
+        "name": "Glam Unisex Salon",
+        "address": "123 Fashion Ave, Centre-ville"
+      },
+      "richRoyal": {
+        "name": "Rich & Royal Makeup & Hair",
+        "address": "456 Beauty Blvd, Midtown"
+      },
+      "uniqueBeauty": {
+        "name": "The Unique Beauty Hub",
+        "address": "789 Glamour St, Uptown"
+      },
+      "eliteCuts": {
+        "name": "Elite Cuts & Styles",
+        "address": "567 Premium Lane, Centre-ville"
+      },
+      "serenitySpa": {
+        "name": "Serenity Spa & Salon",
+        "address": "890 Wellness Road, Greenpark"
+      },
+      "urbanStyle": {
+        "name": "Urban Style Barbershop",
+        "address": "234 Trendy Street, Westside"
+      }
+    }
+  }
+}

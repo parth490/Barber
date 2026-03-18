@@ -1,0 +1,174 @@
+{
+  "SalonDetails": {
+    "tabs": {
+      "about": "حول",
+      "service": "الخدمات",
+      "package": "الباقات",
+      "stylist": "المصففون",
+      "gallery": "المعرض",
+      "review": "التقييمات"
+    },
+    "stats": {
+      "rating": "التقييم",
+      "reviews": "المراجعات",
+      "bookings": "الحجوزات",
+      "experience": "الخبرة"
+    },
+    "quickActions": {
+      "callNow": "اتصل الآن",
+      "message": "رسالة",
+      "getDirections": "احصل على الاتجاهات",
+      "share": "مشاركة"
+    },
+    "days": {
+      "monday": "الاثنين",
+      "tuesday": "الثلاثاء",
+      "wednesday": "الأربعاء",
+      "thursday": "الخميس",
+      "friday": "الجمعة",
+      "saturday": "السبت",
+      "sunday": "الأحد",
+      "closed": "مغلق"
+    },
+    "sections": {
+      "aboutUs": "معلومات عنا",
+      "awardsRecognition": "الجوائز والتقدير",
+      "customerReviews": "آراء العملاء",
+      "workingHours": "ساعات العمل",
+      "contactInfo": "معلومات الاتصال",
+      "ourServices": "خدماتنا",
+      "specialPackages": "الباقات الخاصة",
+      "meetOurStylists": "تعرف على مصففينا",
+      "photoGallery": "معرض الصور"
+    },
+    "ui": {
+      "viewAll": "عرض الكل",
+      "servicesAvailable": "خدمات متاحة",
+      "packages": "باقات",
+      "upTo25Off": "خصم يصل إلى 25%",
+      "cantFind": "لا يمكنك العثور على ما تبحث عنه؟",
+      "createCustomDesc": "قم بإنشاء باقتك الخاصة مع الخدمات التي تحتاجها",
+      "createCustomPackage": "إنشاء باقة مخصصة",
+      "expertProfessionals": "محترفون خبراء في خدمتك",
+      "photos": "صور",
+      "viewImage": "عرض الصورة",
+      "add": "إضافة",
+      "mostPopular": "الأكثر شعبية",
+      "topRated": "الأعلى تقييماً",
+      "servicesIncluded": "الخدمات المتضمنة",
+      "save": "وفر",
+      "from": "من",
+      "bookNow": "احجز الآن",
+      "startingFrom": "بدءاً من",
+      "bookingsCount": "حجوزات",
+      "viewProfile": "عرض الملف الشخصي",
+      "experienceSuffix": "خبرة",
+      "reviewsCount": "مراجعات",
+      "popularTag": "⭐ شعبي",
+      "awards": "جوائز",
+      "professionalGrooming": "خدمات تجميل احترافية مصممة لك",
+      "saveMore": "وفر المزيد مع باقاتنا المنسقة",
+      "takeLook": "ألق نظرة على أعمالنا وأجواءنا",
+      "off": "خصم"
+    },
+    "highlights": {
+      "verifiedBusiness": "نشاط تجاري موثق",
+      "satisfaction": "رضا 98%",
+      "awardWinning": "حائز على جوائز",
+      "premiumServices": "خدمات مميزة"
+    },
+    "salon": {
+      "name": "استوديو لوكس كاتس",
+      "tagline": "حيث يلتقي الأسلوب بالكمال",
+      "description": "يقدم استوديو لوكس كاتس قصات شعر أنيقة وخدمات تجميل بعناية خبراء وأجواء فاخرة وعصرية. فريقنا من المحترفين ذوي الخبرة مكرس لجعلك تبدو وتشعر بأفضل حال."
+    },
+    "awards": {
+      "award1": {
+        "title": "جائزة صالون التميز النخبوي",
+        "organization": "لجنة جوائز الأسلوب الحضري",
+        "description": "تقدر استوديو لوكس كاتس لجودة الخدمة المتميزة والتصفيف الممتاز وتقديم رضا العملاء من الدرجة الأولى باستمرار."
+      },
+      "award2": {
+        "title": "جائزة أفضل استوديو تصفيف عصري",
+        "organization": "لجنة جوائز الأسلوب الحضري",
+        "description": "تقدر استوديو لوكس كاتس لجودة الخدمة المتميزة والتصفيف الممتاز وتقديم رضا العملاء من الدرجة الأولى باستمرار."
+      }
+    },
+    "services": {
+      "haircut": "قص الشعر",
+      "nailArt": "فن الأظافر",
+      "hairColor": "صبغ الشعر",
+      "facial": "عناية الوجه",
+      "hairSpa": "سبا الشعر",
+      "massage": "مساج"
+    },
+    "packages": {
+      "basicGrooming": "التجميل الأساسي",
+      "premiumPackage": "الباقة المميزة",
+      "deluxeExperience": "التجربة الفاخرة",
+      "bridalPackage": "باقة العروس",
+      "spaRetreat": "خلوة السبا",
+      "mensExecutive": "تنفيذي الرجال"
+    },
+    "packageServices": {
+      "haircut": "قص الشعر",
+      "beardTrim": "تشذيب اللحية",
+      "facial": "عناية الوجه",
+      "hairWash": "غسل الشعر",
+      "hairSpa": "سبا الشعر",
+      "massage": "مساج",
+      "makeup": "مكياج",
+      "hairStyling": "تصفيف الشعر",
+      "manicure": "عناية الأظافر",
+      "pedicure": "عناية القدمين",
+      "fullBodyMassage": "مساج كامل للجسم",
+      "steamBath": "حمام بخار",
+      "headMassage": "مساج الرأس"
+    },
+    "stylists": {
+      "stylist1": {
+        "name": "جون سميث",
+        "role": "مصفف كبير"
+      },
+      "stylist2": {
+        "name": "سارة جونسون",
+        "role": "خبيرة صبغ الشعر"
+      },
+      "stylist3": {
+        "name": "مايك ويلسون",
+        "role": "حلاق"
+      },
+      "stylist4": {
+        "name": "إيميلي ديفيس",
+        "role": "أخصائية سبا"
+      }
+    },
+    "specialties": {
+      "haircut": "قص الشعر",
+      "styling": "التصفيف",
+      "coloring": "الصبغ",
+      "highlights": "الخصل",
+      "beard": "اللحية",
+      "shaving": "الحلاقة",
+      "facialSpecialty": "عناية الوجه",
+      "massageSpecialty": "المساج"
+    },
+    "reviews": {
+      "review1": {
+        "name": "مايكل ندرسون",
+        "location": "الولايات المتحدة",
+        "comment": "خدمة استثنائية! المصففون ذوو مهارة عالية والأجواء ترحيبية بشكل لا يصدق. أزور هنا منذ شهور وأغادر دائمًا راضيًا."
+      },
+      "review2": {
+        "name": "سارة مارتينيز",
+        "location": "كندا",
+        "comment": "أفضل تجربة صالون مررت بها على الإطلاق! الاهتمام بالتفاصيل والاحترافية متميزة. أنصح بشدة بباقاتهم المميزة."
+      },
+      "review3": {
+        "name": "ديفيد تشين",
+        "location": "المملكة المتحدة",
+        "comment": "جودة وخدمة مذهلة! الموظفون ودودون وماهرون ويهتمون حقًا بعملائهم. يستحق كل قرش!"
+      }
+    }
+  }
+}

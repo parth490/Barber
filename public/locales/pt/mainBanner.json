@@ -1,0 +1,30 @@
+{
+  "mainBanner": {
+    "slides": {
+      "slide1": {
+        "badge": "Tempo Limitado",
+        "title": "Obtenha Desconto Especial de Até 50%",
+        "description": "Experimente tratamentos de beleza luxuosos a preços imbatíveis. Reserve sua consulta hoje e transforme seu visual.",
+        "buttonText": "Reservar Agora"
+      },
+      "slide2": {
+        "badge": "Nova Chegada",
+        "title": "Tratamento Capilar Premium",
+        "description": "Revitalize seu cabelo com nossos tratamentos exclusivos de queratina e condicionamento profundo por cabeleireiros especializados.",
+        "buttonText": "Explorar Serviços"
+      },
+      "slide3": {
+        "badge": "Mais Vendido",
+        "title": "Pacote de Beleza Completo",
+        "description": "Obtenha a experiência de beleza definitiva com nosso pacote de beleza completo. Cabelo, maquiagem e cuidados com a pele.",
+        "buttonText": "Ver Pacotes"
+      }
+    },
+    "ourServices": "Nossos Serviços",
+    "stats": {
+      "yearsExperience": "Anos de Experiência",
+      "expertStylists": "Estilistas Especialistas",
+      "happyClients": "Clientes Felizes"
+    }
+  }
+}

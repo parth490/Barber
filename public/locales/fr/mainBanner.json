@@ -1,0 +1,30 @@
+{
+  "mainBanner": {
+    "slides": {
+      "slide1": {
+        "badge": "Offre Limitée",
+        "title": "Obtenez une Réduction Spéciale Jusqu'à 50%",
+        "description": "Découvrez des soins de beauté luxueux à des prix imbattables. Prenez rendez-vous aujourd'hui et transformez votre look.",
+        "buttonText": "Réserver Maintenant"
+      },
+      "slide2": {
+        "badge": "Nouvelle Arrivée",
+        "title": "Traitement Capillaire Premium",
+        "description": "Revitalisez vos cheveux avec nos traitements exclusifs à la kératine et nos soins profonds par des coiffeurs experts.",
+        "buttonText": "Explorer les Services"
+      },
+      "slide3": {
+        "badge": "Meilleure Vente",
+        "title": "Forfait Beauté Complet",
+        "description": "Obtenez l'expérience de beauté ultime avec notre forfait beauté complet. Cheveux, maquillage et soins de la peau.",
+        "buttonText": "Voir les Forfaits"
+      }
+    },
+    "ourServices": "Nos Services",
+    "stats": {
+      "yearsExperience": "Années d'Expérience",
+      "expertStylists": "Stylistes Experts",
+      "happyClients": "Clients Satisfaits"
+    }
+  }
+}

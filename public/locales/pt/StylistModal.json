@@ -1,0 +1,19 @@
+{
+  "StylistModal": {
+    "rating": "Classificação",
+    "reviews": "Avaliações",
+    "yearsExp": "Anos Exp.",
+    "about": "Sobre",
+    "aboutDescription": "é um {role} altamente qualificado com {experience} de experiência na indústria da beleza. Conhecido pela atenção excepcional aos detalhes e por criar looks personalizados que realçam as características únicas de cada cliente.",
+    "specialties": "Especialidades",
+    "availability": "Disponibilidade",
+    "workingDays": "Dias de trabalho",
+    "workingDaysValue": "Seg - Sáb",
+    "workingHours": "Horário de trabalho",
+    "workingHoursValue": "9:00 - 20:00",
+    "recentReviews": "Avaliações recentes",
+    "happyCustomer": "Cliente feliz",
+    "reviewComment": "Serviço incrível! {name} é incrivelmente talentoso e profissional.",
+    "bookNow": "Reserve agora"
+  }
+}

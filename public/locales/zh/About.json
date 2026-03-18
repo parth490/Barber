@@ -1,0 +1,137 @@
+{
+  "About": {
+    "banner": {
+      "title": "关于我们",
+      "subtitle": "探索我们的故事与热情"
+    },
+    "heroStory": {
+      "badge": "我们的故事",
+      "heading": "打造自信，",
+      "headingHighlight": "每次一剪",
+      "paragraph1": "LuxeCuts创立于2009年，最初是一家小型社区理发店，秉持简单的使命：提供卓越的美容服务，让每位顾客感到自信和焕然一新。",
+      "paragraph2": "多年来，我们从单椅发展为提供全方位服务的工作室，但我们对优质工艺和个性化服务的承诺始终如一。每次理发都在讲述一个故事，我们很荣幸成为您故事的一部分。",
+      "quickStats": {
+        "years": "年",
+        "clients": "客户",
+        "experts": "专家"
+      },
+      "button": "了解更多关于我们"
+    },
+    "stats": {
+      "yearsExperience": "年经验",
+      "happyClients": "满意客户",
+      "expertBarbers": "专业理发师",
+      "awardsWon": "获得奖项"
+    },
+    "values": {
+      "badge": "我们的价值观",
+      "heading": "我们的坚持",
+      "subtitle": "这些核心价值观指导我们所做的一切，并定义了我们作为团队的身份。",
+      "items": [
+        {
+          "title": "精准",
+          "description": "每次理发都以细致入微的态度执行，确保每次都能获得完美的效果。"
+        },
+        {
+          "title": "热情",
+          "description": "我们热爱我们所做的事。对理发的热情驱使我们不断改进和创新。"
+        },
+        {
+          "title": "社区",
+          "description": "不仅仅是一家理发店，我们是一个聚会场所，在这里建立联系并分享故事。"
+        },
+        {
+          "title": "卓越",
+          "description": "我们从不满足于足够好。卓越是我们在每项服务中的标准。"
+        }
+      ]
+    },
+    "timeline": {
+      "badge": "我们的旅程",
+      "heading": "一路走来",
+      "items": [
+        {
+          "year": "2009",
+          "title": "起步",
+          "description": "以一个小型单椅理发店开始，怀揣大梦想。"
+        },
+        {
+          "year": "2012",
+          "title": "首次扩张",
+          "description": "搬到更大的地点并雇佣了第一批团队成员。"
+        },
+        {
+          "year": "2016",
+          "title": "获得奖项认可",
+          "description": "首次获得\"最佳理发店\"奖。"
+        },
+        {
+          "year": "2020",
+          "title": "数字化演进",
+          "description": "推出在线预约并扩大数字化存在。"
+        },
+        {
+          "year": "2024",
+          "title": "高端体验",
+          "description": "开设了配备豪华设施的旗舰工作室。"
+        }
+      ]
+    },
+    "team": {
+      "badge": "我们的团队",
+      "heading": "认识专家",
+      "subtitle": "我们才华横溢的理发师团队为每次理发带来多年的经验和热情。",
+      "members": [
+        {
+          "name": "马库斯·约翰逊",
+          "role": "创始人兼首席理发师",
+          "experience": "15年",
+          "specialty": "经典剪裁和渐变"
+        },
+        {
+          "name": "大卫·陈",
+          "role": "高级造型师",
+          "experience": "10年",
+          "specialty": "现代风格和设计"
+        },
+        {
+          "name": "詹姆斯·威尔逊",
+          "role": "胡须专家",
+          "experience": "8年",
+          "specialty": "胡须护理和剃须"
+        },
+        {
+          "name": "迈克尔·布朗",
+          "role": "染色专家",
+          "experience": "12年",
+          "specialty": "染发和护理"
+        }
+      ]
+    },
+    "testimonials": {
+      "badge": "客户评价",
+      "heading": "客户怎么说",
+      "verifiedClient": "认证客户",
+      "items": [
+        {
+          "name": "罗伯特·史密斯",
+          "text": "我有过的最好的理发店体验。对细节的关注令人难以置信。"
+        },
+        {
+          "name": "威廉·戴维斯",
+          "text": "这些人真的了解他们的技艺。我再也不会去别的地方理发了。"
+        },
+        {
+          "name": "托马斯·安德森",
+          "text": "氛围太棒了，理发师都是真正的专业人士。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "准备好焕然一新了吗？",
+      "subtitle": "今天就预约，体验LuxeCuts的不同。您的完美造型正在等待。",
+      "bookButton": "预约",
+      "locationButton": "查找我们的位置"
+    }
+  }
+}

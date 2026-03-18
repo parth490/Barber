@@ -1,0 +1,112 @@
+{
+  "TopRated": {
+    "pageTitle": "اعلیٰ درجہ بند سیلون",
+    "title": "اعلیٰ درجہ بند سیلون",
+    "seeAll": "سب دیکھیں",
+    "salonsFound": "{{count}} سیلون ملے",
+    "searchPlaceholder": "سیلون، خدمات تلاش کریں...",
+    "filters": "فلٹرز",
+    "sortBy": "ترتیب دیں",
+    "priceRange": "قیمت کی حد",
+    "services": "خدمات",
+    "availability": "دستیابی",
+    "reset": "ری سیٹ",
+    "applyFilters": "فلٹرز لاگو کریں",
+    "sort": "ترتیب:",
+    "noSalonsFound": "کوئی سیلون نہیں ملا",
+    "noSalonsMessage": "اپنی تلاش یا فلٹرز کو ایڈجسٹ کرنے کی کوشش کریں تاکہ آپ جو تلاش کر رہے ہیں وہ مل سکے۔",
+    "clearAllFilters": "تمام فلٹرز صاف کریں",
+    "featured": "نمایاں",
+    "status": {
+      "open": "کھلا ہے",
+      "closed": "بند ہے"
+    },
+    "filterOptions": {
+      "sortBy": {
+        "rating": "درجہ بندی",
+        "distance": "فاصلہ",
+        "priceLowToHigh": "قیمت: کم سے زیادہ",
+        "priceHighToLow": "قیمت: زیادہ سے کم",
+        "mostReviewed": "سب سے زیادہ جائزہ شدہ"
+      },
+      "availability": {
+        "all": "تمام",
+        "openNow": "ابھی کھلا ہے",
+        "closed": "بند"
+      }
+    },
+    "serviceTypes": {
+      "haircut": "ہیئرکٹ",
+      "styling": "اسٹائلنگ",
+      "color": "کلر",
+      "makeup": "میک اپ",
+      "facial": "فیشل",
+      "spa": "سپا",
+      "massage": "مساج",
+      "nails": "نیلز",
+      "beard": "داڑھی",
+      "shave": "شیو",
+      "hair": "ہیئر",
+      "treatment": "ٹریٹمنٹ",
+      "trim": "ٹرم"
+    },
+    "salons": {
+      "salon1": {
+        "name": "لکس کٹس اسٹوڈیو",
+        "address": "کولنز سٹریٹ، نیویارک"
+      },
+      "salon2": {
+        "name": "گلیمر زون",
+        "address": "میڈیسن ایونیو، نیویارک"
+      },
+      "salon3": {
+        "name": "اربن اسٹائلز",
+        "address": "بروکلین ہائیٹس، نیویارک"
+      },
+      "salon4": {
+        "name": "ایلیٹ بیوٹی لاؤنج",
+        "address": "5ویں ایونیو، نیویارک"
+      },
+      "salon5": {
+        "name": "دی باربر شاپ",
+        "address": "ویسٹ ولیج، نیویارک"
+      },
+      "salon6": {
+        "name": "سیرینٹی سپا اینڈ سیلون",
+        "address": "اپر ایسٹ سائیڈ، نیویارک"
+      },
+      "salon7": {
+        "name": "شیک ہیئر اسٹوڈیو",
+        "address": "سوہو، نیویارک"
+      },
+      "salon8": {
+        "name": "رائل ٹریٹمنٹ سیلون",
+        "address": "ٹرائبیکا، نیویارک"
+      },
+      "luxeCuts": {
+        "name": "لکس کٹس سگنیچر",
+        "address": "پارک ایونیو، نیویارک"
+      },
+      "glowCraft": {
+        "name": "گلو کرافٹ بیوٹی",
+        "address": "چیلسی، نیویارک"
+      },
+      "styleHub": {
+        "name": "اسٹائل ہب لاؤنج",
+        "address": "مڈ ٹاؤن، نیویارک"
+      },
+      "eleganceSpa": {
+        "name": "ایلیگنس سپا اینڈ سیلون",
+        "address": "اپر ویسٹ سائیڈ، نیویارک"
+      },
+      "primeCuts": {
+        "name": "پرائم کٹس باربر شاپ",
+        "address": "ایسٹ ولیج، نیویارک"
+      },
+      "glamourHouse": {
+        "name": "گلیمر ہاؤس",
+        "address": "گرینوچ ولیج، نیویارک"
+      }
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "SalonDetails": {
+    "tabs": {
+      "about": "About",
+      "service": "Services",
+      "package": "Packages",
+      "stylist": "Stylists",
+      "gallery": "Gallery",
+      "review": "Review"
+    },
+    "stats": {
+      "rating": "Rating",
+      "reviews": "Reviews",
+      "bookings": "Bookings",
+      "experience": "Experience"
+    },
+    "quickActions": {
+      "callNow": "Call Now",
+      "message": "Message",
+      "getDirections": "Get Directions",
+      "share": "Share"
+    },
+    "days": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "closed": "Closed"
+    },
+    "sections": {
+      "aboutUs": "About Us",
+      "awardsRecognition": "Awards & Recognition",
+      "customerReviews": "Customer Reviews",
+      "workingHours": "Working Hours",
+      "contactInfo": "Contact Information",
+      "ourServices": "Our Services",
+      "specialPackages": "Special Packages",
+      "meetOurStylists": "Meet Our Stylists",
+      "photoGallery": "Photo Gallery"
+    },
+    "ui": {
+      "viewAll": "View All",
+      "servicesAvailable": "services available",
+      "packages": "packages",
+      "upTo25Off": "Up to 25% Off",
+      "cantFind": "Can't find what you're looking for?",
+      "createCustomDesc": "Create your own custom package with services you need",
+      "createCustomPackage": "Create Custom Package",
+      "expertProfessionals": "Expert professionals at your service",
+      "photos": "Photos",
+      "viewImage": "View Image",
+      "add": "Add",
+      "mostPopular": "Most Popular",
+      "topRated": "Top Rated",
+      "servicesIncluded": "Services Included",
+      "save": "Save",
+      "from": "From",
+      "bookNow": "Book Now",
+      "startingFrom": "Starting from",
+      "bookingsCount": "bookings",
+      "viewProfile": "View Profile",
+      "experienceSuffix": "experience",
+      "reviewsCount": "reviews",
+      "popularTag": "⭐ Popular",
+      "awards": "Awards",
+      "professionalGrooming": "Professional grooming services tailored for you",
+      "saveMore": "Save more with our curated packages",
+      "takeLook": "Take a look at our work and ambiance",
+      "off": "OFF"
+    },
+    "highlights": {
+      "verifiedBusiness": "Verified Business",
+      "satisfaction": "98% Satisfaction",
+      "awardWinning": "Award Winning",
+      "premiumServices": "Premium Services"
+    },
+    "salon": {
+      "name": "LuxeCuts Studio",
+      "tagline": "Where Style Meets Perfection",
+      "description": "LuxeCuts Studio delivers stylish haircuts, grooming, and beauty services with expert care and a luxe, modern feel. Our team of experienced professionals is dedicated to making you look and feel your best."
+    },
+    "awards": {
+      "award1": {
+        "title": "Elite Excellence Salon Award",
+        "organization": "Urban Style Awards Committee",
+        "description": "Recognizes LuxeCuts Studio for outstanding service quality, premium styling, and consistently delivering top-tier client satisfaction."
+      },
+      "award2": {
+        "title": "Best Modern Styling Studio Award",
+        "organization": "Urban Style Awards Committee",
+        "description": "Recognizes LuxeCuts Studio for outstanding service quality, premium styling, and consistently delivering top-tier client satisfaction."
+      }
+    },
+    "services": {
+      "haircut": "Haircut",
+      "nailArt": "Nail Art",
+      "hairColor": "Hair Color",
+      "facial": "Facial",
+      "hairSpa": "Hair Spa",
+      "massage": "Massage"
+    },
+    "packages": {
+      "basicGrooming": "Basic Grooming",
+      "premiumPackage": "Premium Package",
+      "deluxeExperience": "Deluxe Experience",
+      "bridalPackage": "Bridal Package",
+      "spaRetreat": "Spa Retreat",
+      "mensExecutive": "Men's Executive"
+    },
+    "packageServices": {
+      "haircut": "Haircut",
+      "beardTrim": "Beard Trim",
+      "facial": "Facial",
+      "hairWash": "Hair Wash",
+      "hairSpa": "Hair Spa",
+      "massage": "Massage",
+      "makeup": "Makeup",
+      "hairStyling": "Hair Styling",
+      "manicure": "Manicure",
+      "pedicure": "Pedicure",
+      "fullBodyMassage": "Full Body Massage",
+      "steamBath": "Steam Bath",
+      "headMassage": "Head Massage"
+    },
+    "stylists": {
+      "stylist1": {
+        "name": "John Smith",
+        "role": "Senior Stylist"
+      },
+      "stylist2": {
+        "name": "Sarah Johnson",
+        "role": "Hair Colorist"
+      },
+      "stylist3": {
+        "name": "Mike Wilson",
+        "role": "Barber"
+      },
+      "stylist4": {
+        "name": "Emily Davis",
+        "role": "Spa Specialist"
+      }
+    },
+    "specialties": {
+      "haircut": "Haircut",
+      "styling": "Styling",
+      "coloring": "Coloring",
+      "highlights": "Highlights",
+      "beard": "Beard",
+      "shaving": "Shaving",
+      "facialSpecialty": "Facial",
+      "massageSpecialty": "Massage"
+    },
+    "reviews": {
+      "review1": {
+        "name": "Michael Anderson",
+        "location": "United States",
+        "comment": "Exceptional service! The stylists are highly skilled and the atmosphere is incredibly welcoming. I've been coming here for months and always leave satisfied."
+      },
+      "review2": {
+        "name": "Sarah Martinez",
+        "location": "Canada",
+        "comment": "Best salon experience I've ever had! The attention to detail and professionalism is outstanding. Highly recommend their premium packages."
+      },
+      "review3": {
+        "name": "David Chen",
+        "location": "United Kingdom",
+        "comment": "Amazing quality and service! The staff is friendly, skilled, and truly cares about their clients. Worth every penny!"
+      }
+    }
+  }
+}

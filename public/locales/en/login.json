@@ -1,0 +1,43 @@
+{
+  "login": {
+    "slider": {
+      "slide1Title": "Welcome Back",
+      "slide1Subtitle": "Continue your journey with us",
+      "slide2Title": "Premium Services",
+      "slide2Subtitle": "Access exclusive features and benefits",
+      "slide3Title": "Seamless Experience",
+      "slide3Subtitle": "Manage all your bookings in one place"
+    },
+    "topBar": {
+      "signUp": "Sign Up"
+    },
+    "form": {
+      "title": "Welcome Back!",
+      "subtitle": "Sign in to continue your journey",
+      "mobile": "Mobile Number",
+      "mobilePlaceholder": "Enter Mobile Number",
+      "pleaseWait": "Please wait...",
+      "login": "Login"
+    },
+    "otp": {
+      "title": "OTP Verification",
+      "subtitle": "We've sent a code to",
+      "enterCode": "Enter Verification Code",
+      "verifying": "Verifying...",
+      "verifyOtp": "Verify OTP",
+      "back": "Back",
+      "resendIn": "Resend in",
+      "sending": "Sending...",
+      "resendOtp": "Resend OTP"
+    },
+    "footer": {
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign Up"
+    },
+    "errors": {
+      "mobileRequired": "Mobile number is required",
+      "onlyNumbers": "Only numbers are allowed",
+      "validNumber": "Enter a valid 10-digit number"
+    }
+  }
+}

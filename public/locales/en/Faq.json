@@ -1,0 +1,139 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "FAQ",
+      "subtitle": "Find answers to the most common questions"
+    },
+    "badge": "Help Center",
+    "heroSubtitle": "Find answers to common questions about our services, booking, policies, and more. Can't find what you're looking for? We're here to help!",
+    "searchPlaceholder": "Search for answers...",
+    "searchResults": "{{count}} result for \"{{query}}\"",
+    "searchResults_plural": "{{count}} results for \"{{query}}\"",
+    "noResults": {
+      "title": "No results found",
+      "subtitle": "Try searching with different keywords or browse categories above"
+    },
+    "categories": {
+      "general": "General",
+      "services": "Services",
+      "booking": "Booking",
+      "pricing": "Pricing & Payment",
+      "policies": "Policies"
+    },
+    "faqData": {
+      "general": [
+        {
+          "question": "What makes your barbershop different from others?",
+          "answer": "We combine traditional barbering techniques with modern styling trends. Our team of experienced professionals is dedicated to providing personalized consultations, premium products, and a luxurious atmosphere that makes every visit an experience to remember."
+        },
+        {
+          "question": "Do I need to create an account to book?",
+          "answer": "While you can book as a guest, creating an account allows you to save your preferences, view booking history, earn loyalty points, and receive exclusive offers. It only takes a minute to sign up!"
+        },
+        {
+          "question": "What safety and hygiene measures do you follow?",
+          "answer": "We maintain the highest hygiene standards with sterilized equipment, disposable capes and neck strips, sanitized stations between each client, and regular deep cleaning of our facility. Your safety is our top priority."
+        },
+        {
+          "question": "Do you offer services for all hair types?",
+          "answer": "Absolutely! Our skilled barbers are trained to work with all hair types and textures. During your consultation, we'll discuss the best techniques and products specifically suited for your hair."
+        }
+      ],
+      "services": [
+        {
+          "question": "What services do you offer?",
+          "answer": "We offer a comprehensive range of services including precision haircuts, beard trimming and shaping, hot towel shaves, hair coloring, scalp treatments, face massages, and premium grooming packages. Check our Services page for the full menu."
+        },
+        {
+          "question": "How long does a typical haircut take?",
+          "answer": "A standard haircut takes approximately 30-45 minutes. More complex styles, beard work, or combination services may take longer. We never rush — quality takes time, and we want you to leave looking your absolute best."
+        },
+        {
+          "question": "Do you offer hair coloring for men?",
+          "answer": "Yes! We offer a range of coloring services including full color, highlights, gray blending, and beard coloring. Our colorists will help you choose the perfect shade that complements your skin tone and style."
+        },
+        {
+          "question": "What products do you use and recommend?",
+          "answer": "We use only premium, professional-grade products from trusted brands. After your service, your barber can recommend the best products for your hair type and style, all available for purchase at our shop."
+        },
+        {
+          "question": "Do you offer grooming packages?",
+          "answer": "Yes! Our signature packages combine multiple services at a discounted rate. Popular options include \"The Executive\" (haircut + hot towel shave + face massage) and \"The Complete Groom\" (haircut + beard trim + scalp treatment + styling)."
+        }
+      ],
+      "booking": [
+        {
+          "question": "How can I book an appointment?",
+          "answer": "You can book through our website, mobile app, or by calling us directly at +1 (234) 567-890. We recommend booking online for the easiest experience and to see real-time availability."
+        },
+        {
+          "question": "Can I request a specific barber?",
+          "answer": "Of course! When booking online, you can select your preferred barber. If they're unavailable, you can either choose another time slot or opt for any available barber who matches your service needs."
+        },
+        {
+          "question": "Do you accept walk-ins?",
+          "answer": "Yes, walk-ins are welcome based on availability! However, we recommend booking in advance, especially during peak hours (evenings and weekends) to guarantee your preferred time slot."
+        },
+        {
+          "question": "How far in advance can I book?",
+          "answer": "You can book appointments up to 30 days in advance. For special events like weddings, we can accommodate bookings further ahead — just contact us directly to arrange."
+        },
+        {
+          "question": "Can I book for a group?",
+          "answer": "Absolutely! We love group bookings for bachelor parties, corporate events, or just friends wanting to get fresh together. Contact us for group rates and to coordinate multiple appointments."
+        }
+      ],
+      "pricing": [
+        {
+          "question": "What are your payment methods?",
+          "answer": "We accept cash, all major credit/debit cards, and mobile payments including Apple Pay, Google Pay, and Samsung Pay. Payment is collected after your service is complete."
+        },
+        {
+          "question": "Do you offer any discounts?",
+          "answer": "We offer a loyalty program where you earn points with every visit. We also have student discounts (with valid ID), senior discounts, and periodic promotions. First-time customers get 15% off their initial visit!"
+        },
+        {
+          "question": "Are tips included in the price?",
+          "answer": "Tips are not included and are always appreciated! You can tip in cash or add it to your card payment. Industry standard is typically 15-20% for great service."
+        },
+        {
+          "question": "Do you offer gift cards?",
+          "answer": "Yes! Gift cards are available in any amount and can be purchased in-store or online. They make perfect gifts for birthdays, holidays, or just to treat someone special."
+        },
+        {
+          "question": "Do you offer membership plans?",
+          "answer": "Our VIP Membership includes unlimited haircuts, priority booking, exclusive discounts on products and additional services, plus complimentary hot towel treatments. Ask about our monthly membership options!"
+        }
+      ],
+      "policies": [
+        {
+          "question": "What is your cancellation policy?",
+          "answer": "Please cancel or reschedule at least 24 hours in advance. Late cancellations or no-shows may be subject to a fee equal to 50% of the scheduled service. We understand emergencies happen — just communicate with us!"
+        },
+        {
+          "question": "What if I'm running late?",
+          "answer": "Please let us know as soon as possible. We'll do our best to accommodate you, but arriving more than 15 minutes late may require rescheduling to avoid impacting other clients' appointments."
+        },
+        {
+          "question": "What if I'm not satisfied with my haircut?",
+          "answer": "Your satisfaction is guaranteed! If you're not completely happy, return within 7 days and we'll make it right at no additional charge. Just bring your receipt or booking confirmation."
+        },
+        {
+          "question": "Do you offer home services?",
+          "answer": "Yes! We offer premium home services for select treatments at an additional fee. This is perfect for special events, accessibility needs, or those who prefer the convenience of at-home grooming. Contact us for availability and pricing."
+        },
+        {
+          "question": "Is there an age requirement for services?",
+          "answer": "We welcome clients of all ages! Children under 12 should be accompanied by a parent or guardian. We offer kid-friendly cuts and have experience making young ones comfortable in the chair."
+        }
+      ]
+    },
+    "cta": {
+      "badge": "We're Here to Help",
+      "title": "Still Have Questions?",
+      "subtitle": "Can't find the answer you're looking for? Our friendly team is just a message away.",
+      "contactUs": "Contact Us",
+      "callUs": "Call Us"
+    }
+  }
+}

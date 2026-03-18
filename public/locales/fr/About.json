@@ -1,0 +1,137 @@
+{
+  "About": {
+    "banner": {
+      "title": "À propos",
+      "subtitle": "Découvrez notre histoire et notre passion"
+    },
+    "heroStory": {
+      "badge": "Notre histoire",
+      "heading": "Créer la confiance,",
+      "headingHighlight": "Une coupe à la fois",
+      "paragraph1": "Fondée en 2009, LuxeCuts a commencé comme un petit salon de quartier avec une mission simple : fournir des services de toilettage exceptionnels qui rendent chaque client confiant et rafraîchi.",
+      "paragraph2": "Au fil des années, nous sommes passés d'un fauteuil unique à un studio complet, mais notre engagement envers un savoir-faire de qualité et un service personnalisé reste inchangé. Chaque coupe raconte une histoire, et nous sommes honorés de faire partie de la vôtre.",
+      "quickStats": {
+        "years": "Années",
+        "clients": "Clients",
+        "experts": "Experts"
+      },
+      "button": "En savoir plus sur nous"
+    },
+    "stats": {
+      "yearsExperience": "Années d'expérience",
+      "happyClients": "Clients satisfaits",
+      "expertBarbers": "Barbiers experts",
+      "awardsWon": "Prix remportés"
+    },
+    "values": {
+      "badge": "Nos valeurs",
+      "heading": "Ce que nous défendons",
+      "subtitle": "Ces valeurs fondamentales guident tout ce que nous faisons et définissent qui nous sommes en tant qu'équipe.",
+      "items": [
+        {
+          "title": "Précision",
+          "description": "Chaque coupe est exécutée avec une attention méticuleuse aux détails, garantissant des résultats parfaits à chaque fois."
+        },
+        {
+          "title": "Passion",
+          "description": "Nous aimons ce que nous faisons. Notre passion pour la coiffure nous pousse à nous améliorer et innover constamment."
+        },
+        {
+          "title": "Communauté",
+          "description": "Plus qu'un salon de coiffure, nous sommes un lieu de rassemblement où les connexions se font et les histoires se partagent."
+        },
+        {
+          "title": "Excellence",
+          "description": "Nous ne nous contentons jamais du suffisant. L'excellence est notre norme dans chaque service que nous fournissons."
+        }
+      ]
+    },
+    "timeline": {
+      "badge": "Notre parcours",
+      "heading": "Le chemin parcouru",
+      "items": [
+        {
+          "year": "2009",
+          "title": "Les débuts",
+          "description": "Commencé comme un petit salon avec un seul fauteuil et un grand rêve."
+        },
+        {
+          "year": "2012",
+          "title": "Première expansion",
+          "description": "Déménagement dans un local plus grand et embauche des premiers membres de l'équipe."
+        },
+        {
+          "year": "2016",
+          "title": "Reconnaissance par les prix",
+          "description": "Remporté le prix \"Meilleur salon de coiffure\" pour la première fois."
+        },
+        {
+          "year": "2020",
+          "title": "Évolution numérique",
+          "description": "Lancement de la réservation en ligne et expansion de notre présence numérique."
+        },
+        {
+          "year": "2024",
+          "title": "Expérience premium",
+          "description": "Ouverture de notre studio phare avec des commodités de luxe."
+        }
+      ]
+    },
+    "team": {
+      "badge": "Notre équipe",
+      "heading": "Rencontrez les experts",
+      "subtitle": "Notre équipe talentueuse de barbiers apporte des années d'expérience et de passion à chaque coupe.",
+      "members": [
+        {
+          "name": "Marcus Johnson",
+          "role": "Fondateur et maître barbier",
+          "experience": "15 ans",
+          "specialty": "Coupes classiques et dégradés"
+        },
+        {
+          "name": "David Chen",
+          "role": "Styliste senior",
+          "experience": "10 ans",
+          "specialty": "Styles modernes et designs"
+        },
+        {
+          "name": "James Wilson",
+          "role": "Spécialiste de la barbe",
+          "experience": "8 ans",
+          "specialty": "Entretien de barbe et rasages"
+        },
+        {
+          "name": "Michael Brown",
+          "role": "Expert en coloration",
+          "experience": "12 ans",
+          "specialty": "Coloration et traitements capillaires"
+        }
+      ]
+    },
+    "testimonials": {
+      "badge": "Témoignages",
+      "heading": "Ce que disent nos clients",
+      "verifiedClient": "Client vérifié",
+      "items": [
+        {
+          "name": "Robert Smith",
+          "text": "Meilleure expérience de salon de coiffure que j'aie jamais eue. L'attention aux détails est incroyable."
+        },
+        {
+          "name": "William Davis",
+          "text": "Ces gars connaissent vraiment leur métier. Je n'irai nulle part ailleurs pour ma coupe."
+        },
+        {
+          "name": "Thomas Anderson",
+          "text": "L'atmosphère est incroyable et les barbiers sont de vrais professionnels."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Prêt pour un nouveau look ?",
+      "subtitle": "Prenez rendez-vous aujourd'hui et découvrez la différence LuxeCuts. Votre style parfait vous attend.",
+      "bookButton": "Prendre rendez-vous",
+      "locationButton": "Trouver notre emplacement"
+    }
+  }
+}

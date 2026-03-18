@@ -1,0 +1,110 @@
+{
+  "Profile": {
+    "editProfile": "تعديل الملف الشخصي",
+    "accountOverview": "نظرة عامة على الحساب",
+    "accountOverviewDesc": "تفاصيلك الشخصية وملخص نشاطك",
+    "memberSince": "عضو منذ",
+    "membership": "العضوية",
+    "totalVisits": "إجمالي الزيارات",
+    "rewardPoints": "نقاط المكافأة",
+    "preferredStylist": "المصفف المفضل",
+    "points": "نقاط",
+    "menuItems": {
+      "bookings": "حجوزاتي",
+      "favorites": "المفضلة",
+      "history": "السجل",
+      "rewards": "المكافآت",
+      "notifications": "الإشعارات",
+      "settings": "الإعدادات"
+    },
+    "bookings": {
+      "title": "حجوزاتي",
+      "subtitle": "مواعيدك القادمة"
+    },
+    "favorites": {
+      "title": "المفضلة",
+      "subtitle": "خدماتك المحفوظة"
+    },
+    "history": {
+      "title": "السجل",
+      "subtitle": "مواعيدك السابقة"
+    },
+    "rewards": {
+      "title": "المكافآت",
+      "subtitle": "استبدل نقاطك بمكافآت"
+    },
+    "notifications": {
+      "title": "الإشعارات",
+      "subtitle": "ابق على اطلاع بأحدث أنشطتك",
+      "markAllRead": "وضع علامة مقروء على الكل",
+      "hoursAgo": "منذ ساعات",
+      "dayAgo": "منذ يوم",
+      "daysAgo": "منذ أيام",
+      "types": {
+        "bookingConfirmed": "تم تأكيد الحجز",
+        "bookingConfirmedDesc": "تم تأكيد موعدك لحلاقة الشعر واللحية ليوم 28 يناير الساعة 10:00 صباحاً",
+        "specialOffer": "عرض خاص!",
+        "specialOfferDesc": "احصل على خصم 20٪ على جميع خدمات الشعر في نهاية هذا الأسبوع. استخدم الرمز: WEEKEND20",
+        "rateVisit": "قيّم زيارتك",
+        "rateVisitDesc": "كيف كانت تجربتك في استوديو لوكس كتس؟ اترك تقييماً!",
+        "reminder": "تذكير",
+        "reminderDesc": "موعدك غداً الساعة 2:30 مساءً. لا تنسى!",
+        "newService": "خدمة جديدة متاحة",
+        "newServiceDesc": "تحقق من علاج سبا الشعر الجديد مع المنتجات المتميزة!",
+        "pointsEarned": "تم كسب نقاط!",
+        "pointsEarnedDesc": "لقد كسبت 50 نقطة مكافأة من زيارتك الأخيرة. الإجمالي: 1420 نقطة"
+      }
+    },
+    "settings": {
+      "title": "الإعدادات",
+      "subtitle": "إدارة إعدادات حسابك",
+      "language": "اللغة",
+      "languageValue": "العربية",
+      "currency": "العملة",
+      "currencyValue": "USD ($)",
+      "version": "الإصدار",
+      "privacyPolicy": "سياسة الخصوصية",
+      "privacyPolicyDesc": "اقرأ شروط الخصوصية الخاصة بنا",
+      "termsOfService": "شروط الخدمة",
+      "termsOfServiceDesc": "عرض الشروط والأحكام"
+    },
+    "editProfileModal": {
+      "title": "تعديل الملف الشخصي",
+      "subtitle": "تحديث معلوماتك الشخصية",
+      "fullName": "الاسم الكامل",
+      "emailAddress": "عنوان البريد الإلكتروني",
+      "phoneNumber": "رقم الهاتف",
+      "uploadHint": "انقر على أيقونة الكاميرا لتحميل الصورة",
+      "cancel": "إلغاء",
+      "saveChanges": "حفظ التغييرات",
+      "imageTypeError": "يرجى تحديد ملف صورة",
+      "imageSizeError": "يجب أن يكون حجم الصورة أقل من 5 ميغابايت"
+    },
+    "bookingsData": {
+      "service1": "حلاقة الشعر واللحية",
+      "service2": "صبغة الشعر",
+      "service3": "الباقة المميزة",
+      "service4": "تصفيف اللحية",
+      "stylist1": "جون سميث",
+      "stylist2": "سارة جونسون",
+      "stylist3": "مايك ويلسون"
+    },
+    "favoritesData": {
+      "name1": "قصة شعر مميزة",
+      "name2": "تهذيب اللحية",
+      "name3": "سبا الشعر",
+      "name4": "صبغة الشعر"
+    },
+    "historyData": {
+      "service1": "قصة شعر كلاسيكية",
+      "service2": "تهذيب اللحية",
+      "service3": "الباقة المميزة",
+      "service4": "سبا الشعر"
+    },
+    "rewardsData": {
+      "title1": "تهذيب لحية مجاني",
+      "title2": "خصم 20% على قصة الشعر",
+      "title3": "سبا شعر مجاني"
+    }
+  }
+}

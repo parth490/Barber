@@ -1,0 +1,110 @@
+{
+  "Profile": {
+    "editProfile": "प्रोफ़ाइल संपादित करें",
+    "accountOverview": "खाता अवलोकन",
+    "accountOverviewDesc": "आपकी व्यक्तिगत जानकारी और गतिविधि सारांश",
+    "memberSince": "सदस्य हैं",
+    "membership": "सदस्यता",
+    "totalVisits": "कुल विज़िट",
+    "rewardPoints": "पुरस्कार अंक",
+    "preferredStylist": "पसंदीदा स्टाइलिस्ट",
+    "points": "अंक",
+    "menuItems": {
+      "bookings": "मेरी बुकिंग",
+      "favorites": "पसंदीदा",
+      "history": "इतिहास",
+      "rewards": "पुरस्कार",
+      "notifications": "सूचनाएं",
+      "settings": "सेटिंग्स"
+    },
+    "bookings": {
+      "title": "मेरी बुकिंग",
+      "subtitle": "आपकी आगामी अपॉइंटमेंट"
+    },
+    "favorites": {
+      "title": "पसंदीदा",
+      "subtitle": "आपकी सहेजी गई सेवाएं"
+    },
+    "history": {
+      "title": "इतिहास",
+      "subtitle": "आपकी पिछली अपॉइंटमेंट"
+    },
+    "rewards": {
+      "title": "पुरस्कार",
+      "subtitle": "पुरस्कारों के लिए अपने अंक रिडीम करें"
+    },
+    "notifications": {
+      "title": "सूचनाएं",
+      "subtitle": "अपनी नवीनतम गतिविधियों से अपडेट रहें",
+      "markAllRead": "सभी को पढ़ा हुआ चिह्नित करें",
+      "hoursAgo": "घंटे पहले",
+      "dayAgo": "दिन पहले",
+      "daysAgo": "दिन पहले",
+      "types": {
+        "bookingConfirmed": "बुकिंग की पुष्टि हो गई",
+        "bookingConfirmedDesc": "28 जनवरी को सुबह 10:00 बजे आपकी हेयरकट और दाढ़ी की अपॉइंटमेंट की पुष्टि हो गई है",
+        "specialOffer": "विशेष ऑफर!",
+        "specialOfferDesc": "इस सप्ताहांत सभी बाल सेवाओं पर 20% छूट पाएं। कोड उपयोग करें: WEEKEND20",
+        "rateVisit": "अपनी यात्रा को रेट करें",
+        "rateVisitDesc": "लक्सकट्स स्टूडियो में आपका अनुभव कैसा रहा? एक समीक्षा छोड़ें!",
+        "reminder": "अनुस्मारक",
+        "reminderDesc": "आपकी अपॉइंटमेंट कल दोपहर 2:30 बजे है। मत भूलना!",
+        "newService": "नई सेवा उपलब्ध है",
+        "newServiceDesc": "प्रीमियम उत्पादों के साथ हमारे नए हेयर स्पा ट्रीटमेंट को देखें!",
+        "pointsEarned": "अंक अर्जित किए!",
+        "pointsEarnedDesc": "आपने अपनी पिछली यात्रा से 50 पुरस्कार अंक अर्जित किए। कुल: 1420 अंक"
+      }
+    },
+    "settings": {
+      "title": "सेटिंग्स",
+      "subtitle": "अपने खाता सेटिंग्स प्रबंधित करें",
+      "language": "भाषा",
+      "languageValue": "हिंदी",
+      "currency": "मुद्रा",
+      "currencyValue": "USD ($)",
+      "version": "संस्करण",
+      "privacyPolicy": "गोपनीयता नीति",
+      "privacyPolicyDesc": "हमारी गोपनीयता शर्तें पढ़ें",
+      "termsOfService": "सेवा की शर्तें",
+      "termsOfServiceDesc": "नियम और शर्तें देखें"
+    },
+    "editProfileModal": {
+      "title": "प्रोफ़ाइल संपादित करें",
+      "subtitle": "अपनी व्यक्तिगत जानकारी अपडेट करें",
+      "fullName": "पूरा नाम",
+      "emailAddress": "ईमेल पता",
+      "phoneNumber": "फोन नंबर",
+      "uploadHint": "फोटो अपलोड करने के लिए कैमरा आइकन पर क्लिक करें",
+      "cancel": "रद्द करें",
+      "saveChanges": "परिवर्तन सहेजें",
+      "imageTypeError": "कृपया एक छवि फ़ाइल का चयन करें",
+      "imageSizeError": "छवि का आकार 5MB से कम होना चाहिए"
+    },
+    "bookingsData": {
+      "service1": "बाल कटवाना और दाढ़ी",
+      "service2": "बालों का रंग",
+      "service3": "प्रीमियम पैकेज",
+      "service4": "दाढ़ी की स्टाइलिंग",
+      "stylist1": "जॉन स्मिथ",
+      "stylist2": "सारा जॉनसन",
+      "stylist3": "माइक विल्सन"
+    },
+    "favoritesData": {
+      "name1": "प्रीमियम बाल कटवाना",
+      "name2": "दाढ़ी की ट्रिमिंग",
+      "name3": "हेयर स्पा",
+      "name4": "बालों का रंग"
+    },
+    "historyData": {
+      "service1": "क्लासिक बाल कटवाना",
+      "service2": "दाढ़ी की ट्रिमिंग",
+      "service3": "प्रीमियम पैकेज",
+      "service4": "हेयर स्पा"
+    },
+    "rewardsData": {
+      "title1": "मुफ्त दाढ़ी की ट्रिमिंग",
+      "title2": "बाल कटवाने पर 20% छूट",
+      "title3": "मुफ्त हेयर स्पा"
+    }
+  }
+}

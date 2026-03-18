@@ -1,0 +1,174 @@
+{
+  "SalonDetails": {
+    "tabs": {
+      "about": "کے بارے میں",
+      "service": "خدمات",
+      "package": "پیکیجز",
+      "stylist": "اسٹائلسٹ",
+      "gallery": "گیلری",
+      "review": "جائزہ"
+    },
+    "stats": {
+      "rating": "درجہ بندی",
+      "reviews": "جائزے",
+      "bookings": "بکنگز",
+      "experience": "تجربہ"
+    },
+    "quickActions": {
+      "callNow": "ابھی کال کریں",
+      "message": "پیغام",
+      "getDirections": "سمت حاصل کریں",
+      "share": "شیئر"
+    },
+    "days": {
+      "monday": "پیر",
+      "tuesday": "منگل",
+      "wednesday": "بدھ",
+      "thursday": "جمعرات",
+      "friday": "جمعہ",
+      "saturday": "ہفتہ",
+      "sunday": "اتوار",
+      "closed": "بند"
+    },
+    "sections": {
+      "aboutUs": "ہمارے بارے میں",
+      "awardsRecognition": "ایوارڈز اور پہچان",
+      "customerReviews": "صارفین کے جائزے",
+      "workingHours": "کام کے اوقات",
+      "contactInfo": "رابطہ کی معلومات",
+      "ourServices": "ہماری خدمات",
+      "specialPackages": "خصوصی پیکیجز",
+      "meetOurStylists": "ہمارے اسٹائلسٹ سے ملیں",
+      "photoGallery": "تصویری گیلری"
+    },
+    "ui": {
+      "viewAll": "سب دیکھیں",
+      "servicesAvailable": "خدمات دستیاب ہیں",
+      "packages": "پیکیجز",
+      "upTo25Off": "25% تک رعایت",
+      "cantFind": "جو آپ تلاش کر رہے ہیں وہ نہیں مل رہا؟",
+      "createCustomDesc": "اپنی ضرورت کی خدمات کے ساتھ اپنا حسب ضرورت پیکیج بنائیں",
+      "createCustomPackage": "حسب ضرورت پیکیج بنائیں",
+      "expertProfessionals": "ماہر پیشہ ور آپ کی خدمت میں",
+      "photos": "تصاویر",
+      "viewImage": "تصویر دیکھیں",
+      "add": "شامل کریں",
+      "mostPopular": "سب سے مقبول",
+      "topRated": "اعلیٰ درجہ بند",
+      "servicesIncluded": "شامل خدمات",
+      "save": "بچائیں",
+      "from": "سے",
+      "bookNow": "ابھی بک کریں",
+      "startingFrom": "سے شروع",
+      "bookingsCount": "بکنگز",
+      "viewProfile": "پروفائل دیکھیں",
+      "experienceSuffix": "تجربہ",
+      "reviewsCount": "جائزے",
+      "popularTag": "⭐ مقبول",
+      "awards": "ایوارڈز",
+      "professionalGrooming": "آپ کے لیے تیار کی گئی پیشہ ورانہ گرومنگ خدمات",
+      "saveMore": "ہمارے منتخب پیکیجز کے ساتھ مزید بچت کریں",
+      "takeLook": "ہمارے کام اور ماحول پر نظر ڈالیں",
+      "off": "رعایت"
+    },
+    "highlights": {
+      "verifiedBusiness": "تصدیق شدہ کاروبار",
+      "satisfaction": "98% اطمینان",
+      "awardWinning": "ایوارڈ یافتہ",
+      "premiumServices": "پریمیم خدمات"
+    },
+    "salon": {
+      "name": "لکس کٹس اسٹوڈیو",
+      "tagline": "جہاں اسٹائل کمال سے ملتا ہے",
+      "description": "لکس کٹس اسٹوڈیو ماہر دیکھ بھال اور عیش و آرام کے جدید احساس کے ساتھ سٹائلش ہیئرکٹ، گرومنگ اور خوبصورتی کی خدمات فراہم کرتا ہے۔ ہماری تجربہ کار پیشہ وروں کی ٹیم آپ کو بہترین نظر اور احساس دلانے کے لیے وقف ہے۔"
+    },
+    "awards": {
+      "award1": {
+        "title": "ایلیٹ ایکسیلنس سیلون ایوارڈ",
+        "organization": "اربن اسٹائل ایوارڈز کمیٹی",
+        "description": "لکس کٹس اسٹوڈیو کو بہترین سروس کوالٹی، پریمیم اسٹائلنگ، اور مسلسل اعلیٰ درجے کی کسٹمر اطمینان فراہم کرنے کے لیے تسلیم کرتا ہے۔"
+      },
+      "award2": {
+        "title": "بہترین جدید اسٹائلنگ اسٹوڈیو ایوارڈ",
+        "organization": "اربن اسٹائل ایوارڈز کمیٹی",
+        "description": "لکس کٹس اسٹوڈیو کو بہترین سروس کوالٹی، پریمیم اسٹائلنگ، اور مسلسل اعلیٰ درجے کی کسٹمر اطمینان فراہم کرنے کے لیے تسلیم کرتا ہے۔"
+      }
+    },
+    "services": {
+      "haircut": "ہیئرکٹ",
+      "nailArt": "نیل آرٹ",
+      "hairColor": "ہیئر کلر",
+      "facial": "فیشل",
+      "hairSpa": "ہیئر سپا",
+      "massage": "مساج"
+    },
+    "packages": {
+      "basicGrooming": "بنیادی گرومنگ",
+      "premiumPackage": "پریمیم پیکیج",
+      "deluxeExperience": "ڈیلکس تجربہ",
+      "bridalPackage": "دلہن پیکیج",
+      "spaRetreat": "سپا ریٹریٹ",
+      "mensExecutive": "مینز ایگزیکٹو"
+    },
+    "packageServices": {
+      "haircut": "ہیئرکٹ",
+      "beardTrim": "داڑھی ٹرم",
+      "facial": "فیشل",
+      "hairWash": "ہیئر واش",
+      "hairSpa": "ہیئر سپا",
+      "massage": "مساج",
+      "makeup": "میک اپ",
+      "hairStyling": "ہیئر اسٹائلنگ",
+      "manicure": "مینیکیور",
+      "pedicure": "پیڈیکیور",
+      "fullBodyMassage": "فل باڈی مساج",
+      "steamBath": "بھاپ غسل",
+      "headMassage": "سر کی مالش"
+    },
+    "stylists": {
+      "stylist1": {
+        "name": "جان سمتھ",
+        "role": "سینئر اسٹائلسٹ"
+      },
+      "stylist2": {
+        "name": "سارہ جانسن",
+        "role": "ہیئر کلرسٹ"
+      },
+      "stylist3": {
+        "name": "مائیک ولسن",
+        "role": "باربر"
+      },
+      "stylist4": {
+        "name": "ایملی ڈیوس",
+        "role": "سپا ماہر"
+      }
+    },
+    "specialties": {
+      "haircut": "ہیئرکٹ",
+      "styling": "اسٹائلنگ",
+      "coloring": "کلرنگ",
+      "highlights": "ہائی لائٹس",
+      "beard": "داڑھی",
+      "shaving": "شیونگ",
+      "facialSpecialty": "فیشل",
+      "massageSpecialty": "مساج"
+    },
+    "reviews": {
+      "review1": {
+        "name": "مائیکل اینڈرسن",
+        "location": "ریاستہائے متحدہ امریکہ",
+        "comment": "غیر معمولی خدمت! اسٹائلسٹ انتہائی ہنر مند ہیں اور ماحول ناقابل یقین حد تک خوش آئند ہے۔ میں مہینوں سے یہاں آ رہا ہوں اور ہمیشہ مطمئن ہو کر جاتا ہوں۔"
+      },
+      "review2": {
+        "name": "سارہ مارٹینز",
+        "location": "کینیڈا",
+        "comment": "میرا اب تک کا بہترین سیلون تجربہ! تفصیل پر توجہ اور پیشہ ورانہ مہارت شاندار ہے۔ ان کے پریمیم پیکیجز کی بھرپور سفارش کرتا ہوں۔"
+      },
+      "review3": {
+        "name": "ڈیوڈ چن",
+        "location": "برطانیہ",
+        "comment": "حیرت انگیز معیار اور خدمت! عملہ دوستانہ، ہنر مند ہے اور واقعی اپنے کلائنٹس کا خیال رکھتا ہے۔ ہر پیسے کی قیمت!"
+      }
+    }
+  }
+}

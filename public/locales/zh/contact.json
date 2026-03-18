@@ -1,0 +1,75 @@
+{
+  "contact": {
+    "pageTitle": "联系我们",
+    "pageSubtitle": "与我们取得联系",
+    "badge": "联系我们",
+    "heroSubtitle": "对我们的服务有疑问？想要预约？我们很乐意听到您的声音。",
+    "contactInfo": {
+      "callUs": "致电我们",
+      "callValue": "+1 (555) 123-4567",
+      "callSubtext": "周一至周六 上午9点-晚上8点",
+      "emailUs": "发送邮件",
+      "emailValue": "hello@luxecuts.com",
+      "emailSubtext": "我们会在24小时内回复",
+      "visitUs": "访问我们",
+      "visitValue": "柯林斯街123号",
+      "visitSubtext": "纽约，NY 10001",
+      "workingHours": "营业时间",
+      "hoursValue": "周一 - 周六：上午9点 - 晚上8点",
+      "hoursSubtext": "周日：上午10点 - 下午6点"
+    },
+    "subjects": {
+      "booking": "预约",
+      "inquiry": "一般咨询",
+      "feedback": "反馈",
+      "partnership": "合作",
+      "careers": "职业"
+    },
+    "selectSubject": "选择主题",
+    "select": "选择",
+    "form": {
+      "title": "给我们发送消息",
+      "subtitle": "填写下面的表单，我们会尽快回复您。",
+      "yourName": "您的姓名",
+      "emailAddress": "电子邮件地址",
+      "phoneNumber": "电话号码",
+      "subject": "主题",
+      "yourMessage": "您的留言",
+      "sendButton": "发送消息",
+      "sending": "发送中..."
+    },
+    "success": {
+      "title": "消息已发送！",
+      "message": "感谢您的联系。我们将在24小时内回复您。"
+    },
+    "map": {
+      "locationMap": "位置地图",
+      "studioName": "豪华剪发工作室",
+      "address": "柯林斯街123号，纽约",
+      "openMaps": "打开地图"
+    },
+    "social": {
+      "followUs": "关注我们",
+      "instagram": "照片墙",
+      "facebook": "脸书",
+      "twitter": "推特",
+      "whatsapp": "照片",
+      "followers": "粉丝",
+      "chat": "聊天"
+    },
+    "quickContact": {
+      "title": "需要即时帮助？",
+      "subtitle": "直接致电我们获取快速帮助"
+    },
+    "faqs": {
+      "q1": "如何预约？",
+      "a1": "您可以通过我们的网站、手机应用或直接致电预约。我们也欢迎根据空余情况直接到店。",
+      "q2": "你们接受哪些付款方式？",
+      "a2": "我们接受现金、信用卡/借记卡以及包括Apple Pay和Google Pay在内的移动支付。",
+      "q3": "你们提供上门服务吗？",
+      "a3": "是的！我们为精选项目提供高端上门服务。请联系我们了解更多关于可用性和价格的信息。",
+      "q4": "你们的取消政策是什么？",
+      "a4": "请至少提前24小时取消。迟到取消可能需要收取费用。"
+    }
+  }
+}

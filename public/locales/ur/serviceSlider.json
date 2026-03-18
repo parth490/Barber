@@ -1,0 +1,16 @@
+{
+  "services": {
+    "title": "خدمات",
+    "seeAll": "سب دیکھیں",
+    "items": {
+      "haircut": "بال کاٹنا",
+      "shaving": "شیو کرنا",
+      "skincare": "جلد کی دیکھ بھال",
+      "manicure": "مینیکیور",
+      "massage": "مساج",
+      "hairColor": "بالوں کا رنگ",
+      "facial": "فیشل",
+      "pedicure": "پیڈیکیور"
+    }
+  }
+}

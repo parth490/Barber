@@ -1,0 +1,16 @@
+{
+  "services": {
+    "title": "Услуги",
+    "seeAll": "Посмотреть Все",
+    "items": {
+      "haircut": "Стрижка",
+      "shaving": "Бритье",
+      "skincare": "Уход За Кожей",
+      "manicure": "Маникюр",
+      "massage": "Массаж",
+      "hairColor": "Окрашивание Волос",
+      "facial": "Уход За Лицом",
+      "pedicure": "Педикюр"
+    }
+  }
+}

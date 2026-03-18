@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "首页",
+    "explore": "探索",
+    "services": "服务",
+    "booking": "预订",
+    "contactUs": "联系我们",
+    "aboutUs": "关于我们",
+    "faqs": "常见问题",
+    "privacyPolicy": "隐私政策",
+    "pages": "页面",
+    "topRated": "热门推荐",
+    "profile": "个人资料",
+    "notification": "通知",
+    "logout": "退出登录",
+    "login": "登录",
+    "searchPlaceholder": "搜索服务、沙龙..."
+  },
+  "notifications": {
+    "title": "通知",
+    "new": "新",
+    "noNotifications": "暂无通知",
+    "viewAll": "查看所有通知",
+    "viewMore": "查看更多 ({{count}})",
+    "items": {
+      "purchasePlan": "恭喜！您已成功购买标准套餐。",
+      "newMovie": "新电影：Beyond Borders",
+      "subscriptionExpire": "您的订阅将在3天后过期",
+      "newSeries": "新剧集：Stranger Things S5",
+      "weekendSpecial": "周末特惠：高级套餐5折优惠",
+      "watchlistUpdated": "您的观看列表已更新"
+    },
+    "times": {
+      "minsAgo": "{{count}}分钟前",
+      "hourAgo": "{{count}}小时前",
+      "hoursAgo": "{{count}}小时前",
+      "dayAgo": "{{count}}天前",
+      "daysAgo": "{{count}}天前"
+    }
+  },
+  "footer": {
+    "aboutTitle": "关于理发店",
+    "aboutDescription": "优质理发服务，现代风格和专业美容体验。",
+    "pagesTitle": "页面",
+    "legalTitle": "法律",
+    "contactTitle": "联系",
+    "copyright": "© {{year}} 理发店。保留所有权利。"
+  }
+}

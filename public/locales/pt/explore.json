@@ -1,0 +1,68 @@
+{
+  "Explore": {
+    "pageTitle": "Explorar salões próximos",
+    "pageSubtitle": "Encontre os melhores salões perto de você",
+    "locationActive": "Localização ativa",
+    "searchPlaceholder": "Pesquisar serviços, salões...",
+    "noSalonsFound": "Nenhum salão encontrado",
+    "bookNow": "Reservar agora",
+    "status": {
+      "open": "Aberto",
+      "closed": "Fechado"
+    },
+    "locationBanner": {
+      "denied": {
+        "title": "Acesso à localização negado",
+        "description": "Por favor, habilite o acesso à localização nas configurações do navegador para encontrar salões próximos.",
+        "button": "Tentar novamente"
+      },
+      "loading": {
+        "title": "Obtendo sua localização...",
+        "description": "Por favor, aguarde enquanto obtemos sua localização atual."
+      },
+      "prompt": {
+        "title": "Habilitar serviços de localização",
+        "description": "Permita o acesso à localização para descobrir os melhores salões perto de você.",
+        "button": "Permitir localização"
+      }
+    },
+    "serviceFilters": {
+      "all": "Todos",
+      "haircut": "Corte de cabelo",
+      "makeup": "Maquiagem",
+      "pedicure": "Pedicure",
+      "massage": "Massagem",
+      "hairColor": "Coloração"
+    },
+    "salons": {
+      "luxeCuts": {
+        "name": "LuxeCuts Studio",
+        "address": "Rua Collins, Mota varachha, Surat"
+      },
+      "glamUnisex": {
+        "name": "Glam Unisex Salon",
+        "address": "123 Fashion Ave, Centro"
+      },
+      "richRoyal": {
+        "name": "Rich & Royal Makeup & Hair",
+        "address": "456 Beauty Blvd, Midtown"
+      },
+      "uniqueBeauty": {
+        "name": "The Unique Beauty Hub",
+        "address": "789 Glamour St, Uptown"
+      },
+      "eliteCuts": {
+        "name": "Elite Cuts & Styles",
+        "address": "567 Premium Lane, Centro da cidade"
+      },
+      "serenitySpa": {
+        "name": "Serenity Spa & Salon",
+        "address": "890 Wellness Road, Greenpark"
+      },
+      "urbanStyle": {
+        "name": "Urban Style Barbershop",
+        "address": "234 Trendy Street, Westside"
+      }
+    }
+  }
+}

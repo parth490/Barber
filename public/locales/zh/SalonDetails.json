@@ -1,0 +1,174 @@
+{
+  "SalonDetails": {
+    "tabs": {
+      "about": "关于",
+      "service": "服务",
+      "package": "套餐",
+      "stylist": "造型师",
+      "gallery": "画廊",
+      "review": "评论"
+    },
+    "stats": {
+      "rating": "评分",
+      "reviews": "评论",
+      "bookings": "预订",
+      "experience": "经验"
+    },
+    "quickActions": {
+      "callNow": "立即致电",
+      "message": "发送消息",
+      "getDirections": "获取路线",
+      "share": "分享"
+    },
+    "days": {
+      "monday": "星期一",
+      "tuesday": "星期二",
+      "wednesday": "星期三",
+      "thursday": "星期四",
+      "friday": "星期五",
+      "saturday": "星期六",
+      "sunday": "星期日",
+      "closed": "休息"
+    },
+    "sections": {
+      "aboutUs": "关于我们",
+      "awardsRecognition": "奖项与荣誉",
+      "customerReviews": "客户评价",
+      "workingHours": "营业时间",
+      "contactInfo": "联系信息",
+      "ourServices": "我们的服务",
+      "specialPackages": "特别套餐",
+      "meetOurStylists": "认识我们的造型师",
+      "photoGallery": "照片画廊"
+    },
+    "ui": {
+      "viewAll": "查看全部",
+      "servicesAvailable": "项服务可用",
+      "packages": "套餐",
+      "upTo25Off": "最高优惠25%",
+      "cantFind": "找不到您想要的服务？",
+      "createCustomDesc": "创建您自己的定制套餐，选择您需要的服务",
+      "createCustomPackage": "创建定制套餐",
+      "expertProfessionals": "专业人士为您服务",
+      "photos": "照片",
+      "viewImage": "查看图片",
+      "add": "添加",
+      "mostPopular": "最受欢迎",
+      "topRated": "评分最高",
+      "servicesIncluded": "包含服务",
+      "save": "节省",
+      "from": "起",
+      "bookNow": "立即预订",
+      "startingFrom": "起价",
+      "bookingsCount": "次预订",
+      "viewProfile": "查看资料",
+      "experienceSuffix": "经验",
+      "reviewsCount": "条评论",
+      "popularTag": "⭐ 热门",
+      "awards": "奖项",
+      "professionalGrooming": "为您量身定制的专业美容服务",
+      "saveMore": "使用我们精选的套餐节省更多",
+      "takeLook": "看看我们的作品和氛围",
+      "off": "优惠"
+    },
+    "highlights": {
+      "verifiedBusiness": "已认证商家",
+      "satisfaction": "98% 满意度",
+      "awardWinning": "获奖店铺",
+      "premiumServices": "优质服务"
+    },
+    "salon": {
+      "name": "LuxeCuts Studio",
+      "tagline": "风格与完美的结合",
+      "description": "LuxeCuts Studio 提供时尚的理发、美容和护理服务，拥有专业的护理和奢华、现代的感觉。我们经验丰富的专业团队致力于让您看起来和感觉最好。"
+    },
+    "awards": {
+      "award1": {
+        "title": "精英卓越沙龙奖",
+        "organization": "都市风格奖委员会",
+        "description": "表彰 LuxeCuts Studio 卓越的服务质量、优质造型和始终如一地提供一流的客户满意度。"
+      },
+      "award2": {
+        "title": "最佳现代造型工作室奖",
+        "organization": "都市风格奖委员会",
+        "description": "表彰 LuxeCuts Studio 卓越的服务质量、优质造型和始终如一地提供一流的客户满意度。"
+      }
+    },
+    "services": {
+      "haircut": "理发",
+      "nailArt": "美甲",
+      "hairColor": "染发",
+      "facial": "面部护理",
+      "hairSpa": "头发水疗",
+      "massage": "按摩"
+    },
+    "packages": {
+      "basicGrooming": "基础美容",
+      "premiumPackage": "高级套餐",
+      "deluxeExperience": "豪华体验",
+      "bridalPackage": "新娘套餐",
+      "spaRetreat": "水疗养生",
+      "mensExecutive": "男士行政套餐"
+    },
+    "packageServices": {
+      "haircut": "理发",
+      "beardTrim": "修胡须",
+      "facial": "面部护理",
+      "hairWash": "洗发",
+      "hairSpa": "头发水疗",
+      "massage": "按摩",
+      "makeup": "化妆",
+      "hairStyling": "发型设计",
+      "manicure": "修手甲",
+      "pedicure": "修脚甲",
+      "fullBodyMassage": "全身按摩",
+      "steamBath": "蒸汽浴",
+      "headMassage": "头部按摩"
+    },
+    "stylists": {
+      "stylist1": {
+        "name": "约翰·史密斯",
+        "role": "高级造型师"
+      },
+      "stylist2": {
+        "name": "莎拉·约翰逊",
+        "role": "染发师"
+      },
+      "stylist3": {
+        "name": "迈克·威尔逊",
+        "role": "理发师"
+      },
+      "stylist4": {
+        "name": "艾米莉·戴维斯",
+        "role": "水疗专家"
+      }
+    },
+    "specialties": {
+      "haircut": "理发",
+      "styling": "造型",
+      "coloring": "染色",
+      "highlights": "挑染",
+      "beard": "胡须",
+      "shaving": "剃须",
+      "facialSpecialty": "面部护理",
+      "massageSpecialty": "按摩"
+    },
+    "reviews": {
+      "review1": {
+        "name": "迈克尔·安德森",
+        "location": "美国",
+        "comment": "非凡的服务！造型师技术精湛，氛围非常温馨。我来这里好几个月了，每次都很满意。"
+      },
+      "review2": {
+        "name": "莎拉·马丁内斯",
+        "location": "加拿大",
+        "comment": "我经历过的最好的沙龙体验！对细节的关注和专业性非常出色。强烈推荐他们的高级套餐。"
+      },
+      "review3": {
+        "name": "大卫·陈",
+        "location": "英国",
+        "comment": "惊人的质量和服务！员工友好、熟练，真正关心他们的客户。物有所值！"
+      }
+    }
+  }
+}

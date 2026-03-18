@@ -1,0 +1,27 @@
+{
+  "localServices": {
+    "title": "بہترین مقامی خدمات",
+    "seeAll": "سب دیکھیں",
+    "tabs": {
+      "haircut": "بال کاٹنا",
+      "makeup": "میک اپ",
+      "pedicure": "پیڈیکیور",
+      "massage": "مساج",
+      "facial": "فیشل"
+    },
+    "serviceNames": {
+      "classicCropCut": "کلاسک کراپ کٹ",
+      "modernFade": "ماڈرن فیڈ",
+      "beardTrim": "داڑھی تراشنا",
+      "hairStyling": "بالوں کی اسٹائلنگ",
+      "bridalMakeup": "دلہن کا میک اپ",
+      "partyMakeup": "پارٹی میک اپ",
+      "naturalLook": "قدرتی شکل",
+      "hdMakeup": "ایچ ڈی میک اپ",
+      "swedishMassage": "سویڈش مساج",
+      "deepTissue": "ڈیپ ٹشو",
+      "hotStone": "گرم پتھر",
+      "aromatherapy": "خوشبو تھراپی"
+    }
+  }
+}

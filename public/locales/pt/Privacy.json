@@ -1,0 +1,176 @@
+{
+  "Booking": {
+    "hero": {
+      "badge": "Sua confiança, nossa prioridade",
+      "subtitle": "Na nossa barbearia, sua privacidade é tão importante quanto seu degradê perfeito. Estamos comprometidos em proteger suas informações pessoais e ser transparentes sobre como as usamos.",
+      "lastUpdated": "15 de janeiro de 2026",
+      "readTime": "5 min de leitura"
+    },
+    "trustIndicators": [
+      {
+        "title": "Segurança bancária",
+        "description": "Criptografia SSL de 256 bits"
+      },
+      {
+        "title": "Transparência total",
+        "description": "Práticas claras e honestas"
+      },
+      {
+        "title": "Você no controle",
+        "description": "Gerencie seus dados a qualquer momento"
+      },
+      {
+        "title": "Nunca vendido",
+        "description": "Seus dados permanecem privados"
+      }
+    ],
+    "barberNote": {
+      "title": "Uma nota da nossa cadeira",
+      "content": "\"O que acontece na cadeira do barbeiro, fica na cadeira do barbeiro.\" Isso não é apenas sobre conversas - é também sobre seus dados. Construímos nosso sistema de reservas com o mesmo cuidado que colocamos em cada corte: precisão, confiança e respeito por você."
+    },
+    "privacySections": [
+      {
+        "id": "information-collection",
+        "title": "Informações que coletamos",
+        "pointsCovered": "{{count}} pontos cobertos",
+        "content": [
+          {
+            "subtitle": "Detalhes pessoais",
+            "text": "Quando você agenda um horário ou cria uma conta, coletamos seu nome, número de telefone, endereço de e-mail e foto de perfil (opcional). Isso ajuda nossos barbeiros a reconhecê-lo e fornecer um serviço personalizado."
+          },
+          {
+            "subtitle": "Preferências de cuidados",
+            "text": "Armazenamos seus estilos de corte preferidos, preferências de barba, barbeiro favorito, alergias a produtos e quaisquer instruções especiais. Isso garante que você obtenha o corte perfeito sempre sem se repetir."
+          },
+          {
+            "subtitle": "Histórico de agendamentos",
+            "text": "Mantemos registros de seus agendamentos passados, serviços recebidos e histórico de pagamentos. Isso nos ajuda a acompanhar sua jornada de cuidados e oferecer recompensas de fidelidade."
+          },
+          {
+            "subtitle": "Fotos e referências de estilo",
+            "text": "Com sua permissão, podemos tirar fotos antes/depois de seus cortes para seu histórico de estilo pessoal. Imagens de referência que você compartilha para estilos desejados são armazenadas com segurança em seu perfil."
+          }
+        ]
+      },
+      {
+        "id": "information-use",
+        "title": "Como usamos suas informações",
+        "pointsCovered": "{{count}} pontos cobertos",
+        "content": [
+          {
+            "subtitle": "Gestão de agendamentos",
+            "text": "Usamos seus dados de contato para enviar confirmações de reserva, lembretes de agendamento por SMS/e-mail e notificações se seu barbeiro estiver atrasado ou houver mudanças no horário."
+          },
+          {
+            "subtitle": "Cuidados personalizados",
+            "text": "Suas preferências de estilo e histórico ajudam nossos barbeiros a se prepararem para sua visita, recomendar novos estilos e garantir consistência entre os agendamentos - mesmo se você ver um barbeiro diferente."
+          },
+          {
+            "subtitle": "Fidelidade e recompensas",
+            "text": "Acompanhamos suas visitas para calcular pontos de fidelidade, descontos de aniversário e ofertas exclusivas para membros. Quanto mais você visita, mais economiza!"
+          },
+          {
+            "subtitle": "Melhoria do serviço",
+            "text": "O feedback e as avaliações que você fornece nos ajudam a treinar nossos barbeiros, melhorar nossos serviços e manter os altos padrões que você espera de nós."
+          }
+        ]
+      },
+      {
+        "id": "data-protection",
+        "title": "Proteção de dados e segurança",
+        "pointsCovered": "{{count}} pontos cobertos",
+        "content": [
+          {
+            "subtitle": "Pagamentos seguros",
+            "text": "Todas as transações de pagamento são processadas através de gateways de pagamento criptografados e compatíveis com PCI. Nunca armazenamos seu número completo de cartão de crédito em nossos servidores - apenas um token seguro para cartões salvos."
+          },
+          {
+            "subtitle": "Privacidade de fotos",
+            "text": "Quaisquer fotos tiradas em nossa barbearia são armazenadas com segurança e nunca compartilhadas publicamente sem seu consentimento explícito por escrito. Você pode solicitar a exclusão de suas fotos a qualquer momento."
+          },
+          {
+            "subtitle": "Treinamento de pessoal",
+            "text": "Todos os nossos barbeiros e funcionários são treinados em proteção de dados e confidencialidade. O que acontece na cadeira do barbeiro fica na cadeira do barbeiro - incluindo suas conversas."
+          },
+          {
+            "subtitle": "Sistemas seguros",
+            "text": "Nosso sistema de reservas usa criptografia SSL de 256 bits de nível bancário. Auditorias de segurança regulares garantem que suas informações pessoais permaneçam protegidas contra acesso não autorizado."
+          }
+        ]
+      },
+      {
+        "id": "data-sharing",
+        "title": "Compartilhamento de informações",
+        "pointsCovered": "{{count}} pontos cobertos",
+        "content": [
+          {
+            "subtitle": "Nunca vendemos seus dados",
+            "text": "Suas informações pessoais nunca são vendidas a terceiros. Ponto final. Sua confiança significa mais para nós do que qualquer quantia em dinheiro."
+          },
+          {
+            "subtitle": "Provedores de serviços",
+            "text": "Compartilhamos dados limitados com parceiros confiáveis que nos ajudam a operar: processadores de pagamento (Stripe/Square), provedores de SMS para lembretes e serviços de e-mail. Eles estão vinculados por acordos rigorosos de confidencialidade."
+          },
+          {
+            "subtitle": "Recursos de redes sociais",
+            "text": "Se você optar por compartilhar seu novo corte nas redes sociais através do nosso aplicativo, apenas as informações que você selecionar explicitamente serão compartilhadas. Isso é sempre opcional e está sob seu controle."
+          },
+          {
+            "subtitle": "Requisitos legais",
+            "text": "Podemos divulgar informações apenas quando exigido por lei ou para proteger a segurança de nossos clientes, funcionários e negócios."
+          }
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies e rastreamento",
+        "pointsCovered": "{{count}} pontos cobertos",
+        "content": [
+          {
+            "subtitle": "Cookies essenciais",
+            "text": "Necessários para o funcionamento do sistema de reservas - mantendo você conectado, lembrando seu horário selecionado e processando agendamentos com segurança."
+          },
+          {
+            "subtitle": "Cookies de preferência",
+            "text": "Lembram seu barbeiro favorito, localização preferida e configurações de exibição para que você não precise selecioná-los toda vez que reserva."
+          },
+          {
+            "subtitle": "Análises",
+            "text": "Nos ajudam a entender quais serviços são mais populares, horários de pico de reserva e como melhorar sua experiência. Esses dados são anônimos e agregados."
+          },
+          {
+            "subtitle": "Seu controle",
+            "text": "Você pode gerenciar preferências de cookies nas configurações do seu navegador. Desabilitar cookies não essenciais não afetará sua capacidade de agendar horários."
+          }
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "Seus direitos e escolhas",
+        "pointsCovered": "{{count}} pontos cobertos",
+        "content": [
+          {
+            "subtitle": "Acesse seus dados",
+            "text": "Solicite uma cópia completa de todos os dados pessoais que mantemos sobre você, incluindo histórico de agendamentos, preferências e quaisquer fotos - entregue em 30 dias."
+          },
+          {
+            "subtitle": "Atualizar informações",
+            "text": "Mantenha seu perfil atualizado através do aplicativo ou peça a qualquer membro da equipe para atualizar seus detalhes. Informações precisas significam melhor serviço."
+          },
+          {
+            "subtitle": "Excluir sua conta",
+            "text": "Solicite a exclusão completa de sua conta e todos os dados associados. Sentiremos sua falta, mas respeitamos sua escolha. Alguns registros podem ser mantidos por motivos legais/fiscais."
+          },
+          {
+            "subtitle": "Cancelar marketing",
+            "text": "Cancele a inscrição de mensagens promocionais a qualquer momento enquanto ainda recebe lembretes essenciais de agendamento. Basta clicar em \"cancelar inscrição\" ou enviar STOP por mensagem de texto."
+          }
+        ]
+      }
+    ],
+    "policyUpdates": {
+      "title": "Atualizações de política",
+      "content": "Podemos atualizar esta Política de Privacidade à medida que nossos serviços evoluem ou as regulamentações mudam. Quando fizermos mudanças significativas, notificaremos você por e-mail ou através do nosso aplicativo. A data \"Última atualização\" no topo sempre reflete a versão atual."
+    }
+  }
+}

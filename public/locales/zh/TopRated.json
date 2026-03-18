@@ -1,0 +1,109 @@
+{
+  "TopRated": {
+    "pageTitle": "评分最高的沙龙",
+    "title": "评分最高的沙龙",
+    "seeAll": "查看全部",
+    "salonsFound": "找到 {{count}} 家沙龙",
+    "searchPlaceholder": "搜索沙龙、服务...",
+    "filters": "筛选",
+    "sortBy": "排序方式",
+    "priceRange": "价格范围",
+    "services": "服务",
+    "availability": "可用性",
+    "reset": "重置",
+    "applyFilters": "应用筛选",
+    "sort": "排序:",
+    "noSalonsFound": "未找到沙龙",
+    "noSalonsMessage": "尝试调整您的搜索或筛选条件以找到您要查找的内容。",
+    "clearAllFilters": "清除所有筛选",
+    "featured": "精选",
+    "status": {
+      "open": "营业中",
+      "closed": "已关闭"
+    },
+    "filterOptions": {
+      "sortBy": {
+        "rating": "评分",
+        "distance": "距离",
+        "priceLowToHigh": "价格：从低到高",
+        "priceHighToLow": "价格：从高到低",
+        "mostReviewed": "评论最多"
+      },
+      "availability": {
+        "all": "全部",
+        "openNow": "现在营业",
+        "closed": "已关闭"
+      }
+    },
+    "serviceTypes": {
+      "haircut": "理发",
+      "styling": "造型",
+      "color": "染发",
+      "makeup": "化妆",
+      "facial": "面部护理",
+      "spa": "水疗",
+      "massage": "按摩",
+      "nails": "美甲",
+      "beard": "胡须",
+      "shave": "剃须"
+    },
+    "salons": {
+      "salon1": {
+        "name": "LuxeCuts 工作室",
+        "address": "柯林斯街，纽约"
+      },
+      "salon2": {
+        "name": "魅力区",
+        "address": "麦迪逊大道，纽约"
+      },
+      "salon3": {
+        "name": "都市风格",
+        "address": "布鲁克林高地，纽约"
+      },
+      "salon4": {
+        "name": "精英美容休息室",
+        "address": "第五大道，纽约"
+      },
+      "salon5": {
+        "name": "理发店",
+        "address": "西村，纽约"
+      },
+      "salon6": {
+        "name": "宁静水疗沙龙",
+        "address": "上东区，纽约"
+      },
+      "salon7": {
+        "name": "时尚发型工作室",
+        "address": "苏豪区，纽约"
+      },
+      "salon8": {
+        "name": "皇家护理沙龙",
+        "address": "翠贝卡，纽约"
+      },
+      "luxeCuts": {
+        "name": "LuxeCuts 标志",
+        "address": "公园大道，纽约"
+      },
+      "glowCraft": {
+        "name": "GlowCraft 美容",
+        "address": "切尔西，纽约"
+      },
+      "styleHub": {
+        "name": "StyleHub 休息室",
+        "address": "中城，纽约"
+      },
+      "eleganceSpa": {
+        "name": "优雅水疗沙龙",
+        "address": "上西区，纽约"
+      },
+      "primeCuts": {
+        "name": "PrimeCuts 理发店",
+        "address": "东村，纽约"
+      },
+      "glamourHouse": {
+        "name": "魅力之家",
+        "address": "格林威治村，纽约"
+      }
+    }
+  }
+}

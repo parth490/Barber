@@ -1,0 +1,104 @@
+{
+  "servicesContent": {
+  "pageTitle": "خدمات",
+  "pageSubtitle": "ہماری پریمیم حجام خدمات کی رینج دریافت کریں",
+  "heading": "خدمات",
+  "back": "واپس",
+  "premiumGrooming": "پریمیم گرومنگ",
+  "selectYourService": "اپنی خدمت منتخب کریں",
+  "selectStyle": "اسٹائل منتخب کریں",
+  "findYourSalon": "اپنا سیلون تلاش کریں",
+  "nearbySalonsTitle": "قریبی سیلون",
+  "searchPlaceholder": "سیلون تلاش کریں...",
+  "salonsFound": "{{count}} سیلون ملے",
+  "noSalonsFound": "کوئی سیلون نہیں ملا",
+  "tryAdjustingFilters": "اپنے فلٹرز ایڈجسٹ کرنے کی کوشش کریں",
+  "clearAllFilters": "تمام فلٹرز صاف کریں",
+  "open": "کھلا ہے",
+  "closed": "بند ہے",
+  "bookNow": "ابھی بک کریں",
+  "bookService": "خدمت بک کریں",
+  "offeredBy": "فراہم کنندہ",
+  "openStatus": "کھلا ہے",
+  "serviceDescription": "ایک صاف ستھرا، کم دیکھ بھال والا ہیئرکٹ جس میں چھوٹے سائیڈز اور ہلکا ٹیکسچرڈ ٹاپ ہوتا ہے۔ تمام چہرے کی شکلوں کے لیے ایک صاف، جدید لک کے لیے بالکل مناسب اور ہر روز اسٹائل کرنا آسان۔",
+  "categories": {
+    "haircut": "ہیئرکٹ",
+    "shaving": "شیونگ",
+    "skincare": "جلد کی دیکھ بھال",
+    "nail": "ناخن کی خدمات",
+    "makeup": "میک اپ",
+    "massage": "مساج",
+    "waxing": "ویکسنگ",
+    "hair-treatment": "بالوں کا علاج",
+    "waxing2": "ویکسنگ",
+    "Hair Treatment": "بالوں کا علاج",
+    "Spa": "سپا",
+    "Other Services": "دیگر خدمات"
+  },
+  "serviceTypes": {
+    "women": "خواتین",
+    "men": "مرد",
+    "kids": "بچے"
+  },
+  "styles": {
+    "straightCut": "سٹریٹ کٹ",
+    "layerCut": "لیئر کٹ",
+    "featherCut": "فیدر کٹ",
+    "wolfCut": "وولف کٹ",
+    "stepCut": "سٹیپ کٹ",
+    "uCut": "یو - کٹ",
+    "buzzCut": "بز کٹ",
+    "fadeCut": "فیڈ کٹ",
+    "undercut": "انڈرکٹ",
+    "crewCut": "کریو کٹ",
+    "pompadour": "پومپاڈور",
+    "quiff": "کوئف",
+    "classicCut": "کلاسک کٹ",
+    "bowlCut": "باؤل کٹ",
+    "spikyCut": "اسپائکی کٹ",
+    "sidePart": "سائیڈ پارٹ",
+    "mohawk": "موہاک"
+  },
+  "filter": {
+    "title": "فلٹرز",
+    "priceRange": "قیمت کی حد",
+    "distance": "فاصلہ",
+    "within1km": "1 کلومیٹر کے اندر",
+    "within2km": "2 کلومیٹر کے اندر",
+    "within5km": "5 کلومیٹر کے اندر",
+    "salonType": "سیلون کی قسم",
+    "unisex": "یونیسیکس",
+    "men": "مرد",
+    "women": "خواتین",
+    "rating": "درجہ بندی",
+    "clearAll": "سب صاف کریں",
+    "apply": "لاگو کریں"
+  },
+  "imageQuality": {
+    "title": "تصویر کی کوالٹی",
+    "lowDesc": "کم کوالٹی - ڈیٹا بچاتا ہے",
+    "mediumDesc": "درمیانی کوالٹی",
+    "highDesc": "اعلیٰ کوالٹی",
+    "original": "اصلی",
+    "originalDesc": "بہترین کوالٹی"
+  },
+  "salons": {
+    "luxeCuts": {
+      "name": "لکس کٹس اسٹوڈیو",
+      "address": "کولنز سٹریٹ، نیویارک"
+    },
+    "glowCraft": {
+      "name": "گلو کرافٹ سیلون",
+      "address": "کولنز سٹریٹ، نیویارک"
+    },
+    "styleHive": {
+      "name": "اسٹائل ہائیو اسٹوڈیو",
+      "address": "کولنز سٹریٹ، نیویارک"
+    },
+    "novaCuts": {
+      "name": "نووا کٹس سیلون",
+      "address": "کولنز سٹریٹ، نیویارک"
+    }
+  }
+  }
+}

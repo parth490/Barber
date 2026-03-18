@@ -1,0 +1,16 @@
+{
+  "services": {
+    "title": "Services",
+    "seeAll": "See All",
+    "items": {
+      "haircut": "Haircut",
+      "shaving": "Shaving",
+      "skincare": "Skincare",
+      "manicure": "Manicure",
+      "massage": "Massage",
+      "hairColor": "Hair Color",
+      "facial": "Facial",
+      "pedicure": "Pedicure"
+    }
+  }
+}

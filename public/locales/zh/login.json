@@ -1,0 +1,43 @@
+{
+  "login": {
+    "slider": {
+      "slide1Title": "欢迎回来",
+      "slide1Subtitle": "与我们一起继续您的旅程",
+      "slide2Title": "优质服务",
+      "slide2Subtitle": "访问专属功能和优惠",
+      "slide3Title": "无缝体验",
+      "slide3Subtitle": "在一个地方管理所有预订"
+    },
+    "topBar": {
+      "signUp": "注册"
+    },
+    "form": {
+      "title": "欢迎回来！",
+      "subtitle": "登录以继续您的旅程",
+      "mobile": "手机号码",
+      "mobilePlaceholder": "输入手机号码",
+      "pleaseWait": "请稍候...",
+      "login": "登录"
+    },
+    "otp": {
+      "title": "OTP验证",
+      "subtitle": "我们已向您发送验证码",
+      "enterCode": "输入验证码",
+      "verifying": "验证中...",
+      "verifyOtp": "验证OTP",
+      "back": "返回",
+      "resendIn": "重新发送倒计时",
+      "sending": "发送中...",
+      "resendOtp": "重新发送OTP"
+    },
+    "footer": {
+      "noAccount": "没有账户？",
+      "signUp": "注册"
+    },
+    "errors": {
+      "mobileRequired": "手机号码是必需的",
+      "onlyNumbers": "仅允许数字",
+      "validNumber": "输入有效的10位数字"
+    }
+  }
+}

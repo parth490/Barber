@@ -1,0 +1,110 @@
+{
+  "Profile": {
+    "editProfile": "编辑个人资料",
+    "accountOverview": "账户概览",
+    "accountOverviewDesc": "您的个人详细信息和活动摘要",
+    "memberSince": "注册时间",
+    "membership": "会员等级",
+    "totalVisits": "总访问次数",
+    "rewardPoints": "奖励积分",
+    "preferredStylist": "首选造型师",
+    "points": "积分",
+    "menuItems": {
+      "bookings": "我的预订",
+      "favorites": "收藏夹",
+      "history": "历史记录",
+      "rewards": "奖励",
+      "notifications": "通知",
+      "settings": "设置"
+    },
+    "bookings": {
+      "title": "我的预订",
+      "subtitle": "您即将到来的预约"
+    },
+    "favorites": {
+      "title": "收藏夹",
+      "subtitle": "您保存的服务"
+    },
+    "history": {
+      "title": "历史记录",
+      "subtitle": "您过去的预约"
+    },
+    "rewards": {
+      "title": "奖励",
+      "subtitle": "用您的积分兑换奖励"
+    },
+    "notifications": {
+      "title": "通知",
+      "subtitle": "随时了解您的最新活动",
+      "markAllRead": "全部标记为已读",
+      "hoursAgo": "小时前",
+      "dayAgo": "天前",
+      "daysAgo": "天前",
+      "types": {
+        "bookingConfirmed": "预订已确认",
+        "bookingConfirmedDesc": "您的理发和修胡须预约已确认，时间为1月28日上午10:00",
+        "specialOffer": "特别优惠！",
+        "specialOfferDesc": "本周末所有美发服务享受20%折扣。使用代码：WEEKEND20",
+        "rateVisit": "评价您的体验",
+        "rateVisitDesc": "您在豪华剪发工作室的体验如何？留下评论！",
+        "reminder": "提醒",
+        "reminderDesc": "您的预约是明天下午2:30。别忘了！",
+        "newService": "新服务可用",
+        "newServiceDesc": "查看我们使用高级产品的新美发水疗护理！",
+        "pointsEarned": "获得积分！",
+        "pointsEarnedDesc": "您从上次访问中获得了50个奖励积分。总计：1420积分"
+      }
+    },
+    "settings": {
+      "title": "设置",
+      "subtitle": "管理您的账户设置",
+      "language": "语言",
+      "languageValue": "中文",
+      "currency": "货币",
+      "currencyValue": "USD ($)",
+      "version": "版本",
+      "privacyPolicy": "隐私政策",
+      "privacyPolicyDesc": "阅读我们的隐私条款",
+      "termsOfService": "服务条款",
+      "termsOfServiceDesc": "查看条款和条件"
+    },
+    "editProfileModal": {
+      "title": "编辑个人资料",
+      "subtitle": "更新您的个人信息",
+      "fullName": "全名",
+      "emailAddress": "电子邮件地址",
+      "phoneNumber": "电话号码",
+      "uploadHint": "点击相机图标上传照片",
+      "cancel": "取消",
+      "saveChanges": "保存更改",
+      "imageTypeError": "请选择图片文件",
+      "imageSizeError": "图片大小应小于5MB"
+    },
+    "bookingsData": {
+      "service1": "理发和修胡须",
+      "service2": "染发",
+      "service3": "高级套餐",
+      "service4": "胡须造型",
+      "stylist1": "约翰·史密斯",
+      "stylist2": "莎拉·约翰逊",
+      "stylist3": "迈克·威尔逊"
+    },
+    "favoritesData": {
+      "name1": "高级理发",
+      "name2": "修胡须",
+      "name3": "头发水疗",
+      "name4": "染发"
+    },
+    "historyData": {
+      "service1": "经典理发",
+      "service2": "修胡须",
+      "service3": "高级套餐",
+      "service4": "头发水疗"
+    },
+    "rewardsData": {
+      "title1": "免费修胡须",
+      "title2": "理发8折优惠",
+      "title3": "免费头发水疗"
+    }
+  }
+}

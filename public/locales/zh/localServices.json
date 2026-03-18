@@ -1,0 +1,27 @@
+{
+  "localServices": {
+    "title": "最佳本地服务",
+    "seeAll": "查看全部",
+    "tabs": {
+      "haircut": "理发",
+      "makeup": "化妆",
+      "pedicure": "足部护理",
+      "massage": "按摩",
+      "facial": "面部护理"
+    },
+    "serviceNames": {
+      "classicCropCut": "经典短发",
+      "modernFade": "现代渐变",
+      "beardTrim": "修胡须",
+      "hairStyling": "发型设计",
+      "bridalMakeup": "新娘妆",
+      "partyMakeup": "派对妆",
+      "naturalLook": "自然妆",
+      "hdMakeup": "高清妆",
+      "swedishMassage": "瑞典按摩",
+      "deepTissue": "深层组织按摩",
+      "hotStone": "热石按摩",
+      "aromatherapy": "芳香疗法"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "SignUp": {
+    "slider": {
+      "slide1Title": "Discover Premium Services",
+      "slide1Subtitle": "Book your appointment in just a few clicks",
+      "slide2Title": "Expert Professionals",
+      "slide2Subtitle": "Connect with top-rated service providers",
+      "slide3Title": "Seamless Experience",
+      "slide3Subtitle": "Manage all your bookings in one place"
+    },
+    "topBar": {
+      "signIn": "Sign in"
+    },
+    "form": {
+      "title": "Create Your Account!",
+      "subtitle": "Sign up to begin your journey",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Enter First Name",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Enter Last Name",
+      "email": "Your Email",
+      "emailPlaceholder": "Enter your Email",
+      "mobile": "Mobile Number",
+      "mobilePlaceholder": "Enter Mobile Number",
+      "agreeWith": "I agree with",
+      "termsOfUse": "Terms of Use",
+      "and": "and",
+      "privacyPolicy": "Privacy Policy",
+      "pleaseWait": "Please wait...",
+      "signUp": "Sign Up",
+      "instantSignUp": "Instant Sign Up",
+      "continueWithGoogle": "Continue with Google",
+      "continueWithFacebook": "Continue with Facebook"
+    },
+    "otp": {
+      "title": "OTP Verification",
+      "subtitle": "We've sent a code to",
+      "enterCode": "Enter Verification Code",
+      "verifying": "Verifying...",
+      "verifyOtp": "Verify OTP",
+      "back": "Back",
+      "resendIn": "Resend in",
+      "sending": "Sending...",
+      "resendOtp": "Resend OTP"
+    },
+    "footer": {
+      "alreadyHaveAccount": "Already have an account?",
+      "signIn": "Sign In"
+    },
+    "errors": {
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Enter valid email",
+      "mobileRequired": "Mobile number is required",
+      "termsRequired": "Please accept terms & conditions"
+    }
+  }
+}

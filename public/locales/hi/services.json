@@ -1,0 +1,104 @@
+{
+  "servicesContent": {
+  "pageTitle": "सेवाएं",
+  "pageSubtitle": "हमारी प्रीमियम नाई सेवाओं की श्रृंखला का अन्वेषण करें",
+  "heading": "सेवाएं",
+  "back": "वापस",
+  "premiumGrooming": "प्रीमियम ग्रूमिंग",
+  "selectYourService": "अपनी सेवा चुनें",
+  "selectStyle": "स्टाइल चुनें",
+  "findYourSalon": "अपना सैलून खोजें",
+  "nearbySalonsTitle": "आस-पास के सैलून",
+  "searchPlaceholder": "सैलून खोजें...",
+  "salonsFound": "{{count}} सैलून मिले",
+  "noSalonsFound": "कोई सैलून नहीं मिला",
+  "tryAdjustingFilters": "अपने फ़िल्टर समायोजित करने का प्रयास करें",
+  "clearAllFilters": "सभी फ़िल्टर हटाएं",
+  "open": "खुला",
+  "closed": "बंद",
+  "bookNow": "अभी बुक करें",
+  "bookService": "सेवा बुक करें",
+  "offeredBy": "द्वारा प्रदान",
+  "openStatus": "खुला",
+  "serviceDescription": "एक साफ-सुथरा, कम रखरखाव वाला हेयरकट जिसमें छोटे साइड और हल्का टेक्सचर्ड टॉप होता है। सभी चेहरे के आकार के लिए एक साफ, आधुनिक लुक के लिए बिल्कुल सही और हर दिन स्टाइल करना आसान।",
+  "categories": {
+    "haircut": "हेयरकट",
+    "shaving": "शेविंग",
+    "skincare": "स्किनकेयर",
+    "nail": "नेल सेवाएं",
+    "makeup": "मेकअप",
+    "massage": "मसाज",
+    "waxing": "वैक्सिंग",
+    "hair-treatment": "हेयर ट्रीटमेंट",
+    "waxing2": "वैक्सिंग",
+    "Hair Treatment": "हेयर ट्रीटमेंट",
+    "Spa": "स्पा",
+    "Other Services": "अन्य सेवाएं"
+  },
+  "serviceTypes": {
+    "women": "महिलाएं",
+    "men": "पुरुष",
+    "kids": "बच्चे"
+  },
+  "styles": {
+    "straightCut": "स्ट्रेट कट",
+    "layerCut": "लेयर कट",
+    "featherCut": "फेदर कट",
+    "wolfCut": "वुल्फ कट",
+    "stepCut": "स्टेप कट",
+    "uCut": "यू - कट",
+    "buzzCut": "बज़ कट",
+    "fadeCut": "फेड कट",
+    "undercut": "अंडरकट",
+    "crewCut": "क्रू कट",
+    "pompadour": "पोम्पाडोर",
+    "quiff": "क्विफ",
+    "classicCut": "क्लासिक कट",
+    "bowlCut": "बाउल कट",
+    "spikyCut": "स्पाइकी कट",
+    "sidePart": "साइड पार्ट",
+    "mohawk": "मोहॉक"
+  },
+  "filter": {
+    "title": "फ़िल्टर",
+    "priceRange": "मूल्य सीमा",
+    "distance": "दूरी",
+    "within1km": "1 किमी के भीतर",
+    "within2km": "2 किमी के भीतर",
+    "within5km": "5 किमी के भीतर",
+    "salonType": "सैलून का प्रकार",
+    "unisex": "यूनिसेक्स",
+    "men": "पुरुष",
+    "women": "महिलाएं",
+    "rating": "रेटिंग",
+    "clearAll": "सभी हटाएं",
+    "apply": "लागू करें"
+  },
+  "imageQuality": {
+    "title": "छवि गुणवत्ता",
+    "lowDesc": "कम गुणवत्ता - डेटा बचाता है",
+    "mediumDesc": "मध्यम गुणवत्ता",
+    "highDesc": "उच्च गुणवत्ता",
+    "original": "मूल",
+    "originalDesc": "सर्वोत्तम गुणवत्ता"
+  },
+  "salons": {
+    "luxeCuts": {
+      "name": "लक्स कट्स स्टूडियो",
+      "address": "कॉलिन्स स्ट्रीट, न्यूयॉर्क"
+    },
+    "glowCraft": {
+      "name": "ग्लो क्राफ्ट सैलून",
+      "address": "कॉलिन्स स्ट्रीट, न्यूयॉर्क"
+    },
+    "styleHive": {
+      "name": "स्टाइल हाइव स्टूडियो",
+      "address": "कॉलिन्स स्ट्रीट, न्यूयॉर्क"
+    },
+    "novaCuts": {
+      "name": "नोवा कट्स सैलून",
+      "address": "कॉलिन्स स्ट्रीट, न्यूयॉर्क"
+    }
+  }
+  }
+}

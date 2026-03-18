@@ -1,0 +1,10 @@
+{
+  "ReviewModal": {
+    "title": "Évaluez votre expérience",
+    "feedbackLabel": "Commentaires",
+    "feedbackPlaceholder": "Écrivez vos commentaires ici...",
+    "submitButton": "Soumettre",
+    "submitting": "Envoi en cours...",
+    "selectRatingAlert": "Veuillez sélectionner une note"
+  }
+}

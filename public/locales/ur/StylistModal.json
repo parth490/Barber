@@ -1,0 +1,19 @@
+{
+  "StylistModal": {
+    "rating": "درجہ بندی",
+    "reviews": "جائزے",
+    "yearsExp": "سال تجربہ",
+    "about": "کے بارے میں",
+    "aboutDescription": "خوبصورتی کی صنعت میں {experience} کے تجربے کے ساتھ ایک انتہائی ہنر مند {role} ہے۔ تفصیل پر غیر معمولی توجہ اور ذاتی نوعیت کے لکس بنانے کے لیے مشہور ہے جو ہر کلائنٹ کی منفرد خصوصیات کو بڑھاتا ہے۔",
+    "specialties": "خصوصیات",
+    "availability": "دستیابی",
+    "workingDays": "کام کے دن",
+    "workingDaysValue": "پیر - ہفتہ",
+    "workingHours": "کام کے اوقات",
+    "workingHoursValue": "صبح 9:00 - شام 8:00",
+    "recentReviews": "حالیہ جائزے",
+    "happyCustomer": "خوش کسٹمر",
+    "reviewComment": "حیرت انگیز خدمت! {name} ناقابل یقین حد تک باصلاحیت اور پیشہ ور ہیں۔",
+    "bookNow": "ابھی بک کریں"
+  }
+}

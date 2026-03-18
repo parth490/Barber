@@ -1,0 +1,110 @@
+{
+  "Profile": {
+    "editProfile": "Edit Profile",
+    "accountOverview": "Account Overview",
+    "accountOverviewDesc": "Your personal details & activity summary",
+    "memberSince": "Member Since",
+    "membership": "Membership",
+    "totalVisits": "Total Visits",
+    "rewardPoints": "Reward Points",
+    "preferredStylist": "Preferred Stylist",
+    "points": "Points",
+    "menuItems": {
+      "bookings": "My Bookings",
+      "favorites": "Favorites",
+      "history": "History",
+      "rewards": "Rewards",
+      "notifications": "Notifications",
+      "settings": "Settings"
+    },
+    "bookings": {
+      "title": "My Bookings",
+      "subtitle": "Your upcoming appointments"
+    },
+    "favorites": {
+      "title": "Favorites",
+      "subtitle": "Your saved services"
+    },
+    "history": {
+      "title": "History",
+      "subtitle": "Your past appointments"
+    },
+    "rewards": {
+      "title": "Rewards",
+      "subtitle": "Redeem your points for rewards"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "subtitle": "Stay updated with your latest activities",
+      "markAllRead": "Mark all as read",
+      "hoursAgo": "hours ago",
+      "dayAgo": "day ago",
+      "daysAgo": "days ago",
+      "types": {
+        "bookingConfirmed": "Booking Confirmed",
+        "bookingConfirmedDesc": "Your appointment for Haircut & Beard is confirmed for Jan 28 at 10:00 AM",
+        "specialOffer": "Special Offer!",
+        "specialOfferDesc": "Get 20% off on all hair services this weekend. Use code: WEEKEND20",
+        "rateVisit": "Rate Your Visit",
+        "rateVisitDesc": "How was your experience at LuxeCuts Studio? Leave a review!",
+        "reminder": "Reminder",
+        "reminderDesc": "Your appointment is tomorrow at 2:30 PM. Don't forget!",
+        "newService": "New Service Available",
+        "newServiceDesc": "Check out our new Hair Spa treatment with premium products!",
+        "pointsEarned": "Points Earned!",
+        "pointsEarnedDesc": "You earned 50 reward points from your last visit. Total: 1420 points"
+      }
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Manage your account settings",
+      "language": "Language",
+      "languageValue": "English",
+      "currency": "Currency",
+      "currencyValue": "USD ($)",
+      "version": "Version",
+      "privacyPolicy": "Privacy Policy",
+      "privacyPolicyDesc": "Read our privacy terms",
+      "termsOfService": "Terms of Service",
+      "termsOfServiceDesc": "View terms & conditions"
+    },
+    "editProfileModal": {
+      "title": "Edit Profile",
+      "subtitle": "Update your personal information",
+      "fullName": "Full Name",
+      "emailAddress": "Email Address",
+      "phoneNumber": "Phone Number",
+      "uploadHint": "Click camera icon to upload photo",
+      "cancel": "Cancel",
+      "saveChanges": "Save Changes",
+      "imageTypeError": "Please select an image file",
+      "imageSizeError": "Image size should be less than 5MB"
+    },
+    "bookingsData": {
+      "service1": "Haircut & Beard",
+      "service2": "Hair Color",
+      "service3": "Premium Package",
+      "service4": "Beard Styling",
+      "stylist1": "John Smith",
+      "stylist2": "Sarah Johnson",
+      "stylist3": "Mike Wilson"
+    },
+    "favoritesData": {
+      "name1": "Premium Haircut",
+      "name2": "Beard Trim",
+      "name3": "Hair Spa",
+      "name4": "Hair Color"
+    },
+    "historyData": {
+      "service1": "Classic Haircut",
+      "service2": "Beard Trim",
+      "service3": "Premium Package",
+      "service4": "Hair Spa"
+    },
+    "rewardsData": {
+      "title1": "Free Beard Trim",
+      "title2": "20% Off Haircut",
+      "title3": "Free Hair Spa"
+    }
+  }
+}

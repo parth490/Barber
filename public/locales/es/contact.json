@@ -1,0 +1,75 @@
+{
+  "contact": {
+    "pageTitle": "Contacto",
+    "pageSubtitle": "Ponte en contacto con nosotros",
+    "badge": "Contáctanos",
+    "heroSubtitle": "¿Tienes preguntas sobre nuestros servicios? ¿Quieres reservar una cita? Nos encantaría saber de ti.",
+    "contactInfo": {
+      "callUs": "Llámanos",
+      "callValue": "+1 (555) 123-4567",
+      "callSubtext": "Lun-Sáb 9am-8pm",
+      "emailUs": "Escríbenos",
+      "emailValue": "hello@luxecuts.com",
+      "emailSubtext": "Respondemos en 24 horas",
+      "visitUs": "Visítanos",
+      "visitValue": "123 Calle Collins",
+      "visitSubtext": "Nueva York, NY 10001",
+      "workingHours": "Horario de Trabajo",
+      "hoursValue": "Lun - Sáb: 9AM - 8PM",
+      "hoursSubtext": "Domingo: 10AM - 6PM"
+    },
+    "subjects": {
+      "booking": "Reservar una Cita",
+      "inquiry": "Consulta General",
+      "feedback": "Comentarios",
+      "partnership": "Asociación",
+      "careers": "Carreras"
+    },
+    "selectSubject": "Seleccionar Asunto",
+    "select": "Seleccionar",
+    "form": {
+      "title": "Envíanos un Mensaje",
+      "subtitle": "Completa el formulario a continuación y te responderemos pronto.",
+      "yourName": "Tu Nombre",
+      "emailAddress": "Correo Electrónico",
+      "phoneNumber": "Número de Teléfono",
+      "subject": "Asunto",
+      "yourMessage": "Tu Mensaje",
+      "sendButton": "Enviar Mensaje",
+      "sending": "Enviando..."
+    },
+    "success": {
+      "title": "¡Mensaje Enviado!",
+      "message": "Gracias por contactarnos. Te responderemos dentro de 24 horas."
+    },
+    "map": {
+      "locationMap": "Mapa de Ubicación",
+      "studioName": "Estudio LuxeCuts",
+      "address": "123 Calle Collins, Nueva York",
+      "openMaps": "Abrir Mapa"
+    },
+    "social": {
+      "followUs": "Síguenos",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "twitter": "Twitter",
+      "whatsapp": "WhatsApp",
+      "followers": "Seguidores",
+      "chat": "Chat"
+    },
+    "quickContact": {
+      "title": "¿Necesitas Ayuda Inmediata?",
+      "subtitle": "Llámanos directamente para asistencia rápida"
+    },
+    "faqs": {
+      "q1": "¿Cómo reservo una cita?",
+      "a1": "Puedes reservar a través de nuestro sitio web, aplicación móvil o llamándonos directamente. También aceptamos visitas sin cita según disponibilidad.",
+      "q2": "¿Cuáles son sus métodos de pago?",
+      "a2": "Aceptamos efectivo, tarjetas de crédito/débito y pagos móviles incluyendo Apple Pay y Google Pay.",
+      "q3": "¿Ofrecen servicios a domicilio?",
+      "a3": "¡Sí! Ofrecemos servicio premium a domicilio para tratamientos seleccionados. Contáctanos para más información sobre disponibilidad y precios.",
+      "q4": "¿Cuál es su política de cancelación?",
+      "a4": "Por favor cancela con al menos 24 horas de anticipación. Las cancelaciones tardías pueden estar sujetas a un cargo."
+    }
+  }
+}

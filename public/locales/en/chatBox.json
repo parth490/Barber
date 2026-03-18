@@ -1,0 +1,33 @@
+{
+  "ChatBox": {
+    "title": "ChatBot",
+    "status": "Online",
+    "today": "Today",
+    "inputPlaceholder": "Type a message",
+    "tooltip": "Chat with us",
+    "initialMessage": "Hi there 👋 I'm your assistant! How can I help you today?",
+    "quickActions": {
+      "bookAppointment": "Book Appointment",
+      "services": "Services",
+      "pricing": "Pricing",
+      "location": "Location"
+    },
+    "quickMessages": {
+      "bookAppointment": "I want to book an appointment",
+      "services": "What services do you offer?",
+      "pricing": "What are your prices?",
+      "location": "Where are you located?"
+    },
+    "responses": {
+      "booking": "I'd be happy to help you book an appointment! 📅 Please visit our Booking page or tell me which service you're interested in.",
+      "pricing": "Our pricing varies by service. Haircuts start at $25, Makeup from $50, and Spa services from $40. Would you like more details on any specific service?",
+      "hours": "We're open Monday-Friday: 9AM-8PM, Saturday: 9AM-6PM, and Sunday: 10AM-4PM. 🕐",
+      "location": "We're located at 123 Beauty Street, Downtown. You can find us on the Explore page with directions! 📍",
+      "services": "We offer a variety of services including: 💇 Haircuts, 💄 Makeup, 💅 Pedicure, 🧖 Facial, and 💆 Massage. Which one interests you?",
+      "greeting": "Hello! 👋 How can I assist you today? Feel free to ask about our services, pricing, or booking an appointment.",
+      "thanks": "You're welcome! 😊 Is there anything else I can help you with?",
+      "goodbye": "Goodbye! Have a wonderful day! ✨ Feel free to chat anytime you need assistance.",
+      "default": "Thanks for your message! For specific inquiries, please contact our support team or visit our FAQ page. Is there anything specific I can help you with? 🤔"
+    }
+  }
+}

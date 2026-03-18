@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "Accueil",
+    "explore": "Explorer",
+    "services": "Services",
+    "booking": "Réservation",
+    "contactUs": "Nous contacter",
+    "aboutUs": "À propos",
+    "faqs": "FAQ",
+    "privacyPolicy": "Politique de confidentialité",
+    "pages": "Pages",
+    "topRated": "Les mieux notés",
+    "profile": "Profil",
+    "notification": "Notifications",
+    "logout": "Déconnexion",
+    "login": "Connexion",
+    "searchPlaceholder": "Rechercher des services, salons..."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "new": "Nouveau",
+    "noNotifications": "Aucune notification",
+    "viewAll": "Voir toutes les notifications",
+    "viewMore": "Voir plus ({{count}})",
+    "items": {
+      "purchasePlan": "Félicitations ! Vous avez acheté le forfait standard avec succès.",
+      "newMovie": "Nouveau film : Beyond Borders",
+      "subscriptionExpire": "Votre abonnement expirera dans 3 jours",
+      "newSeries": "Nouvelle série : Stranger Things S5",
+      "weekendSpecial": "Spécial week-end : 50% de réduction sur le forfait Premium",
+      "watchlistUpdated": "Votre liste de lecture a été mise à jour"
+    },
+    "times": {
+      "minsAgo": "Il y a {{count}} minutes",
+      "hourAgo": "Il y a {{count}} heure",
+      "hoursAgo": "Il y a {{count}} heures",
+      "dayAgo": "Il y a {{count}} jour",
+      "daysAgo": "Il y a {{count}} jours"
+    }
+  },
+  "footer": {
+    "aboutTitle": "À propos du salon de coiffure",
+    "aboutDescription": "Services de coiffure premium, styles modernes et expérience de toilettage professionnelle.",
+    "pagesTitle": "Pages",
+    "legalTitle": "Légal",
+    "contactTitle": "Contact",
+    "copyright": "© {{year}} Salon de coiffure. Tous droits réservés."
+  }
+}

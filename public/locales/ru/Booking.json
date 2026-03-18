@@ -1,0 +1,126 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "Записаться на приём",
+      "subtitle": "Завершите бронирование за несколько простых шагов"
+    },
+    "steps": {
+      "services": "Услуги",
+      "dateTime": "Дата и время",
+      "payment": "Оплата",
+      "confirm": "Подтвердить"
+    },
+    "serviceTabs": {
+      "men": "Мужчины",
+      "women": "Женщины",
+      "kids": "Дети"
+    },
+    "services": {
+      "haircut": "Стрижка",
+      "beardTrim": "Стрижка бороды",
+      "hairColor": "Окрашивание волос",
+      "headMassage": "Массаж головы",
+      "facial": "Уход за лицом",
+      "hairSpa": "Спа для волос",
+      "spickHair": "Элегантная укладка",
+      "haircutStyling": "Стрижка и укладка",
+      "nailArt": "Нейл-арт",
+      "manicure": "Маникюр",
+      "pedicure": "Педикюр",
+      "massage": "Массаж",
+      "kidsHaircut": "Детская стрижка",
+      "kidsHairStyling": "Детская укладка",
+      "kidsSpa": "Детское спа",
+      "kidsHairColor": "Детское окрашивание"
+    },
+    "categories": {
+      "hair": "Волосы",
+      "body": "Тело",
+      "skin": "Кожа",
+      "nails": "Ногти"
+    },
+    "selectServices": {
+      "title": "Выберите услуги",
+      "subtitle": "Выберите услуги, которые хотите забронировать",
+      "selected": "выбрано",
+      "noServices": "В этой категории нет доступных услуг",
+      "selectedServices": "Выбранные услуги:"
+    },
+    "dateTime": {
+      "title": "Выберите дату и время",
+      "subtitle": "Выберите предпочтительное время записи",
+      "availableSlots": "Доступные временные слоты",
+      "selectDateFirst": "Пожалуйста, сначала выберите дату",
+      "available": "Доступно",
+      "selectedLabel": "Выбрано",
+      "booked": "Забронировано"
+    },
+    "calendar": {
+      "months": ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"],
+      "days": ["Вс", "Пн", "Вт", "Ср", "Чт", "Пт", "Сб"]
+    },
+    "payment": {
+      "title": "Способ оплаты",
+      "subtitle": "Выберите способ оплаты",
+      "popular": "Популярный",
+      "methods": {
+        "card": "Кредитная/дебетовая карта",
+        "cardDesc": "Visa, Mastercard, Amex",
+        "paypal": "PayPal",
+        "paypalDesc": "Быстрый и безопасный платёж",
+        "apple": "Apple Pay",
+        "appleDesc": "Оплата через Touch ID",
+        "google": "Google Pay",
+        "googleDesc": "Быстрая оплата",
+        "bank": "Банковский перевод",
+        "bankDesc": "Прямой банковский платёж"
+      },
+      "cardForm": {
+        "securePayment": "Безопасный платёж через Stripe",
+        "cardNumber": "Номер карты",
+        "nameOnCard": "Имя на карте",
+        "expiryDate": "Срок действия",
+        "cvv": "CVV",
+        "saveCard": "Сохранить карту для будущих платежей"
+      }
+    },
+    "promo": {
+      "title": "Промокод",
+      "placeholder": "Введите промокод",
+      "apply": "Применить",
+      "invalidCode": "Недействительный промокод",
+      "firstBooking": "Скидка на первое бронирование",
+      "flatOff": "Скидка $10"
+    },
+    "orderSummary": {
+      "title": "Сводка заказа",
+      "noServices": "Услуги не выбраны",
+      "subtotal": "Подитог",
+      "discount": "Скидка",
+      "tax": "Налог (10%)",
+      "total": "Итого",
+      "clearAll": "Удалить все услуги"
+    },
+    "confirmation": {
+      "title": "Бронирование подтверждено!",
+      "subtitle": "Ваша запись успешно оформлена",
+      "bookingId": "ID бронирования",
+      "appointmentDetails": "Детали записи",
+      "date": "Дата",
+      "time": "Время",
+      "location": "Местоположение",
+      "salonName": "LuxeCuts Studio",
+      "salonAddress": "84 Green Square, Collins street, NYC",
+      "viewBookings": "Мои бронирования",
+      "backToHome": "На главную"
+    },
+    "navigation": {
+      "back": "Назад",
+      "continue": "Продолжить",
+      "step": "Шаг",
+      "of": "из",
+      "processing": "Обработка...",
+      "confirmPay": "Подтвердить и оплатить"
+    }
+  }
+}

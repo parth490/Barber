@@ -1,0 +1,19 @@
+{
+  "StylistModal": {
+    "rating": "التقييم",
+    "reviews": "المراجعات",
+    "yearsExp": "سنوات الخبرة",
+    "about": "معلومات عنا",
+    "aboutDescription": "هو {role} ماهر للغاية مع {experience} من الخبرة في صناعة التجميل. معروف بالاهتمام الاستثنائي بالتفاصيل وإنشاء إطلالات مخصصة تعزز الميزات الفريدة لكل عميل.",
+    "specialties": "التخصصات",
+    "availability": "التوفر",
+    "workingDays": "أيام العمل",
+    "workingDaysValue": "الإثنين - السبت",
+    "workingHours": "ساعات العمل",
+    "workingHoursValue": "9:00 صباحاً - 8:00 مساءً",
+    "recentReviews": "المراجعات الأخيرة",
+    "happyCustomer": "عميل سعيد",
+    "reviewComment": "خدمة مذهلة! {name} موهوب ومحترف بشكل لا يصدق.",
+    "bookNow": "احجز الآن"
+  }
+}

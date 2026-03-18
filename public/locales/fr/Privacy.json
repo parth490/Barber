@@ -1,0 +1,176 @@
+{
+  "Booking": {
+    "hero": {
+      "badge": "Votre confiance, notre priorité",
+      "subtitle": "Dans notre salon de coiffure, votre vie privée est aussi importante que votre dégradé parfait. Nous nous engageons à protéger vos informations personnelles et à être transparents sur la façon dont nous les utilisons.",
+      "lastUpdated": "15 janvier 2026",
+      "readTime": "5 min de lecture"
+    },
+    "trustIndicators": [
+      {
+        "title": "Sécurité bancaire",
+        "description": "Chiffrement SSL 256 bits"
+      },
+      {
+        "title": "Transparence totale",
+        "description": "Pratiques claires et honnêtes"
+      },
+      {
+        "title": "Vous avez le contrôle",
+        "description": "Gérez vos données à tout moment"
+      },
+      {
+        "title": "Jamais vendu",
+        "description": "Vos données restent privées"
+      }
+    ],
+    "barberNote": {
+      "title": "Un mot de notre chaise",
+      "content": "\"Ce qui se passe dans le fauteuil du barbier, reste dans le fauteuil du barbier.\" Ce n'est pas seulement une question de conversations - c'est aussi une question de vos données. Nous avons construit notre système de réservation avec le même soin que nous mettons dans chaque coupe : précision, confiance et respect pour vous."
+    },
+    "privacySections": [
+      {
+        "id": "information-collection",
+        "title": "Informations que nous collectons",
+        "pointsCovered": "{{count}} points couverts",
+        "content": [
+          {
+            "subtitle": "Détails personnels",
+            "text": "Lorsque vous réservez un rendez-vous ou créez un compte, nous collectons votre nom, numéro de téléphone, adresse e-mail et photo de profil (facultatif). Cela aide nos barbiers à vous reconnaître et à fournir un service personnalisé."
+          },
+          {
+            "subtitle": "Préférences de toilettage",
+            "text": "Nous stockons vos styles de coupe préférés, préférences de barbe, barbier favori, allergies aux produits et instructions spéciales. Cela garantit que vous obtenez la coupe parfaite à chaque fois sans vous répéter."
+          },
+          {
+            "subtitle": "Historique des rendez-vous",
+            "text": "Nous conservons les enregistrements de vos rendez-vous passés, services reçus et historique de paiement. Cela nous aide à suivre votre parcours de toilettage et à offrir des récompenses de fidélité."
+          },
+          {
+            "subtitle": "Photos et références de style",
+            "text": "Avec votre permission, nous pouvons prendre des photos avant/après de vos coupes pour votre historique de style personnel. Les images de référence que vous partagez pour les styles souhaités sont stockées en toute sécurité dans votre profil."
+          }
+        ]
+      },
+      {
+        "id": "information-use",
+        "title": "Comment nous utilisons vos informations",
+        "pointsCovered": "{{count}} points couverts",
+        "content": [
+          {
+            "subtitle": "Gestion des rendez-vous",
+            "text": "Nous utilisons vos coordonnées pour envoyer des confirmations de réservation, des rappels de rendez-vous par SMS/e-mail et des notifications si votre barbier est en retard ou s'il y a des changements d'horaire."
+          },
+          {
+            "subtitle": "Toilettage personnalisé",
+            "text": "Vos préférences de style et votre historique aident nos barbiers à se préparer pour votre visite, à recommander de nouveaux styles et à assurer la cohérence entre les rendez-vous - même si vous voyez un barbier différent."
+          },
+          {
+            "subtitle": "Fidélité et récompenses",
+            "text": "Nous suivons vos visites pour calculer les points de fidélité, les réductions d'anniversaire et les offres exclusives pour les membres. Plus vous visitez, plus vous économisez !"
+          },
+          {
+            "subtitle": "Amélioration du service",
+            "text": "Les commentaires et évaluations que vous fournissez nous aident à former nos barbiers, à améliorer nos services et à maintenir les normes élevées que vous attendez de nous."
+          }
+        ]
+      },
+      {
+        "id": "data-protection",
+        "title": "Protection des données et sécurité",
+        "pointsCovered": "{{count}} points couverts",
+        "content": [
+          {
+            "subtitle": "Paiements sécurisés",
+            "text": "Toutes les transactions de paiement sont traitées via des passerelles de paiement cryptées conformes PCI. Nous ne stockons jamais votre numéro de carte de crédit complet sur nos serveurs - seulement un jeton sécurisé pour les cartes enregistrées."
+          },
+          {
+            "subtitle": "Confidentialité des photos",
+            "text": "Toutes les photos prises dans notre salon de coiffure sont stockées en toute sécurité et ne sont jamais partagées publiquement sans votre consentement écrit explicite. Vous pouvez demander la suppression de vos photos à tout moment."
+          },
+          {
+            "subtitle": "Formation du personnel",
+            "text": "Tous nos barbiers et notre personnel sont formés à la protection des données et à la confidentialité. Ce qui se passe dans le fauteuil du barbier reste dans le fauteuil du barbier - y compris vos conversations."
+          },
+          {
+            "subtitle": "Systèmes sécurisés",
+            "text": "Notre système de réservation utilise un chiffrement SSL 256 bits de niveau bancaire. Des audits de sécurité réguliers garantissent que vos informations personnelles restent protégées contre tout accès non autorisé."
+          }
+        ]
+      },
+      {
+        "id": "data-sharing",
+        "title": "Partage d'informations",
+        "pointsCovered": "{{count}} points couverts",
+        "content": [
+          {
+            "subtitle": "Nous ne vendons jamais vos données",
+            "text": "Vos informations personnelles ne sont jamais vendues à des tiers. Point final. Votre confiance signifie plus pour nous que n'importe quel montant d'argent."
+          },
+          {
+            "subtitle": "Fournisseurs de services",
+            "text": "Nous partageons des données limitées avec des partenaires de confiance qui nous aident à opérer : processeurs de paiement (Stripe/Square), fournisseurs de SMS pour les rappels et services de messagerie. Ils sont liés par des accords de confidentialité stricts."
+          },
+          {
+            "subtitle": "Fonctionnalités des réseaux sociaux",
+            "text": "Si vous choisissez de partager votre nouvelle coupe sur les réseaux sociaux via notre application, seules les informations que vous sélectionnez explicitement seront partagées. C'est toujours facultatif et sous votre contrôle."
+          },
+          {
+            "subtitle": "Exigences légales",
+            "text": "Nous ne pouvons divulguer des informations que lorsque la loi l'exige ou pour protéger la sécurité de nos clients, de notre personnel et de notre entreprise."
+          }
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies et suivi",
+        "pointsCovered": "{{count}} points couverts",
+        "content": [
+          {
+            "subtitle": "Cookies essentiels",
+            "text": "Requis pour que le système de réservation fonctionne - vous garder connecté, mémoriser votre créneau horaire sélectionné et traiter les rendez-vous en toute sécurité."
+          },
+          {
+            "subtitle": "Cookies de préférence",
+            "text": "Mémorisez votre barbier préféré, votre emplacement préféré et vos paramètres d'affichage afin que vous n'ayez pas à les sélectionner à chaque fois que vous réservez."
+          },
+          {
+            "subtitle": "Analyses",
+            "text": "Nous aident à comprendre quels services sont les plus populaires, les heures de pointe de réservation et comment améliorer votre expérience. Ces données sont anonymisées et agrégées."
+          },
+          {
+            "subtitle": "Votre contrôle",
+            "text": "Vous pouvez gérer les préférences de cookies dans les paramètres de votre navigateur. La désactivation des cookies non essentiels n'affectera pas votre capacité à réserver des rendez-vous."
+          }
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "Vos droits et choix",
+        "pointsCovered": "{{count}} points couverts",
+        "content": [
+          {
+            "subtitle": "Accédez à vos données",
+            "text": "Demandez une copie complète de toutes les données personnelles que nous détenons à votre sujet, y compris l'historique des rendez-vous, les préférences et toutes les photos - livrées dans les 30 jours."
+          },
+          {
+            "subtitle": "Mettre à jour les informations",
+            "text": "Gardez votre profil à jour via l'application ou demandez à n'importe quel membre du personnel de mettre à jour vos détails. Des informations précises signifient un meilleur service."
+          },
+          {
+            "subtitle": "Supprimer votre compte",
+            "text": "Demandez la suppression complète de votre compte et de toutes les données associées. Vous nous manquerez, mais nous respectons votre choix. Certains enregistrements peuvent être conservés à des fins légales/fiscales."
+          },
+          {
+            "subtitle": "Désabonnement marketing",
+            "text": "Désabonnez-vous des messages promotionnels à tout moment tout en continuant à recevoir des rappels de rendez-vous essentiels. Cliquez simplement sur \"se désabonner\" ou envoyez STOP par SMS."
+          }
+        ]
+      }
+    ],
+    "policyUpdates": {
+      "title": "Mises à jour de la politique",
+      "content": "Nous pouvons mettre à jour cette politique de confidentialité au fur et à mesure que nos services évoluent ou que les réglementations changent. Lorsque nous apportons des modifications importantes, nous vous en informerons par e-mail ou via notre application. La date \"Dernière mise à jour\" en haut reflète toujours la version actuelle."
+    }
+  }
+}

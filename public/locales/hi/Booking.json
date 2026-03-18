@@ -1,0 +1,126 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "अपॉइंटमेंट बुक करें",
+      "subtitle": "कुछ सरल चरणों में अपनी बुकिंग पूरी करें"
+    },
+    "steps": {
+      "services": "सेवाएँ",
+      "dateTime": "दिनांक और समय",
+      "payment": "भुगतान",
+      "confirm": "पुष्टि करें"
+    },
+    "serviceTabs": {
+      "men": "पुरुष",
+      "women": "महिला",
+      "kids": "बच्चे"
+    },
+    "services": {
+      "haircut": "बाल कटवाना",
+      "beardTrim": "दाढ़ी ट्रिम",
+      "hairColor": "बालों का रंग",
+      "headMassage": "सिर की मालिश",
+      "facial": "फेशियल",
+      "hairSpa": "हेयर स्पा",
+      "spickHair": "स्टाइलिश बाल",
+      "haircutStyling": "बाल कटवाना और स्टाइलिंग",
+      "nailArt": "नेल आर्ट",
+      "manicure": "मैनीक्योर",
+      "pedicure": "पेडीक्योर",
+      "massage": "मालिश",
+      "kidsHaircut": "बच्चों के बाल कटवाना",
+      "kidsHairStyling": "बच्चों की हेयर स्टाइलिंग",
+      "kidsSpa": "बच्चों का स्पा",
+      "kidsHairColor": "बच्चों के बालों का रंग"
+    },
+    "categories": {
+      "hair": "बाल",
+      "body": "शरीर",
+      "skin": "त्वचा",
+      "nails": "नाखून"
+    },
+    "selectServices": {
+      "title": "सेवाएँ चुनें",
+      "subtitle": "वे सेवाएँ चुनें जो आप बुक करना चाहते हैं",
+      "selected": "चयनित",
+      "noServices": "इस श्रेणी में कोई सेवा उपलब्ध नहीं है",
+      "selectedServices": "चयनित सेवाएँ:"
+    },
+    "dateTime": {
+      "title": "दिनांक और समय चुनें",
+      "subtitle": "अपना पसंदीदा अपॉइंटमेंट स्लॉट चुनें",
+      "availableSlots": "उपलब्ध समय स्लॉट",
+      "selectDateFirst": "कृपया पहले एक तारीख चुनें",
+      "available": "उपलब्ध",
+      "selectedLabel": "चयनित",
+      "booked": "बुक किया गया"
+    },
+    "calendar": {
+      "months": ["जनवरी", "फरवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"],
+      "days": ["रवि", "सोम", "मंगल", "बुध", "गुरु", "शुक्र", "शनि"]
+    },
+    "payment": {
+      "title": "भुगतान विधि",
+      "subtitle": "चुनें कि आप कैसे भुगतान करना चाहते हैं",
+      "popular": "लोकप्रिय",
+      "methods": {
+        "card": "क्रेडिट/डेबिट कार्ड",
+        "cardDesc": "वीसा, मास्टरकार्ड, एमेक्स",
+        "paypal": "पेपैल",
+        "paypalDesc": "तेज़ और सुरक्षित भुगतान",
+        "apple": "एप्पल पे",
+        "appleDesc": "टच आईडी से भुगतान करें",
+        "google": "गूगल पे",
+        "googleDesc": "त्वरित चेकआउट",
+        "bank": "बैंक ट्रांसफर",
+        "bankDesc": "सीधा बैंक भुगतान"
+      },
+      "cardForm": {
+        "securePayment": "स्ट्राइप द्वारा संचालित सुरक्षित भुगतान",
+        "cardNumber": "कार्ड नंबर",
+        "nameOnCard": "कार्ड पर नाम",
+        "expiryDate": "समाप्ति तिथि",
+        "cvv": "सीवीवी",
+        "saveCard": "भविष्य के भुगतान के लिए कार्ड सहेजें"
+      }
+    },
+    "promo": {
+      "title": "प्रोमो कोड",
+      "placeholder": "प्रोमो कोड दर्ज करें",
+      "apply": "लागू करें",
+      "invalidCode": "अमान्य प्रोमो कोड",
+      "firstBooking": "पहली बुकिंग पर छूट",
+      "flatOff": "$10 की सीधी छूट"
+    },
+    "orderSummary": {
+      "title": "ऑर्डर सारांश",
+      "noServices": "कोई सेवा चयनित नहीं",
+      "subtotal": "उप-योग",
+      "discount": "छूट",
+      "tax": "कर (10%)",
+      "total": "कुल",
+      "clearAll": "सभी सेवाएँ हटाएँ"
+    },
+    "confirmation": {
+      "title": "बुकिंग की पुष्टि हो गई!",
+      "subtitle": "आपका अपॉइंटमेंट सफलतापूर्वक बुक हो गया है",
+      "bookingId": "बुकिंग आईडी",
+      "appointmentDetails": "अपॉइंटमेंट विवरण",
+      "date": "दिनांक",
+      "time": "समय",
+      "location": "स्थान",
+      "salonName": "LuxeCuts Studio",
+      "salonAddress": "84 Green Square, Collins street, NYC",
+      "viewBookings": "मेरी बुकिंग देखें",
+      "backToHome": "होम पर वापस जाएँ"
+    },
+    "navigation": {
+      "back": "वापस",
+      "continue": "जारी रखें",
+      "step": "चरण",
+      "of": "का",
+      "processing": "प्रोसेसिंग...",
+      "confirmPay": "पुष्टि करें और भुगतान करें"
+    }
+  }
+}

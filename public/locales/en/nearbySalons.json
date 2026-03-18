@@ -1,0 +1,46 @@
+{
+  "title": "Nearby Salons",
+  "seeAll": "See All",
+  "status": {
+    "open": "Open",
+    "close": "Closed"
+  },
+  "salons": {
+    "maisonGlamour": {
+      "name": "Maison de Glamour",
+      "location": "Collins Street, New York",
+      "rating": 4.5,
+      "distance": "1.5 km"
+    },
+    "glowCraftStudio": {
+      "name": "Glow Craft Studio",
+      "location": "Madison Avenue, New York",
+      "rating": 4.8,
+      "distance": "2.0 km"
+    },
+    "styleHub": {
+      "name": "Style Hub Beauty",
+      "location": "Park Avenue, New York",
+      "rating": 4.7,
+      "distance": "0.8 km"
+    },
+    "eleganceSpa": {
+      "name": "Elegance Spa",
+      "location": "Broadway, New York",
+      "rating": 4.9,
+      "distance": "3.2 km"
+    },
+    "primeCuts": {
+      "name": "Prime Cuts",
+      "location": "5th Avenue, New York",
+      "rating": 4.6,
+      "distance": "1.8 km"
+    },
+    "glamourHouse": {
+      "name": "Glamour House",
+      "location": "Lexington Avenue, New York",
+      "rating": 4.4,
+      "distance": "2.5 km"
+    }
+  }
+}

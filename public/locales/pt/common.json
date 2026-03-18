@@ -1,0 +1,23 @@
+{
+  "buttons": {
+    "bookNow": "Reservar agora",
+    "learnMore": "Saiba mais",
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "viewAll": "Ver tudo",
+    "seeMore": "Ver mais"
+  },
+  "form": {
+    "required": "Este campo é obrigatório",
+    "invalidEmail": "Endereço de e-mail inválido",
+    "passwordMismatch": "As senhas não coincidem"
+  },
+  "messages": {
+    "success": "Sucesso!",
+    "error": "Algo deu errado",
+    "loading": "Carregando..."
+  }
+}

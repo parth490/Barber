@@ -1,0 +1,10 @@
+{
+  "ReviewModal": {
+    "title": "اپنے تجربے کی درجہ بندی کریں",
+    "feedbackLabel": "رائے",
+    "feedbackPlaceholder": "یہاں اپنی رائے لکھیں...",
+    "submitButton": "جمع کریں",
+    "submitting": "جمع ہو رہا ہے...",
+    "selectRatingAlert": "براہ کرم ایک درجہ بندی منتخب کریں"
+  }
+}

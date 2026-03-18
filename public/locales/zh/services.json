@@ -1,0 +1,104 @@
+{
+  "servicesContent": {
+  "pageTitle": "服务",
+  "pageSubtitle": "探索我们的优质理发服务系列",
+  "heading": "服务",
+  "back": "返回",
+  "premiumGrooming": "高端美容",
+  "selectYourService": "选择您的服务",
+  "selectStyle": "选择风格",
+  "findYourSalon": "寻找您的沙龙",
+  "nearbySalonsTitle": "附近沙龙",
+  "searchPlaceholder": "搜索沙龙...",
+  "salonsFound": "找到 {{count}} 家沙龙",
+  "noSalonsFound": "未找到沙龙",
+  "tryAdjustingFilters": "尝试调整您的筛选条件",
+  "clearAllFilters": "清除所有筛选",
+  "open": "营业中",
+  "closed": "已关闭",
+  "bookNow": "立即预约",
+  "bookService": "预约服务",
+  "offeredBy": "提供者",
+  "openStatus": "营业中",
+  "serviceDescription": "一款整洁、低维护的发型，两侧短发，顶部略带纹理。适合所有脸型的干净现代造型，每天都很容易打理。",
+  "categories": {
+    "haircut": "理发",
+    "shaving": "剃须",
+    "skincare": "护肤",
+    "nail": "美甲服务",
+    "makeup": "化妆",
+    "massage": "按摩",
+    "waxing": "蜜蜡脱毛",
+    "hair-treatment": "头发护理",
+    "waxing2": "蜜蜡脱毛",
+    "Hair Treatment": "头发护理",
+    "Spa": "水疗",
+    "Other Services": "其他服务"
+  },
+  "serviceTypes": {
+    "women": "女士",
+    "men": "男士",
+    "kids": "儿童"
+  },
+  "styles": {
+    "straightCut": "直剪",
+    "layerCut": "层次剪",
+    "featherCut": "羽毛剪",
+    "wolfCut": "狼尾剪",
+    "stepCut": "阶梯剪",
+    "uCut": "U型剪",
+    "buzzCut": "板寸",
+    "fadeCut": "渐变剪",
+    "undercut": "底切",
+    "crewCut": "平头",
+    "pompadour": "庞巴度",
+    "quiff": "飞机头",
+    "classicCut": "经典剪",
+    "bowlCut": "锅盖头",
+    "spikyCut": "刺猬头",
+    "sidePart": "侧分",
+    "mohawk": "莫西干"
+  },
+  "filter": {
+    "title": "筛选",
+    "priceRange": "价格范围",
+    "distance": "距离",
+    "within1km": "1公里以内",
+    "within2km": "2公里以内",
+    "within5km": "5公里以内",
+    "salonType": "沙龙类型",
+    "unisex": "男女通用",
+    "men": "男士",
+    "women": "女士",
+    "rating": "评分",
+    "clearAll": "全部清除",
+    "apply": "应用"
+  },
+  "imageQuality": {
+    "title": "图片质量",
+    "lowDesc": "低质量 - 节省流量",
+    "mediumDesc": "中等质量",
+    "highDesc": "高质量",
+    "original": "原图",
+    "originalDesc": "最佳质量"
+  },
+  "salons": {
+    "luxeCuts": {
+      "name": "豪华剪发工作室",
+      "address": "柯林斯街，纽约"
+    },
+    "glowCraft": {
+      "name": "光彩工艺沙龙",
+      "address": "柯林斯街，纽约"
+    },
+    "styleHive": {
+      "name": "风格蜂巢工作室",
+      "address": "柯林斯街，纽约"
+    },
+    "novaCuts": {
+      "name": "新星剪发沙龙",
+      "address": "柯林斯街，纽约"
+    }
+  }
+  }
+}

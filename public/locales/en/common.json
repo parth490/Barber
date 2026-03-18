@@ -1,0 +1,23 @@
+{
+  "buttons": {
+    "bookNow": "Book Now",
+    "learnMore": "Learn More",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "viewAll": "View All",
+    "seeMore": "See More"
+  },
+  "form": {
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "passwordMismatch": "Passwords do not match"
+  },
+  "messages": {
+    "success": "Success!",
+    "error": "Something went wrong",
+    "loading": "Loading..."
+  }
+}

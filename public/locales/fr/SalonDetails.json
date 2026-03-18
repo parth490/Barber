@@ -1,0 +1,174 @@
+{
+  "SalonDetails": {
+    "tabs": {
+      "about": "À propos",
+      "service": "Services",
+      "package": "Forfaits",
+      "stylist": "Stylistes",
+      "gallery": "Galerie",
+      "review": "Avis"
+    },
+    "stats": {
+      "rating": "Note",
+      "reviews": "Avis",
+      "bookings": "Réservations",
+      "experience": "Expérience"
+    },
+    "quickActions": {
+      "callNow": "Appeler maintenant",
+      "message": "Message",
+      "getDirections": "Obtenir l'itinéraire",
+      "share": "Partager"
+    },
+    "days": {
+      "monday": "Lundi",
+      "tuesday": "Mardi",
+      "wednesday": "Mercredi",
+      "thursday": "Jeudi",
+      "friday": "Vendredi",
+      "saturday": "Samedi",
+      "sunday": "Dimanche",
+      "closed": "Fermé"
+    },
+    "sections": {
+      "aboutUs": "À propos de nous",
+      "awardsRecognition": "Prix et reconnaissance",
+      "customerReviews": "Avis des clients",
+      "workingHours": "Horaires d'ouverture",
+      "contactInfo": "Informations de contact",
+      "ourServices": "Nos services",
+      "specialPackages": "Forfaits spéciaux",
+      "meetOurStylists": "Rencontrez nos stylistes",
+      "photoGallery": "Galerie de photos"
+    },
+    "ui": {
+      "viewAll": "Voir tout",
+      "servicesAvailable": "services disponibles",
+      "packages": "forfaits",
+      "upTo25Off": "Jusqu'à 25% de réduction",
+      "cantFind": "Vous ne trouvez pas ce que vous cherchez?",
+      "createCustomDesc": "Créez votre propre forfait personnalisé avec les services dont vous avez besoin",
+      "createCustomPackage": "Créer un forfait personnalisé",
+      "expertProfessionals": "Des professionnels experts à votre service",
+      "photos": "Photos",
+      "viewImage": "Voir l'image",
+      "add": "Ajouter",
+      "mostPopular": "Le plus populaire",
+      "topRated": "Mieux noté",
+      "servicesIncluded": "Services inclus",
+      "save": "Économiser",
+      "from": "De",
+      "bookNow": "Réserver maintenant",
+      "startingFrom": "À partir de",
+      "bookingsCount": "réservations",
+      "viewProfile": "Voir le profil",
+      "experienceSuffix": "expérience",
+      "reviewsCount": "avis",
+      "popularTag": "⭐ Populaire",
+      "awards": "Prix",
+      "professionalGrooming": "Services de soins professionnels adaptés pour vous",
+      "saveMore": "Économisez davantage avec nos forfaits sélectionnés",
+      "takeLook": "Jetez un œil à notre travail et à notre ambiance",
+      "off": "RÉDUC"
+    },
+    "highlights": {
+      "verifiedBusiness": "Entreprise vérifiée",
+      "satisfaction": "98% de satisfaction",
+      "awardWinning": "Primé",
+      "premiumServices": "Services premium"
+    },
+    "salon": {
+      "name": "LuxeCuts Studio",
+      "tagline": "Où le style rencontre la perfection",
+      "description": "LuxeCuts Studio propose des coupes de cheveux élégantes, des soins de beauté et des services avec un soin expert et une sensation luxueuse et moderne. Notre équipe de professionnels expérimentés est dédiée à vous faire paraître et vous sentir au mieux de votre forme."
+    },
+    "awards": {
+      "award1": {
+        "title": "Prix d'excellence élite des salons",
+        "organization": "Comité des prix de style urbain",
+        "description": "Reconnaît LuxeCuts Studio pour sa qualité de service exceptionnelle, son style premium et sa satisfaction client de premier ordre constamment offerte."
+      },
+      "award2": {
+        "title": "Prix du meilleur studio de style moderne",
+        "organization": "Comité des prix de style urbain",
+        "description": "Reconnaît LuxeCuts Studio pour sa qualité de service exceptionnelle, son style premium et sa satisfaction client de premier ordre constamment offerte."
+      }
+    },
+    "services": {
+      "haircut": "Coupe de cheveux",
+      "nailArt": "Nail art",
+      "hairColor": "Coloration de cheveux",
+      "facial": "Soin du visage",
+      "hairSpa": "Spa capillaire",
+      "massage": "Massage"
+    },
+    "packages": {
+      "basicGrooming": "Soins de base",
+      "premiumPackage": "Forfait premium",
+      "deluxeExperience": "Expérience deluxe",
+      "bridalPackage": "Forfait mariée",
+      "spaRetreat": "Retraite spa",
+      "mensExecutive": "Exécutif masculin"
+    },
+    "packageServices": {
+      "haircut": "Coupe de cheveux",
+      "beardTrim": "Taille de barbe",
+      "facial": "Soin du visage",
+      "hairWash": "Lavage de cheveux",
+      "hairSpa": "Spa capillaire",
+      "massage": "Massage",
+      "makeup": "Maquillage",
+      "hairStyling": "Coiffure",
+      "manicure": "Manucure",
+      "pedicure": "Pédicure",
+      "fullBodyMassage": "Massage complet du corps",
+      "steamBath": "Bain de vapeur",
+      "headMassage": "Massage de la tête"
+    },
+    "stylists": {
+      "stylist1": {
+        "name": "John Smith",
+        "role": "Styliste principal"
+      },
+      "stylist2": {
+        "name": "Sarah Johnson",
+        "role": "Coloriste capillaire"
+      },
+      "stylist3": {
+        "name": "Mike Wilson",
+        "role": "Barbier"
+      },
+      "stylist4": {
+        "name": "Emily Davis",
+        "role": "Spécialiste spa"
+      }
+    },
+    "specialties": {
+      "haircut": "Coupe de cheveux",
+      "styling": "Coiffure",
+      "coloring": "Coloration",
+      "highlights": "Mèches",
+      "beard": "Barbe",
+      "shaving": "Rasage",
+      "facialSpecialty": "Soin du visage",
+      "massageSpecialty": "Massage"
+    },
+    "reviews": {
+      "review1": {
+        "name": "Michael Anderson",
+        "location": "États-Unis",
+        "comment": "Service exceptionnel! Les stylistes sont hautement qualifiés et l'atmosphère est incroyablement accueillante. Je viens ici depuis des mois et je repars toujours satisfait."
+      },
+      "review2": {
+        "name": "Sarah Martinez",
+        "location": "Canada",
+        "comment": "Meilleure expérience de salon que j'ai jamais eue! L'attention aux détails et le professionnalisme sont exceptionnels. Je recommande vivement leurs forfaits premium."
+      },
+      "review3": {
+        "name": "David Chen",
+        "location": "Royaume-Uni",
+        "comment": "Qualité et service incroyables! Le personnel est amical, compétent et se soucie vraiment de ses clients. Vaut chaque centime!"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "الصالونات القريبة",
+  "seeAll": "عرض الكل",
+  "status": {
+    "open": "مفتوح",
+    "close": "مغلق"
+  },
+  "salons": {
+    "maisonGlamour": {
+      "name": "ميزون دو جلامور",
+      "location": "شارع كولينز، نيويورك",
+      "rating": 4.5,
+      "distance": "1.5 كم"
+    },
+    "glowCraftStudio": {
+      "name": "استوديو جلو كرافت",
+      "location": "ماديسون افينيو، نيويورك",
+      "rating": 4.8,
+      "distance": "2.0 كم"
+    },
+    "styleHub": {
+      "name": "ستايل هاب بيوتي",
+      "location": "بارك افينيو، نيويورك",
+      "rating": 4.7,
+      "distance": "0.8 كم"
+    },
+    "eleganceSpa": {
+      "name": "سبا الأناقة",
+      "location": "برودواي، نيويورك",
+      "rating": 4.9,
+      "distance": "3.2 كم"
+    },
+    "primeCuts": {
+      "name": "برايم كاتس",
+      "location": "الجادة الخامسة، نيويورك",
+      "rating": 4.6,
+      "distance": "1.8 كم"
+    },
+    "glamourHouse": {
+      "name": "جلامور هاوس",
+      "location": "ليكسينغتون افينيو، نيويورك",
+      "rating": 4.4,
+      "distance": "2.5 كم"
+    }
+  }
+}

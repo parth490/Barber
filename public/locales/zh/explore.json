@@ -1,0 +1,68 @@
+{
+   "Explore": {
+  "pageTitle": "探索附近的沙龙",
+  "pageSubtitle": "找到您附近最好的沙龙",
+  "locationActive": "位置已激活",
+  "searchPlaceholder": "搜索服务、沙龙...",
+  "noSalonsFound": "未找到沙龙",
+  "bookNow": "立即预订",
+  "status": {
+    "open": "营业中",
+    "closed": "已关闭"
+  },
+  "locationBanner": {
+    "denied": {
+      "title": "位置访问被拒绝",
+      "description": "请在浏览器设置中启用位置访问以查找附近的沙龙。",
+      "button": "重试"
+    },
+    "loading": {
+      "title": "正在获取您的位置...",
+      "description": "请稍候，我们正在获取您的当前位置。"
+    },
+    "prompt": {
+      "title": "启用位置服务",
+      "description": "允许位置访问以发现您附近最好的沙龙。",
+      "button": "允许位置"
+    }
+  },
+  "serviceFilters": {
+    "all": "全部",
+    "haircut": "理发",
+    "makeup": "化妆",
+    "pedicure": "足部护理",
+    "massage": "按摩",
+    "hairColor": "染发"
+  },
+  "salons": {
+    "luxeCuts": {
+      "name": "奢华剪发工作室",
+      "address": "柯林斯街, 莫塔瓦拉查, 苏拉特"
+    },
+    "glamUnisex": {
+      "name": "魅力男女美发沙龙",
+      "address": "123 时尚大道, 市中心"
+    },
+    "richRoyal": {
+      "name": "富丽堂皇化妆美发",
+      "address": "456 美容大道, 中城"
+    },
+    "uniqueBeauty": {
+      "name": "独特美容中心",
+      "address": "789 魅力街, 上城"
+    },
+    "eliteCuts": {
+      "name": "精英剪发与造型",
+      "address": "567 高端巷, 市中心"
+    },
+    "serenitySpa": {
+      "name": "宁静水疗沙龙",
+      "address": "890 健康路, 绿色公园"
+    },
+    "urbanStyle": {
+      "name": "都市风格理发店",
+      "address": "234 时尚街, 西区"
+    }
+  }
+}
+}

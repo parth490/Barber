@@ -1,0 +1,42 @@
+{
+  "Messages": {
+    "pageTitle": "Mensagens",
+    "pageSubtitle": "Suas conversas com salões e estilistas",
+    "searchPlaceholder": "Pesquisar conversas...",
+    "noConversationsFound": "Nenhuma conversa encontrada",
+    "online": "Online",
+    "offline": "Offline",
+    "today": "Hoje",
+    "typePlaceholder": "Digite uma mensagem...",
+    "selectConversation": "Selecionar uma conversa",
+    "selectConversationDesc": "Escolha uma conversa da lista para começar a conversar com salões e estilistas",
+    "conversations": {
+      "name1": "Lunagariya Saxi",
+      "name2": "Christina",
+      "name3": "Estúdio LuxeCuts",
+      "name4": "Suporte Salão Glam",
+      "name5": "Equipe Elite Cuts",
+      "name6": "Sarah Mitchell",
+      "name7": "Suporte Urban Style",
+      "name8": "Equipe Bliss Beauty",
+      "conv1": "Ei, você está aí?",
+      "conv2": "Ei, você está aí?",
+      "conv3": "Seu agendamento está confirmado para amanhã às 15h",
+      "conv4": "Obrigado pela sua reserva!",
+      "conv5": "Temos uma oferta especial para você neste fim de semana!",
+      "conv6": "Obrigado pelo corte de cabelo incrível!",
+      "conv7": "Seu feedback foi recebido. Obrigado!",
+      "conv8": "Lembrete: Seu agendamento é em 2 horas"
+    },
+    "chatMessages": {
+      "msg1": "Olá Saxi",
+      "msg2": "Oi, como você está?",
+      "msg3": "Estou bem, obrigado! Eu queria confirmar seu agendamento para amanhã.",
+      "msg4": "Sim, estarei lá às 15h",
+      "msg5": "Perfeito! Reservamos o pacote de styling premium para você.",
+      "msg6": "Isso parece ótimo! Posso também adicionar um aparar de barba?",
+      "msg7": "Absolutamente! Adicionei o aparar de barba ao seu agendamento. O total será de $75.",
+      "msg8": "Perfeito, até amanhã então! 👍"
+    }
+  }
+}

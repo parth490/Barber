@@ -1,0 +1,43 @@
+{
+  "login": {
+    "slider": {
+      "slide1Title": "Bienvenido de nuevo",
+      "slide1Subtitle": "Continúa tu viaje con nosotros",
+      "slide2Title": "Servicios premium",
+      "slide2Subtitle": "Accede a funciones y beneficios exclusivos",
+      "slide3Title": "Experiencia sin interrupciones",
+      "slide3Subtitle": "Administra todas tus reservas en un solo lugar"
+    },
+    "topBar": {
+      "signUp": "Registrarse"
+    },
+    "form": {
+      "title": "¡Bienvenido de nuevo!",
+      "subtitle": "Inicia sesión para continuar tu viaje",
+      "mobile": "Número de teléfono",
+      "mobilePlaceholder": "Ingresa el número de teléfono",
+      "pleaseWait": "Por favor espera...",
+      "login": "Iniciar sesión"
+    },
+    "otp": {
+      "title": "Verificación OTP",
+      "subtitle": "Hemos enviado un código a",
+      "enterCode": "Ingresa el código de verificación",
+      "verifying": "Verificando...",
+      "verifyOtp": "Verificar OTP",
+      "back": "Atrás",
+      "resendIn": "Reenviar en",
+      "sending": "Enviando...",
+      "resendOtp": "Reenviar OTP"
+    },
+    "footer": {
+      "noAccount": "¿No tienes una cuenta?",
+      "signUp": "Registrarse"
+    },
+    "errors": {
+      "mobileRequired": "El número de teléfono es obligatorio",
+      "onlyNumbers": "Solo se permiten números",
+      "validNumber": "Ingresa un número válido de 10 dígitos"
+    }
+  }
+}

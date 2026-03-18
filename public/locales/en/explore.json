@@ -1,0 +1,68 @@
+{
+  "Explore": {
+    "pageTitle": "Explore Nearby Salons",
+    "pageSubtitle": "Find the best salons near your location",
+    "locationActive": "Location Active",
+    "searchPlaceholder": "Search Services, Salons...",
+    "noSalonsFound": "No salons found",
+    "bookNow": "Book Now",
+    "status": {
+      "open": "Open",
+      "closed": "Closed"
+    },
+    "locationBanner": {
+      "denied": {
+        "title": "Location Access Denied",
+        "description": "Please enable location access in your browser settings to find nearby salons.",
+        "button": "Try Again"
+      },
+      "loading": {
+        "title": "Getting Your Location...",
+        "description": "Please wait while we fetch your current location."
+      },
+      "prompt": {
+        "title": "Enable Location Services",
+        "description": "Allow location access to discover the best salons near you.",
+        "button": "Allow Location"
+      }
+    },
+    "serviceFilters": {
+      "all": "All",
+      "haircut": "Haircut",
+      "makeup": "Makeup",
+      "pedicure": "Pedicure",
+      "massage": "Massage",
+      "hairColor": "Hair Color"
+    },
+    "salons": {
+      "luxeCuts": {
+        "name": "LuxeCuts Studio",
+        "address": "Collins street, Mota varachha, Surat"
+      },
+      "glamUnisex": {
+        "name": "Glam Unisex Salon",
+        "address": "123 Fashion Ave, Downtown"
+      },
+      "richRoyal": {
+        "name": "Rich & Royal Makeup & Hair",
+        "address": "456 Beauty Blvd, Midtown"
+      },
+      "uniqueBeauty": {
+        "name": "The Unique Beauty Hub",
+        "address": "789 Glamour St, Uptown"
+      },
+      "eliteCuts": {
+        "name": "Elite Cuts & Styles",
+        "address": "567 Premium Lane, City Center"
+      },
+      "serenitySpa": {
+        "name": "Serenity Spa & Salon",
+        "address": "890 Wellness Road, Greenpark"
+      },
+      "urbanStyle": {
+        "name": "Urban Style Barbershop",
+        "address": "234 Trendy Street, Westside"
+      }
+    }
+  }
+}

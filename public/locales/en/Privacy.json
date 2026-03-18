@@ -1,0 +1,176 @@
+{
+  "Booking": {
+    "hero": {
+      "badge": "Your Trust, Our Priority",
+      "subtitle": "At our barbershop, your privacy is as important as your perfect fade. We're committed to protecting your personal information and being transparent about how we use it.",
+      "lastUpdated": "January 15, 2026",
+      "readTime": "5 min read"
+    },
+    "trustIndicators": [
+      {
+        "title": "Bank-Level Security",
+        "description": "256-bit SSL encryption"
+      },
+      {
+        "title": "Full Transparency",
+        "description": "Clear & honest practices"
+      },
+      {
+        "title": "You're In Control",
+        "description": "Manage your data anytime"
+      },
+      {
+        "title": "Never Sold",
+        "description": "Your data stays private"
+      }
+    ],
+    "barberNote": {
+      "title": "A Note From Our Chair",
+      "content": "\"What happens in the barber chair, stays in the barber chair.\" That's not just about conversations—it's about your data too. We've built our booking system with the same care we put into every haircut: precision, trust, and respect for you."
+    },
+    "privacySections": [
+      {
+        "id": "information-collection",
+        "title": "Information We Collect",
+        "pointsCovered": "{{count}} points covered",
+        "content": [
+          {
+            "subtitle": "Personal Details",
+            "text": "When you book an appointment or create an account, we collect your name, phone number, email address, and profile photo (optional). This helps our barbers recognize you and provide personalized service."
+          },
+          {
+            "subtitle": "Grooming Preferences",
+            "text": "We store your preferred haircut styles, beard preferences, favorite barber, product allergies, and any special instructions. This ensures you get the perfect cut every time without repeating yourself."
+          },
+          {
+            "subtitle": "Appointment History",
+            "text": "We keep records of your past appointments, services received, and payment history. This helps us track your grooming journey and offer loyalty rewards."
+          },
+          {
+            "subtitle": "Photos & Style References",
+            "text": "With your permission, we may take before/after photos of your haircuts for your personal style history. Reference images you share for desired styles are stored securely in your profile."
+          }
+        ]
+      },
+      {
+        "id": "information-use",
+        "title": "How We Use Your Information",
+        "pointsCovered": "{{count}} points covered",
+        "content": [
+          {
+            "subtitle": "Appointment Management",
+            "text": "We use your contact details to send booking confirmations, appointment reminders via SMS/email, and notifications if your barber is running late or if there are schedule changes."
+          },
+          {
+            "subtitle": "Personalized Grooming",
+            "text": "Your style preferences and history help our barbers prepare for your visit, recommend new styles, and ensure consistency across appointments—even if you see a different barber."
+          },
+          {
+            "subtitle": "Loyalty & Rewards",
+            "text": "We track your visits to calculate loyalty points, birthday discounts, and exclusive member offers. The more you visit, the more you save!"
+          },
+          {
+            "subtitle": "Service Improvement",
+            "text": "Feedback and ratings you provide help us train our barbers, improve our services, and maintain the high standards you expect from us."
+          }
+        ]
+      },
+      {
+        "id": "data-protection",
+        "title": "Data Protection & Security",
+        "pointsCovered": "{{count}} points covered",
+        "content": [
+          {
+            "subtitle": "Secure Payments",
+            "text": "All payment transactions are processed through encrypted, PCI-compliant payment gateways. We never store your full credit card number on our servers—only a secure token for saved cards."
+          },
+          {
+            "subtitle": "Photo Privacy",
+            "text": "Any photos taken at our barbershop are stored securely and never shared publicly without your explicit written consent. You can request deletion of your photos at any time."
+          },
+          {
+            "subtitle": "Staff Training",
+            "text": "All our barbers and staff are trained on data protection and confidentiality. What happens in the barber chair stays in the barber chair—including your conversations."
+          },
+          {
+            "subtitle": "Secure Systems",
+            "text": "Our booking system uses bank-level 256-bit SSL encryption. Regular security audits ensure your personal information remains protected from unauthorized access."
+          }
+        ]
+      },
+      {
+        "id": "data-sharing",
+        "title": "Information Sharing",
+        "pointsCovered": "{{count}} points covered",
+        "content": [
+          {
+            "subtitle": "We Never Sell Your Data",
+            "text": "Your personal information is never sold to third parties. Period. Your trust means more to us than any amount of money."
+          },
+          {
+            "subtitle": "Service Providers",
+            "text": "We share limited data with trusted partners who help us operate: payment processors (Stripe/Square), SMS providers for reminders, and email services. They're bound by strict confidentiality agreements."
+          },
+          {
+            "subtitle": "Social Media Features",
+            "text": "If you choose to share your fresh cut on social media through our app, only the information you explicitly select will be shared. This is always optional and under your control."
+          },
+          {
+            "subtitle": "Legal Requirements",
+            "text": "We may disclose information only when required by law or to protect the safety of our clients, staff, and business."
+          }
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies & Tracking",
+        "pointsCovered": "{{count}} points covered",
+        "content": [
+          {
+            "subtitle": "Essential Cookies",
+            "text": "Required for the booking system to work—keeping you logged in, remembering your selected time slot, and processing appointments securely."
+          },
+          {
+            "subtitle": "Preference Cookies",
+            "text": "Remember your favorite barber, preferred location, and display settings so you don't have to select them every time you book."
+          },
+          {
+            "subtitle": "Analytics",
+            "text": "Help us understand which services are most popular, peak booking times, and how to improve your experience. This data is anonymized and aggregated."
+          },
+          {
+            "subtitle": "Your Control",
+            "text": "You can manage cookie preferences in your browser settings. Disabling non-essential cookies won't affect your ability to book appointments."
+          }
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "Your Rights & Choices",
+        "pointsCovered": "{{count}} points covered",
+        "content": [
+          {
+            "subtitle": "Access Your Data",
+            "text": "Request a complete copy of all personal data we hold about you, including appointment history, preferences, and any photos—delivered within 30 days."
+          },
+          {
+            "subtitle": "Update Information",
+            "text": "Keep your profile current through the app or ask any staff member to update your details. Accurate information means better service."
+          },
+          {
+            "subtitle": "Delete Your Account",
+            "text": "Request complete deletion of your account and all associated data. We'll miss you, but we respect your choice. Some records may be retained for legal/tax purposes."
+          },
+          {
+            "subtitle": "Marketing Opt-Out",
+            "text": "Unsubscribe from promotional messages anytime while still receiving essential appointment reminders. Just click \"unsubscribe\" or text STOP."
+          }
+        ]
+      }
+    ],
+    "policyUpdates": {
+      "title": "Policy Updates",
+      "content": "We may update this Privacy Policy as our services evolve or regulations change. When we make significant changes, we'll notify you via email or through our app. The \"Last Updated\" date at the top always reflects the current version."
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "localServices": {
+    "title": "Best Local Services",
+    "seeAll": "See All",
+    "tabs": {
+      "haircut": "Haircut",
+      "makeup": "Makeup",
+      "pedicure": "Pedicure",
+      "massage": "Massage",
+      "facial": "Facial"
+    },
+    "serviceNames": {
+      "classicCropCut": "Classic Crop Cut",
+      "modernFade": "Modern Fade",
+      "beardTrim": "Beard Trim",
+      "hairStyling": "Hair Styling",
+      "bridalMakeup": "Bridal Makeup",
+      "partyMakeup": "Party Makeup",
+      "naturalLook": "Natural Look",
+      "hdMakeup": "HD Makeup",
+      "swedishMassage": "Swedish Massage",
+      "deepTissue": "Deep Tissue",
+      "hotStone": "Hot Stone",
+      "aromatherapy": "Aromatherapy"
+    }
+  }
+}

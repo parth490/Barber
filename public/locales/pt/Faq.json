@@ -1,0 +1,139 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "Perguntas frequentes",
+      "subtitle": "Encontre respostas para as perguntas mais comuns"
+    },
+    "badge": "Central de ajuda",
+    "heroSubtitle": "Encontre respostas para perguntas comuns sobre nossos serviços, agendamentos, políticas e muito mais. Não encontrou o que procura? Estamos aqui para ajudar!",
+    "searchPlaceholder": "Buscar respostas...",
+    "searchResults": "{{count}} resultado para \"{{query}}\"",
+    "searchResults_plural": "{{count}} resultados para \"{{query}}\"",
+    "noResults": {
+      "title": "Nenhum resultado encontrado",
+      "subtitle": "Tente buscar com palavras-chave diferentes ou navegue pelas categorias acima"
+    },
+    "categories": {
+      "general": "Geral",
+      "services": "Serviços",
+      "booking": "Agendamento",
+      "pricing": "Preços e pagamento",
+      "policies": "Políticas"
+    },
+    "faqData": {
+      "general": [
+        {
+          "question": "O que torna sua barbearia diferente das outras?",
+          "answer": "Combinamos técnicas tradicionais de barbearia com tendências modernas de estilo. Nossa equipe de profissionais experientes se dedica a oferecer consultas personalizadas, produtos premium e um ambiente luxuoso que torna cada visita uma experiência inesquecível."
+        },
+        {
+          "question": "Preciso criar uma conta para agendar?",
+          "answer": "Você pode agendar como convidado, mas criar uma conta permite salvar suas preferências, ver o histórico de agendamentos, ganhar pontos de fidelidade e receber ofertas exclusivas. O cadastro leva apenas um minuto!"
+        },
+        {
+          "question": "Quais medidas de segurança e higiene vocês seguem?",
+          "answer": "Mantemos os mais altos padrões de higiene com equipamentos esterilizados, capas e tiras de pescoço descartáveis, estações higienizadas entre cada cliente e limpeza profunda regular de nossas instalações. Sua segurança é nossa principal prioridade."
+        },
+        {
+          "question": "Vocês atendem todos os tipos de cabelo?",
+          "answer": "Com certeza! Nossos barbeiros qualificados são treinados para trabalhar com todos os tipos e texturas de cabelo. Durante sua consulta, discutiremos as melhores técnicas e produtos especificamente adequados para o seu cabelo."
+        }
+      ],
+      "services": [
+        {
+          "question": "Quais serviços vocês oferecem?",
+          "answer": "Oferecemos uma gama completa de serviços, incluindo cortes de precisão, aparação e modelagem de barba, barbear com toalha quente, coloração capilar, tratamentos para couro cabeludo, massagens faciais e pacotes de grooming premium. Confira nossa página de Serviços para o menu completo."
+        },
+        {
+          "question": "Quanto tempo dura um corte de cabelo típico?",
+          "answer": "Um corte padrão leva aproximadamente 30-45 minutos. Estilos mais complexos, trabalho de barba ou serviços combinados podem levar mais tempo. Nunca temos pressa — qualidade leva tempo, e queremos que você saia com a melhor aparência possível."
+        },
+        {
+          "question": "Vocês oferecem coloração para homens?",
+          "answer": "Sim! Oferecemos uma variedade de serviços de coloração, incluindo cor completa, mechas, disfarce de grisalhos e coloração de barba. Nossos coloristas ajudarão você a escolher o tom perfeito que complemente seu tom de pele e estilo."
+        },
+        {
+          "question": "Quais produtos vocês usam e recomendam?",
+          "answer": "Usamos apenas produtos premium de qualidade profissional de marcas confiáveis. Após o serviço, seu barbeiro pode recomendar os melhores produtos para seu tipo de cabelo e estilo, todos disponíveis para compra em nossa loja."
+        },
+        {
+          "question": "Vocês oferecem pacotes de grooming?",
+          "answer": "Sim! Nossos pacotes exclusivos combinam múltiplos serviços com preço reduzido. Opções populares incluem \"O Executivo\" (corte + barbear com toalha quente + massagem facial) e \"O Grooming Completo\" (corte + aparação de barba + tratamento do couro cabeludo + penteado)."
+        }
+      ],
+      "booking": [
+        {
+          "question": "Como posso agendar um horário?",
+          "answer": "Você pode agendar pelo nosso site, aplicativo móvel ou ligando diretamente para +1 (234) 567-890. Recomendamos o agendamento online para a experiência mais fácil e para ver a disponibilidade em tempo real."
+        },
+        {
+          "question": "Posso solicitar um barbeiro específico?",
+          "answer": "Claro! Ao agendar online, você pode selecionar seu barbeiro preferido. Se ele não estiver disponível, você pode escolher outro horário ou optar por qualquer barbeiro disponível que atenda suas necessidades."
+        },
+        {
+          "question": "Vocês aceitam clientes sem agendamento?",
+          "answer": "Sim, clientes sem agendamento são bem-vindos conforme disponibilidade! No entanto, recomendamos agendar com antecedência, especialmente em horários de pico (noites e fins de semana) para garantir seu horário preferido."
+        },
+        {
+          "question": "Com quanta antecedência posso agendar?",
+          "answer": "Você pode agendar com até 30 dias de antecedência. Para eventos especiais como casamentos, podemos acomodar agendamentos com mais antecedência — entre em contato conosco diretamente para organizar."
+        },
+        {
+          "question": "Posso agendar para um grupo?",
+          "answer": "Com certeza! Adoramos agendamentos em grupo para despedidas de solteiro, eventos corporativos ou apenas amigos querendo se arrumar juntos. Entre em contato para tarifas de grupo e coordenação de múltiplos horários."
+        }
+      ],
+      "pricing": [
+        {
+          "question": "Quais são os métodos de pagamento?",
+          "answer": "Aceitamos dinheiro, todos os principais cartões de crédito/débito e pagamentos móveis incluindo Apple Pay, Google Pay e Samsung Pay. O pagamento é cobrado após a conclusão do serviço."
+        },
+        {
+          "question": "Vocês oferecem descontos?",
+          "answer": "Oferecemos um programa de fidelidade onde você ganha pontos a cada visita. Também temos descontos para estudantes (com identificação válida), descontos para idosos e promoções periódicas. Clientes novos ganham 15% de desconto na primeira visita!"
+        },
+        {
+          "question": "A gorjeta está incluída no preço?",
+          "answer": "A gorjeta não está incluída e é sempre apreciada! Você pode dar gorjeta em dinheiro ou adicionar ao pagamento com cartão. O padrão do setor é tipicamente 15-20% para um ótimo serviço."
+        },
+        {
+          "question": "Vocês oferecem cartões-presente?",
+          "answer": "Sim! Cartões-presente estão disponíveis em qualquer valor e podem ser comprados na loja ou online. São presentes perfeitos para aniversários, feriados ou para presentear alguém especial."
+        },
+        {
+          "question": "Vocês oferecem planos de assinatura?",
+          "answer": "Nossa Assinatura VIP inclui cortes ilimitados, agendamento prioritário, descontos exclusivos em produtos e serviços adicionais, além de tratamentos com toalha quente cortesia. Pergunte sobre nossas opções de assinatura mensal!"
+        }
+      ],
+      "policies": [
+        {
+          "question": "Qual é a política de cancelamento?",
+          "answer": "Por favor, cancele ou reagende com pelo menos 24 horas de antecedência. Cancelamentos tardios ou não comparecimento podem estar sujeitos a uma taxa equivalente a 50% do serviço agendado. Entendemos que emergências acontecem — apenas nos comunique!"
+        },
+        {
+          "question": "E se eu me atrasar?",
+          "answer": "Por favor, avise-nos o mais rápido possível. Faremos o possível para atendê-lo, mas chegar com mais de 15 minutos de atraso pode exigir reagendamento para não impactar os horários de outros clientes."
+        },
+        {
+          "question": "E se eu não ficar satisfeito com meu corte?",
+          "answer": "Sua satisfação é garantida! Se não estiver completamente feliz, volte dentro de 7 dias e corrigiremos sem custo adicional. Apenas traga seu recibo ou confirmação de agendamento."
+        },
+        {
+          "question": "Vocês oferecem serviços a domicílio?",
+          "answer": "Sim! Oferecemos serviços premium a domicílio para tratamentos selecionados com taxa adicional. É perfeito para eventos especiais, necessidades de acessibilidade ou para quem prefere a conveniência do grooming em casa. Entre em contato para disponibilidade e preços."
+        },
+        {
+          "question": "Há requisito de idade para os serviços?",
+          "answer": "Recebemos clientes de todas as idades! Crianças menores de 12 anos devem estar acompanhadas por um responsável. Oferecemos cortes infantis e temos experiência em fazer os pequenos se sentirem confortáveis na cadeira."
+        }
+      ]
+    },
+    "cta": {
+      "badge": "Estamos aqui para ajudar",
+      "title": "Ainda tem dúvidas?",
+      "subtitle": "Não encontrou a resposta que procura? Nossa equipe amigável está a apenas uma mensagem de distância.",
+      "contactUs": "Fale conosco",
+      "callUs": "Ligue para nós"
+    }
+  }
+}

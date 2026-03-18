@@ -1,0 +1,126 @@
+{
+  "Booking": {
+    "banner": {
+      "title": "Prendre rendez-vous",
+      "subtitle": "Complétez votre réservation en quelques étapes simples"
+    },
+    "steps": {
+      "services": "Services",
+      "dateTime": "Date et heure",
+      "payment": "Paiement",
+      "confirm": "Confirmer"
+    },
+    "serviceTabs": {
+      "men": "Hommes",
+      "women": "Femmes",
+      "kids": "Enfants"
+    },
+    "services": {
+      "haircut": "Coupe de cheveux",
+      "beardTrim": "Taille de barbe",
+      "hairColor": "Coloration",
+      "headMassage": "Massage crânien",
+      "facial": "Soin du visage",
+      "hairSpa": "Spa capillaire",
+      "spickHair": "Coiffure élégante",
+      "haircutStyling": "Coupe et coiffage",
+      "nailArt": "Nail art",
+      "manicure": "Manucure",
+      "pedicure": "Pédicure",
+      "massage": "Massage",
+      "kidsHaircut": "Coupe enfant",
+      "kidsHairStyling": "Coiffage enfant",
+      "kidsSpa": "Spa enfant",
+      "kidsHairColor": "Coloration enfant"
+    },
+    "categories": {
+      "hair": "Cheveux",
+      "body": "Corps",
+      "skin": "Peau",
+      "nails": "Ongles"
+    },
+    "selectServices": {
+      "title": "Sélectionner les services",
+      "subtitle": "Choisissez les services que vous souhaitez réserver",
+      "selected": "sélectionné(s)",
+      "noServices": "Aucun service disponible dans cette catégorie",
+      "selectedServices": "Services sélectionnés :"
+    },
+    "dateTime": {
+      "title": "Sélectionner la date et l'heure",
+      "subtitle": "Choisissez votre créneau préféré",
+      "availableSlots": "Créneaux disponibles",
+      "selectDateFirst": "Veuillez d'abord sélectionner une date",
+      "available": "Disponible",
+      "selectedLabel": "Sélectionné",
+      "booked": "Réservé"
+    },
+    "calendar": {
+      "months": ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"],
+      "days": ["Dim", "Lun", "Mar", "Mer", "Jeu", "Ven", "Sam"]
+    },
+    "payment": {
+      "title": "Mode de paiement",
+      "subtitle": "Choisissez comment vous souhaitez payer",
+      "popular": "Populaire",
+      "methods": {
+        "card": "Carte de crédit/débit",
+        "cardDesc": "Visa, Mastercard, Amex",
+        "paypal": "PayPal",
+        "paypalDesc": "Paiement rapide et sécurisé",
+        "apple": "Apple Pay",
+        "appleDesc": "Payez avec Touch ID",
+        "google": "Google Pay",
+        "googleDesc": "Paiement rapide",
+        "bank": "Virement bancaire",
+        "bankDesc": "Paiement bancaire direct"
+      },
+      "cardForm": {
+        "securePayment": "Paiement sécurisé par Stripe",
+        "cardNumber": "Numéro de carte",
+        "nameOnCard": "Nom sur la carte",
+        "expiryDate": "Date d'expiration",
+        "cvv": "CVV",
+        "saveCard": "Enregistrer la carte pour les paiements futurs"
+      }
+    },
+    "promo": {
+      "title": "Code promo",
+      "placeholder": "Entrez le code promo",
+      "apply": "Appliquer",
+      "invalidCode": "Code promo invalide",
+      "firstBooking": "Réduction première réservation",
+      "flatOff": "Réduction fixe de $10"
+    },
+    "orderSummary": {
+      "title": "Récapitulatif",
+      "noServices": "Aucun service sélectionné",
+      "subtotal": "Sous-total",
+      "discount": "Réduction",
+      "tax": "Taxe (10%)",
+      "total": "Total",
+      "clearAll": "Effacer tous les services"
+    },
+    "confirmation": {
+      "title": "Réservation confirmée !",
+      "subtitle": "Votre rendez-vous a été réservé avec succès",
+      "bookingId": "ID de réservation",
+      "appointmentDetails": "Détails du rendez-vous",
+      "date": "Date",
+      "time": "Heure",
+      "location": "Lieu",
+      "salonName": "LuxeCuts Studio",
+      "salonAddress": "84 Green Square, Collins street, NYC",
+      "viewBookings": "Voir mes réservations",
+      "backToHome": "Retour à l'accueil"
+    },
+    "navigation": {
+      "back": "Retour",
+      "continue": "Continuer",
+      "step": "Étape",
+      "of": "sur",
+      "processing": "Traitement...",
+      "confirmPay": "Confirmer et payer"
+    }
+  }
+}

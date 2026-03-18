@@ -1,0 +1,104 @@
+{
+  "servicesContent": {
+  "pageTitle": "Serviços",
+  "pageSubtitle": "Explore nossa gama de serviços premium de barbearia",
+  "heading": "Serviços",
+  "back": "Voltar",
+  "premiumGrooming": "Cuidado Premium",
+  "selectYourService": "Selecione Seu Serviço",
+  "selectStyle": "Selecionar Estilo",
+  "findYourSalon": "Encontre Seu Salão",
+  "nearbySalonsTitle": "Salões Próximos",
+  "searchPlaceholder": "Buscar Salões...",
+  "salonsFound": "{{count}} salões encontrados",
+  "noSalonsFound": "Nenhum salão encontrado",
+  "tryAdjustingFilters": "Tente ajustar seus filtros",
+  "clearAllFilters": "Limpar todos os filtros",
+  "open": "ABERTO",
+  "closed": "FECHADO",
+  "bookNow": "Reservar Agora",
+  "bookService": "Reservar Serviço",
+  "offeredBy": "Oferecido por",
+  "openStatus": "Aberto",
+  "serviceDescription": "Um corte de cabelo limpo e de baixa manutenção com laterais curtos e um topo levemente texturizado. Perfeito para um visual limpo e moderno que funciona para todos os formatos de rosto e é fácil de estilizar todos os dias.",
+  "categories": {
+    "haircut": "Corte de Cabelo",
+    "shaving": "Barbear",
+    "skincare": "Cuidados com a Pele",
+    "nail": "Serviços de Unhas",
+    "makeup": "Maquiagem",
+    "massage": "Massagem",
+    "waxing": "Depilação",
+    "hair-treatment": "Tratamentos Capilares",
+    "waxing2": "Depilação",
+    "Hair Treatment": "Tratamento Capilar",
+    "Spa": "Spa",
+    "Other Services": "Outros Serviços"
+  },
+  "serviceTypes": {
+    "women": "Mulheres",
+    "men": "Homens",
+    "kids": "Crianças"
+  },
+  "styles": {
+    "straightCut": "Corte Reto",
+    "layerCut": "Corte em Camadas",
+    "featherCut": "Corte Pena",
+    "wolfCut": "Corte Lobo",
+    "stepCut": "Corte Escalonado",
+    "uCut": "Corte em U",
+    "buzzCut": "Corte Raspado",
+    "fadeCut": "Degradê",
+    "undercut": "Undercut",
+    "crewCut": "Corte Militar",
+    "pompadour": "Pompadour",
+    "quiff": "Quiff",
+    "classicCut": "Corte Clássico",
+    "bowlCut": "Corte Tigela",
+    "spikyCut": "Corte Espetado",
+    "sidePart": "Risco Lateral",
+    "mohawk": "Moicano"
+  },
+  "filter": {
+    "title": "Filtros",
+    "priceRange": "Faixa de Preço",
+    "distance": "Distância",
+    "within1km": "Até 1 Km",
+    "within2km": "Até 2 Km",
+    "within5km": "Até 5 Km",
+    "salonType": "Tipo de Salão",
+    "unisex": "Unissex",
+    "men": "Homens",
+    "women": "Mulheres",
+    "rating": "Avaliação",
+    "clearAll": "Limpar Tudo",
+    "apply": "Aplicar"
+  },
+  "imageQuality": {
+    "title": "Qualidade da Imagem",
+    "lowDesc": "Baixa qualidade - Economiza dados",
+    "mediumDesc": "Qualidade média",
+    "highDesc": "Alta qualidade",
+    "original": "Original",
+    "originalDesc": "Melhor qualidade"
+  },
+  "salons": {
+    "luxeCuts": {
+      "name": "Estúdio LuxeCuts",
+      "address": "Rua Collins, Nova York"
+    },
+    "glowCraft": {
+      "name": "Salão GlowCraft",
+      "address": "Rua Collins, Nova York"
+    },
+    "styleHive": {
+      "name": "Estúdio StyleHive",
+      "address": "Rua Collins, Nova York"
+    },
+    "novaCuts": {
+      "name": "Salão NovaCuts",
+      "address": "Rua Collins, Nova York"
+    }
+  }
+  }
+}

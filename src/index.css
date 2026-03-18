@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap'); 
+@tailwind base;
+@tailwind components;
+
+:root {
+  --color-primary: #E9B458;
+  --color-secondary: #191A25;
+  --color-primary-hover-bg: #be8a2eb6;
+  --color-primary-hover-text: #000000;
+  --color-primary-default-text: #000000;   
+  --color-state-default-text: #ffffff;      
+}
+
+body {
+  @apply bg-[#00010D] "DM Sans", sans-serif;
+  color: var(--color-state-default-text); 
+}
+
+.primary-top-padding{@apply pt-8 lg:pt-8 xl:pt-12 2xl:pt-16;}
+.primary-bottom-padding{@apply pb-8 lg:pb-8 xl:pb-12 2xl:pb-16;}
+.h1,h1{@apply text-28 md:text-36 lg:text-46 xl:text-56 2xl:text-66 font-semibold ;}
+.h2,h2{@apply text-20 lg:text-28 xl:text-30 2xl:text-32 font-semibold ;}
+.h3,h3{@apply text-18 lg:text-24 xl:text-28 2xl:text-32 font-semibold ;}
+.h4,h4{@apply text-14 lg:text-18 xl:text-24 font-semibold ;}
+ 
+.swipe-btn {
+  @apply w-[38px] h-[38px] z-10 flex items-center justify-center bg-[#1a1a1a]/90 backdrop-blur-sm border border-white/10 rounded-full cursor-pointer transition-all duration-300 hover:bg-[#E9B458] hover:border-[#be8a2eb6] opacity-0 shadow-xl;
+}  
+.slider:hover .swipe-btn {
+  opacity: 1;
+} 
+p {
+  @apply text-[14px] sm:text-base leading-relaxed;
+} 
+@media (max-width: 1299px) {
+    .container {
+        max-width: 100%; 
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}  
+
+/* Modal Custom Scrollbar */
+.modal-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary) rgba(255, 255, 255, 0.1);
+} 
+.modal-scrollbar::-webkit-scrollbar {
+  width: 6px;
+} 
+.modal-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+} 
+.modal-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 10px;
+} 
+.modal-scrollbar::-webkit-scrollbar-thumb:hover {
+  opacity: 0.8;
+}   
+.transparant-modal-scrollbar::-webkit-scrollbar {
+  display: none;  
+} 
+.transparant-modal-scrollbar {
+  -ms-overflow-style: none;   
+  scrollbar-width: none;      
+}   
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+@keyframes float-delayed {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+}
+@keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+@keyframes draw {
+    from { stroke-dashoffset: 200; }
+    to { stroke-dashoffset: 0; }
+}
+@keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+}
+@keyframes barber-pole {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(40px); }
+}.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+.animate-float-delayed {
+    animation: float-delayed 4s ease-in-out infinite;
+    animation-delay: 1s;
+}
+.animate-spin-slow {
+    animation: spin-slow 8s linear infinite;
+}
+.animate-draw {
+    stroke-dasharray: 200;
+    animation: draw 1.5s ease-out forwards;
+}
+.animate-barber-pole {
+    animation: barber-pole 1s linear infinite;
+}
+.group:hover .group-hover:animate-wiggle {
+    animation: wiggle 0.5s ease-in-out;
+} 
+ @keyframes modal-scale {
+    from {
+        opacity: 0;
+        transform: translate(0, -50%) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translate(0, -50%) scale(1);
+    }
+}
+.animate-modal-scale {
+    animation: modal-scale 0.2s ease-out forwards;
+} 
+@keyframes spin-slow {
+    from { transform: rotate(0deg);}
+    to { transform: rotate(360deg);}
+}
+.animate-spin-slow {
+    animation: spin-slow 8s linear infinite;
+} 
+/**** RTL-specific styles ****/ 
+[dir="rtl"] {
+  text-align: right;
+} 
+[dir="rtl"] .swiper {
+  direction: rtl;
+} 
+[dir="rtl"] svg {
+  transform: scaleX(-1);
+}
+[dir="rtl"] .swipe-btn.prev {
+  right: auto;
+  left: 10px;
+}
+[dir="rtl"] .swipe-btn.next {
+  left: auto;
+  right: 10px;
+}
+
+/* Loading Component Animations */
+@keyframes dash {
+    0% {
+        stroke-dashoffset: 283;
+    }
+    50% {
+        stroke-dashoffset: 0;
+    }
+    100% {
+        stroke-dashoffset: -283;
+    }
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes loading-bar {
+    0% {
+        background-position: -200% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+.animate-dash {
+    animation: dash 2s linear infinite;
+}
+
+.animate-gradient {
+    animation: gradient 3s ease infinite;
+}
+
+.animate-loading-bar {
+    animation: loading-bar 2s ease-in-out infinite;
+}
+
+@tailwind utilities;
+
